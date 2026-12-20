@@ -1,0 +1,179 @@
+[
+  {
+    "id": "gingerbread",
+    "name": "微笑薑餅人",
+    "rarity": "N",
+    "category": "food",
+    "description": "剛從烤箱裡跑出來的小薑餅人，帶著甜甜的肉桂香氣。據說它每次眨眼睛，都會偷偷送給旅人一點好運。",
+    "usage": "桌面擺飾",
+    "image": "assets/items/food/gingerbread.webp",
+    "descriptionStatus": "既有"
+  },
+  {
+    "id": "hot_cocoa",
+    "name": "棉花糖熱可可",
+    "rarity": "N",
+    "category": "food",
+    "description": "星形棉花糖浮在熱可可上，把冬夜的寒意慢慢融化。",
+    "usage": "桌面擺飾",
+    "image": "assets/items/food/hot_cocoa.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "candy_cane",
+    "name": "蝴蝶結拐杖糖",
+    "rarity": "N",
+    "category": "food",
+    "description": "繫上薄荷綠緞帶的小糖杖，帶著清甜的聖誕祝福。",
+    "usage": "桌面擺飾、手持道具",
+    "image": "assets/items/food/candy_cane.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "christmas_stocking",
+    "name": "毛絨聖誕襪",
+    "rarity": "N",
+    "category": "decorations",
+    "description": "毛茸茸的襪口藏著小禮物，等待聖夜的驚喜。",
+    "usage": "壁掛",
+    "image": "assets/items/decorations/christmas_stocking.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "gift_box",
+    "name": "糖霜驚喜禮盒",
+    "rarity": "N",
+    "category": "gifts",
+    "description": "粉色禮盒藏著一份甜甜的心意，繫著金色緞帶與檸檬吊牌。",
+    "usage": "地面或桌面擺飾",
+    "image": "assets/items/gifts/gift_box.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "santa_hat",
+    "name": "雪絨聖誕帽",
+    "rarity": "R",
+    "category": "accessories",
+    "description": "暖紅色的帽子配上柔軟毛絨，戴上就有了聖誕氣氛。",
+    "usage": "穿戴收藏",
+    "image": "assets/items/accessories/santa_hat.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "reindeer_headband",
+    "name": "鈴鐺馴鹿髮箍",
+    "rarity": "R",
+    "category": "accessories",
+    "description": "粉色蝴蝶結與小金鈴，為冬日增添一點俏皮。",
+    "usage": "穿戴收藏",
+    "image": "assets/items/accessories/reindeer_headband.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "apple_pie",
+    "name": "焦糖蘋果派",
+    "rarity": "R",
+    "category": "food",
+    "description": "金黃酥脆的派皮包著甜甜的蘋果，帶著肉桂香氣。",
+    "usage": "桌面擺飾",
+    "image": "assets/items/food/apple_pie.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "lemon_wreath",
+    "name": "檸檬星光花圈",
+    "rarity": "R",
+    "category": "decorations",
+    "description": "松枝間藏著檸檬片和金色星星，為小屋迎來冬日好運。",
+    "usage": "壁掛",
+    "image": "assets/items/decorations/lemon_wreath.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "snow_globe",
+    "name": "聖誕奇遇雪球",
+    "rarity": "SR",
+    "category": "decorations",
+    "description": "把整座迷你聖誕樂園收藏進雪球，輕輕搖動便落下一場雪。",
+    "usage": "桌面擺飾",
+    "image": "assets/items/decorations/snow_globe.webp",
+    "descriptionStatus": "新增草案"
+  },
+  {
+    "id": "lemon_scepter",
+    "name": "星願權杖",
+    "rarity": "SR",
+    "category": "special",
+    "characterId": "LEMON",
+    "description": "收藏著無數聖誕願望的金色權杖，只要輕輕揮動，就會落下一場帶著檸檬香氣的星光雨。",
+    "usage": "手持道具、展示收藏",
+    "image": "assets/items/special/lemon_scepter.webp",
+    "descriptionStatus": "既有"
+  },
+  {
+    "id": "ameng_magic_hat",
+    "name": "午夜魔術禮帽",
+    "rarity": "SR",
+    "category": "special",
+    "characterId": "AMENG",
+    "description": "永遠猜不到禮帽裡藏著什麼。也許是一朵玫瑰、一張撲克牌，又或是一份特別為你準備的驚喜。",
+    "usage": "穿戴配件、展示收藏",
+    "image": "assets/items/special/ameng_magic_hat.webp",
+    "descriptionStatus": "既有"
+  },
+  {
+    "id": "remeng_music_box",
+    "name": "星音八音盒",
+    "rarity": "SR",
+    "category": "special",
+    "characterId": "REMENG",
+    "description": "轉動發條，粉色旋轉木馬便會隨著熟悉的旋律緩緩轉動，重現聖誕夜最美好的一刻。",
+    "usage": "桌面擺飾",
+    "image": "assets/items/special/remeng_music_box.webp",
+    "descriptionStatus": "既有"
+  },
+  {
+    "id": "lime_aurora_bells",
+    "name": "極光祝福鈴",
+    "rarity": "SR",
+    "category": "special",
+    "characterId": "LIME",
+    "description": "將北方極光編織成緞帶，再繫上兩枚金色鈴鐺。每一次清脆的鈴聲，都是一份充滿活力的祝福。",
+    "usage": "壁掛裝飾",
+    "image": "assets/items/special/lime_aurora_bells.webp",
+    "descriptionStatus": "既有"
+  },
+  {
+    "id": "ourui_crystal_ball",
+    "name": "雙星預言水晶球",
+    "rarity": "SR",
+    "category": "special",
+    "characterId": "OURUI",
+    "description": "翡翠色的星霧與金色的星辰在玻璃球中靜靜流轉，據說能映照出旅人心中最珍貴的願望。",
+    "usage": "桌面擺飾",
+    "image": "assets/items/special/ourui_crystal_ball.webp",
+    "descriptionStatus": "既有"
+  },
+  {
+    "id": "blueberry_rose_teacup",
+    "name": "冰薔薇茶杯",
+    "rarity": "SR",
+    "category": "special",
+    "characterId": "BLUEBERRY",
+    "description": "以冬日霜雪為靈感製作的精緻茶杯，即使在最寒冷的夜晚，也能盛裝一份溫暖而優雅的時光。",
+    "usage": "桌面擺飾",
+    "image": "assets/items/special/blueberry_rose_teacup.webp",
+    "descriptionStatus": "既有"
+  },
+  {
+    "id": "apo_crimson_apple",
+    "name": "緋紅魔法蘋果",
+    "rarity": "SR",
+    "category": "special",
+    "characterId": "APO",
+    "description": "帶有古老金色花紋的神秘紅蘋果。阿珀說它藏著一個秘密，至於是不是真的，就得靠你自己發現了。",
+    "usage": "桌面擺飾、手持道具",
+    "image": "assets/items/special/apo_crimson_apple.webp",
+    "descriptionStatus": "既有"
+  }
+]

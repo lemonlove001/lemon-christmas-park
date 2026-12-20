@@ -1,0 +1,2654 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "body",
+      "name": "本體"
+    },
+    {
+      "id": "front",
+      "name": "前髮"
+    },
+    {
+      "id": "rear",
+      "name": "後髮"
+    },
+    {
+      "id": "extra",
+      "name": "特殊髮件"
+    },
+    {
+      "id": "hairColor",
+      "name": "髮色"
+    },
+    {
+      "id": "eyes",
+      "name": "眼型"
+    },
+    {
+      "id": "irisColor",
+      "name": "瞳色"
+    },
+    {
+      "id": "brows",
+      "name": "眉毛"
+    },
+    {
+      "id": "nose",
+      "name": "鼻子"
+    },
+    {
+      "id": "mouth",
+      "name": "嘴巴"
+    },
+    {
+      "id": "blush",
+      "name": "腮紅"
+    },
+    {
+      "id": "expression",
+      "name": "表情"
+    },
+    {
+      "id": "top",
+      "name": "上衣"
+    },
+    {
+      "id": "bottom",
+      "name": "下身"
+    },
+    {
+      "id": "dress",
+      "name": "洋裝"
+    },
+    {
+      "id": "outer",
+      "name": "外套"
+    },
+    {
+      "id": "socks",
+      "name": "襪子"
+    },
+    {
+      "id": "shoes",
+      "name": "鞋子"
+    },
+    {
+      "id": "head",
+      "name": "頭飾"
+    },
+    {
+      "id": "ear",
+      "name": "耳飾"
+    },
+    {
+      "id": "neck",
+      "name": "頸部飾品"
+    },
+    {
+      "id": "accessory",
+      "name": "其他配件"
+    },
+    {
+      "id": "background",
+      "name": "背景"
+    },
+    {
+      "id": "pose",
+      "name": "姿勢"
+    }
+  ],
+  "items": [
+    {
+      "id": "body-female",
+      "name": "女本體",
+      "category": "body",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/body-female-thumb.webp",
+      "referenceImage": "assets/magic-workshop/body-female.webp",
+      "transparentLayer": {
+        "path": "assets/dressup/f03-fixture-body.png"
+      },
+      "promptDescription": "官方固定女本體，正面三頭身人偶比例、頭型、四肢及站姿",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved",
+      "conflicts": [],
+      "source": "assets/dressup/f03-fixture-body.png"
+    },
+    {
+      "id": "body-male",
+      "name": "男本體",
+      "category": "body",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/body-male-thumb.webp",
+      "referenceImage": "assets/magic-workshop/body-male.webp",
+      "transparentLayer": {
+        "path": "assets/dressup/male_base_clean.png"
+      },
+      "promptDescription": "官方固定男本體，正面三頭身人偶比例、頭型、四肢及站姿",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved",
+      "conflicts": [],
+      "source": "assets/dressup/male_base_clean.png"
+    },
+    {
+      "id": "F01",
+      "name": "齊平厚瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F01-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F01.webp",
+      "transparentLayer": null,
+      "promptDescription": "齊平厚瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087949647835670393-0.png"
+    },
+    {
+      "id": "F02",
+      "name": "空氣瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F02-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F02.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/F02-layer.png",
+        "rect": [
+          219.9189,
+          1.1897,
+          599.4192,
+          361.7032
+        ],
+        "rotation": 0,
+        "pivot": [
+          535,
+          6
+        ]
+      },
+      "promptDescription": "空氣瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087956986557274083.png"
+    },
+    {
+      "id": "F03",
+      "name": "側分大片瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F03-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F03.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/F03-layer.png",
+        "rect": [
+          252.6451,
+          -20.4009,
+          566.1728,
+          444.3893
+        ],
+        "rotation": 0,
+        "pivot": [
+          535,
+          7
+        ]
+      },
+      "promptDescription": "側分大片瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087958959145894276-0.png"
+    },
+    {
+      "id": "F04",
+      "name": "八字瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F04-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F04.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/F04-layer.png",
+        "rect": [
+          259.4491,
+          -11.4788,
+          579.2365,
+          410.6471
+        ],
+        "rotation": 0,
+        "pivot": [
+          535,
+          6
+        ]
+      },
+      "promptDescription": "八字瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087955070641148596.png"
+    },
+    {
+      "id": "F05",
+      "name": "長版八字瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F05-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F05.webp",
+      "transparentLayer": null,
+      "promptDescription": "長版八字瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087955397249183572.png"
+    },
+    {
+      "id": "F06",
+      "name": "碎層瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F06-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F06.webp",
+      "transparentLayer": null,
+      "promptDescription": "碎層瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087958200747970253.png"
+    },
+    {
+      "id": "F07",
+      "name": "姬切瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F07-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F07.webp",
+      "transparentLayer": null,
+      "promptDescription": "姬切瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "E01"
+      ],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087955175401362397.png"
+    },
+    {
+      "id": "F08",
+      "name": "斜瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F08-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F08.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/F08-layer.png",
+        "rect": [
+          257.0938,
+          -13.5458,
+          562.7424,
+          439.6344
+        ],
+        "rotation": 0,
+        "pivot": [
+          535,
+          7
+        ]
+      },
+      "promptDescription": "斜瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087955201270284560.png"
+    },
+    {
+      "id": "F09",
+      "name": "中分外翻瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F09-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F09.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/F09-layer.png",
+        "rect": [
+          259.8464,
+          -1.7089,
+          553.9472,
+          437.6058
+        ],
+        "rotation": 0,
+        "pivot": [
+          535,
+          5
+        ]
+      },
+      "promptDescription": "中分外翻瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087956764056919139.png"
+    },
+    {
+      "id": "F10",
+      "name": "呆毛碎層瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F10-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F10.webp",
+      "transparentLayer": null,
+      "promptDescription": "呆毛碎層瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "E02"
+      ],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087957719994150415.png"
+    },
+    {
+      "id": "F11",
+      "name": "分岔瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F11-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F11.webp",
+      "transparentLayer": null,
+      "promptDescription": "分岔瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087957573754965206.png"
+    },
+    {
+      "id": "F12",
+      "name": "編髮瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F12-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F12.webp",
+      "transparentLayer": null,
+      "promptDescription": "編髮瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "E03"
+      ],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087956874883048419.png"
+    },
+    {
+      "id": "F13",
+      "name": "柔碎層瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F13-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F13.webp",
+      "transparentLayer": null,
+      "promptDescription": "柔碎層瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087956413468545242-0.png"
+    },
+    {
+      "id": "F14",
+      "name": "深側分瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F14-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F14.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/F14-layer.png",
+        "rect": [
+          255.0288,
+          -13.9607,
+          557.8557,
+          406.4299
+        ],
+        "rotation": 0,
+        "pivot": [
+          535,
+          7
+        ]
+      },
+      "promptDescription": "深側分瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087955298186706021.png"
+    },
+    {
+      "id": "F15",
+      "name": "短碎瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F15-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F15.webp",
+      "transparentLayer": null,
+      "promptDescription": "短碎瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087958435871954711-0.png"
+    },
+    {
+      "id": "F16",
+      "name": "圓潤柔和瀏海",
+      "category": "front",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/F16-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F16.webp",
+      "transparentLayer": null,
+      "promptDescription": "圓潤柔和瀏海，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/front-trial-v1/PixAI_front_hair_F01-F16_offline_review_pack_v1/source_originals/from-PixAI-2087954783645345142-0.png"
+    },
+    {
+      "id": "H01",
+      "name": "香檳金長直髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H01-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H01.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/H01-layer.png",
+        "rect": [
+          0,
+          0,
+          1086,
+          1448
+        ],
+        "rotation": 0
+      },
+      "promptDescription": "香檳金長直髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "outputs/offline-output/layers/female/H01.png"
+    },
+    {
+      "id": "H01-front",
+      "name": "H01 專用前髮",
+      "category": "front",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H01-front-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H01-front.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/H01-front-layer.png",
+        "rect": [
+          0,
+          0,
+          1086,
+          1448
+        ],
+        "rotation": 0
+      },
+      "promptDescription": "H01 專用前髮，只沿用此參考中的頭冠、瀏海與耳前側髮",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考前髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "outputs/offline-output/layers/female/H01-front.png"
+    },
+    {
+      "id": "H02",
+      "name": "自然長波浪",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H02-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H02.webp",
+      "transparentLayer": {
+        "path": "assets/magic-workshop/H02-layer.png",
+        "rect": [
+          105,
+          7,
+          868,
+          1344
+        ],
+        "rotation": 0
+      },
+      "promptDescription": "自然長波浪，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved-pair-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/female/H02_natural_long_wave.png"
+    },
+    {
+      "id": "H03",
+      "name": "半束編髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H03-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H03.webp",
+      "transparentLayer": null,
+      "promptDescription": "半束編髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "E03"
+      ],
+      "source": "work/hair-library-v3/input/01_back_raw/female/H03_half_up_braid.png"
+    },
+    {
+      "id": "H04",
+      "name": "華麗大波浪",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H04-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H04.webp",
+      "transparentLayer": null,
+      "promptDescription": "華麗大波浪，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/female/H04_glamour_curls.png"
+    },
+    {
+      "id": "H05",
+      "name": "中長波浪",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H05-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H05.webp",
+      "transparentLayer": null,
+      "promptDescription": "中長波浪，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/female/H05_medium_wave.png"
+    },
+    {
+      "id": "H06",
+      "name": "中長直髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H06-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H06.webp",
+      "transparentLayer": null,
+      "promptDescription": "中長直髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/female/H06_medium_straight.png"
+    },
+    {
+      "id": "H07",
+      "name": "狼尾",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H07-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H07.webp",
+      "transparentLayer": null,
+      "promptDescription": "狼尾，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/female/H07_wolf_cut.png"
+    },
+    {
+      "id": "H08",
+      "name": "短鮑伯",
+      "category": "rear",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/H08-thumb.webp",
+      "referenceImage": "assets/magic-workshop/H08.webp",
+      "transparentLayer": null,
+      "promptDescription": "短鮑伯，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/female/H08_bob.png"
+    },
+    {
+      "id": "M01",
+      "name": "短層次髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M01-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M01.webp",
+      "transparentLayer": null,
+      "promptDescription": "短層次髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M01_short_layered.png"
+    },
+    {
+      "id": "M02",
+      "name": "翹刺短髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M02-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M02.webp",
+      "transparentLayer": null,
+      "promptDescription": "翹刺短髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M02_spiky_short.png"
+    },
+    {
+      "id": "M03",
+      "name": "波浪短髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M03-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M03.webp",
+      "transparentLayer": null,
+      "promptDescription": "波浪短髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M03_wavy_short.png"
+    },
+    {
+      "id": "M04",
+      "name": "側梳髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M04-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M04.webp",
+      "transparentLayer": null,
+      "promptDescription": "側梳髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M04_side_swept.png"
+    },
+    {
+      "id": "M05",
+      "name": "蓬鬆短髮",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M05-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M05.webp",
+      "transparentLayer": null,
+      "promptDescription": "蓬鬆短髮，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M05_fluffy_short.png"
+    },
+    {
+      "id": "M06",
+      "name": "狼尾",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M06-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M06.webp",
+      "transparentLayer": null,
+      "promptDescription": "狼尾，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M06_wolf_cut.png"
+    },
+    {
+      "id": "M07",
+      "name": "中長層次",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M07-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M07.webp",
+      "transparentLayer": null,
+      "promptDescription": "中長層次，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M07_medium_layered.png"
+    },
+    {
+      "id": "M08",
+      "name": "中長波浪",
+      "category": "rear",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/M08-thumb.webp",
+      "referenceImage": "assets/magic-workshop/M08.webp",
+      "transparentLayer": null,
+      "promptDescription": "中長波浪，保留髮長、蓬度、髮尾走向及後髮輪廓",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [
+        "只參考後髮"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "work/hair-library-v3/input/01_back_raw/male/M08_medium_wavy.png"
+    },
+    {
+      "id": "E01",
+      "name": "側邊波浪髮束",
+      "category": "extra",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/E01-thumb.webp",
+      "referenceImage": "assets/magic-workshop/E01.webp",
+      "transparentLayer": null,
+      "promptDescription": "側邊波浪髮束",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "extra-locks",
+      "source": "work/v15-materials/04_hair/extensions.png"
+    },
+    {
+      "id": "E02",
+      "name": "弧葉呆毛",
+      "category": "extra",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/E02-thumb.webp",
+      "referenceImage": "assets/magic-workshop/E02.webp",
+      "transparentLayer": null,
+      "promptDescription": "弧葉呆毛",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "extra-sprout",
+      "source": "work/v15-materials/04_hair/extensions.png"
+    },
+    {
+      "id": "E03",
+      "name": "編辮髮冠",
+      "category": "extra",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/E03-thumb.webp",
+      "referenceImage": "assets/magic-workshop/E03.webp",
+      "transparentLayer": null,
+      "promptDescription": "編辮髮冠",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        },
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        },
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        },
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "extra-braid",
+      "source": "work/v15-materials/04_hair/extensions.png"
+    },
+    {
+      "id": "eyes-round",
+      "name": "圓潤大眼",
+      "category": "eyes",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/eyes-round-thumb.webp",
+      "referenceImage": "assets/magic-workshop/eyes-round.webp",
+      "transparentLayer": null,
+      "promptDescription": "圓潤大眼",
+      "colorOptions": [
+        {
+          "name": "蜜糖金",
+          "hex": "#bc7e35"
+        },
+        {
+          "name": "莓果紫",
+          "hex": "#876293"
+        },
+        {
+          "name": "松針綠",
+          "hex": "#4d7660"
+        },
+        {
+          "name": "冬夜藍",
+          "hex": "#415d98"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "eyes-round",
+      "source": "work/v15-materials/02_face/eyes_design.png"
+    },
+    {
+      "id": "eyes-almond",
+      "name": "溫柔杏眼",
+      "category": "eyes",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/eyes-almond-thumb.webp",
+      "referenceImage": "assets/magic-workshop/eyes-almond.webp",
+      "transparentLayer": null,
+      "promptDescription": "溫柔杏眼",
+      "colorOptions": [
+        {
+          "name": "蜜糖金",
+          "hex": "#bc7e35"
+        },
+        {
+          "name": "莓果紫",
+          "hex": "#876293"
+        },
+        {
+          "name": "松針綠",
+          "hex": "#4d7660"
+        },
+        {
+          "name": "冬夜藍",
+          "hex": "#415d98"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "eyes-almond",
+      "source": "work/v15-materials/02_face/eyes_design.png"
+    },
+    {
+      "id": "eyes-smile",
+      "name": "笑瞇瞇眼",
+      "category": "expression",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/eyes-smile-thumb.webp",
+      "referenceImage": "assets/magic-workshop/eyes-smile.webp",
+      "transparentLayer": null,
+      "promptDescription": "笑瞇瞇眼",
+      "colorOptions": [],
+      "tags": [
+        "閉眼"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "eyes-smile",
+      "source": "work/v15-materials/02_face/eyes_design.png"
+    },
+    {
+      "id": "eyes-wink",
+      "name": "俏皮眨眼",
+      "category": "expression",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/eyes-wink-thumb.webp",
+      "referenceImage": "assets/magic-workshop/eyes-wink.webp",
+      "transparentLayer": null,
+      "promptDescription": "俏皮眨眼",
+      "colorOptions": [],
+      "tags": [
+        "閉眼"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "eyes-wink",
+      "source": "work/v15-materials/02_face/eyes_design.png"
+    },
+    {
+      "id": "brows-soft",
+      "name": "溫柔細眉",
+      "category": "brows",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/brows-soft-thumb.webp",
+      "referenceImage": "assets/magic-workshop/brows-soft.webp",
+      "transparentLayer": null,
+      "promptDescription": "溫柔細眉",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "brows-soft",
+      "source": "work/v15-materials/02_face/brows_noses_mouths.png"
+    },
+    {
+      "id": "brows-round",
+      "name": "微弧濃眉",
+      "category": "brows",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/brows-round-thumb.webp",
+      "referenceImage": "assets/magic-workshop/brows-round.webp",
+      "transparentLayer": null,
+      "promptDescription": "微弧濃眉",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "brows-round",
+      "source": "work/v15-materials/02_face/brows_noses_mouths.png"
+    },
+    {
+      "id": "nose-small",
+      "name": "清秀鼻型",
+      "category": "nose",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/nose-small-thumb.webp",
+      "referenceImage": "assets/magic-workshop/nose-small.webp",
+      "transparentLayer": null,
+      "promptDescription": "清秀鼻型",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "nose-small",
+      "source": "work/v15-materials/02_face/brows_noses_mouths.png"
+    },
+    {
+      "id": "mouth-smile",
+      "name": "微笑",
+      "category": "mouth",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/mouth-smile-thumb.webp",
+      "referenceImage": "assets/magic-workshop/mouth-smile.webp",
+      "transparentLayer": null,
+      "promptDescription": "微笑",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "mouth-smile",
+      "source": "work/v15-materials/02_face/brows_noses_mouths.png"
+    },
+    {
+      "id": "mouth-gentle",
+      "name": "小小笑意",
+      "category": "mouth",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/mouth-gentle-thumb.webp",
+      "referenceImage": "assets/magic-workshop/mouth-gentle.webp",
+      "transparentLayer": null,
+      "promptDescription": "小小笑意",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "mouth-gentle",
+      "source": "work/v15-materials/02_face/brows_noses_mouths.png"
+    },
+    {
+      "id": "blush",
+      "name": "星星腮紅",
+      "category": "blush",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/blush-thumb.webp",
+      "referenceImage": "assets/magic-workshop/blush.webp",
+      "transparentLayer": null,
+      "promptDescription": "星星腮紅",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "blush",
+      "source": "work/v15-materials/03_makeup/makeup_details.png"
+    },
+    {
+      "id": "top-rose",
+      "name": "蘋果刺繡背心",
+      "category": "top",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/top-rose-thumb.webp",
+      "referenceImage": "assets/magic-workshop/top-rose.webp",
+      "transparentLayer": null,
+      "promptDescription": "蘋果刺繡背心",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "dress"
+      ],
+      "legacyId": "top-rose",
+      "source": "work/v15-materials/05_tops/tops_combined.png"
+    },
+    {
+      "id": "top-m-brown",
+      "name": "復古格紋背心",
+      "category": "top",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/top-m-brown-thumb.webp",
+      "referenceImage": "assets/magic-workshop/top-m-brown.webp",
+      "transparentLayer": null,
+      "promptDescription": "復古格紋背心",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "dress"
+      ],
+      "legacyId": "top-m-brown",
+      "source": "work/v15-materials/05_tops/tops_combined.png"
+    },
+    {
+      "id": "top-m-cream",
+      "name": "奶油學院背心",
+      "category": "top",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/top-m-cream-thumb.webp",
+      "referenceImage": "assets/magic-workshop/top-m-cream.webp",
+      "transparentLayer": null,
+      "promptDescription": "奶油學院背心",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "dress"
+      ],
+      "legacyId": "top-m-cream",
+      "source": "work/v15-materials/05_tops/tops_combined.png"
+    },
+    {
+      "id": "bottom-plaid",
+      "name": "酒紅格紋短裙",
+      "category": "bottom",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/bottom-plaid-thumb.webp",
+      "referenceImage": "assets/magic-workshop/bottom-plaid.webp",
+      "transparentLayer": null,
+      "promptDescription": "酒紅格紋短裙",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "dress"
+      ],
+      "legacyId": "bottom-plaid",
+      "source": "work/v15-materials/07_bottoms/bottoms_combined.png"
+    },
+    {
+      "id": "bottom-m-chino",
+      "name": "奶油卡其短褲",
+      "category": "bottom",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/bottom-m-chino-thumb.webp",
+      "referenceImage": "assets/magic-workshop/bottom-m-chino.webp",
+      "transparentLayer": null,
+      "promptDescription": "奶油卡其短褲",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "dress"
+      ],
+      "legacyId": "bottom-m-chino",
+      "source": "work/v15-materials/07_bottoms/bottoms_combined.png"
+    },
+    {
+      "id": "bottom-m-check",
+      "name": "焦糖格紋短褲",
+      "category": "bottom",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/bottom-m-check-thumb.webp",
+      "referenceImage": "assets/magic-workshop/bottom-m-check.webp",
+      "transparentLayer": null,
+      "promptDescription": "焦糖格紋短褲",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "dress"
+      ],
+      "legacyId": "bottom-m-check",
+      "source": "work/v15-materials/07_bottoms/bottoms_combined.png"
+    },
+    {
+      "id": "dress-cream",
+      "name": "香草緞面洋裝",
+      "category": "dress",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/dress-cream-thumb.webp",
+      "referenceImage": "assets/magic-workshop/dress-cream.webp",
+      "transparentLayer": null,
+      "promptDescription": "香草緞面洋裝",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "top",
+        "bottom"
+      ],
+      "legacyId": "dress-cream",
+      "source": "work/v15-materials/06_dresses/dresses_final.png"
+    },
+    {
+      "id": "outer-cape",
+      "name": "蝴蝶結蕾絲披肩",
+      "category": "outer",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/outer-cape-thumb.webp",
+      "referenceImage": "assets/magic-workshop/outer-cape.webp",
+      "transparentLayer": null,
+      "promptDescription": "蝴蝶結蕾絲披肩",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [
+        "F03_crimson_snow_christmas_dress"
+      ],
+      "legacyId": "outer-cape",
+      "source": "work/v15-materials/13_references/accessories_plain.png"
+    },
+    {
+      "id": "outer-m-cape",
+      "name": "星紋披風",
+      "category": "outer",
+      "genderCompatibility": [
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/outer-m-cape-thumb.webp",
+      "referenceImage": "assets/magic-workshop/outer-m-cape.webp",
+      "transparentLayer": null,
+      "promptDescription": "星紋披風",
+      "colorOptions": [],
+      "tags": [
+        "披肩"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "outer-m-cape",
+      "source": "work/v15-materials/13_references/male_outerwear_plain.png"
+    },
+    {
+      "id": "socks-lace",
+      "name": "白蕾絲長襪",
+      "category": "socks",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/socks-lace-thumb.webp",
+      "referenceImage": "assets/magic-workshop/socks-lace.webp",
+      "transparentLayer": null,
+      "promptDescription": "白蕾絲長襪",
+      "colorOptions": [],
+      "tags": [
+        "長襪"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "socks-lace",
+      "source": "work/v15-materials/09_socks/socks_tights.png"
+    },
+    {
+      "id": "socks-moon",
+      "name": "星月短襪",
+      "category": "socks",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/socks-moon-thumb.webp",
+      "referenceImage": "assets/magic-workshop/socks-moon.webp",
+      "transparentLayer": null,
+      "promptDescription": "星月短襪",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "socks-moon",
+      "source": "work/v15-materials/09_socks/socks_tights.png"
+    },
+    {
+      "id": "shoe-winter",
+      "name": "雪球紅蝴蝶結靴",
+      "category": "shoes",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/shoe-winter-thumb.webp",
+      "referenceImage": "assets/magic-workshop/shoe-winter.webp",
+      "transparentLayer": null,
+      "promptDescription": "雪球紅蝴蝶結靴",
+      "colorOptions": [],
+      "tags": [
+        "短靴"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "shoe-winter",
+      "source": "work/v15-materials/13_references/shoes_front_plain.png"
+    },
+    {
+      "id": "shoe-loafer",
+      "name": "咖啡流蘇樂福鞋",
+      "category": "shoes",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/shoe-loafer-thumb.webp",
+      "referenceImage": "assets/magic-workshop/shoe-loafer.webp",
+      "transparentLayer": null,
+      "promptDescription": "咖啡流蘇樂福鞋",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "shoe-loafer",
+      "source": "work/v15-materials/13_references/shoes_front_plain.png"
+    },
+    {
+      "id": "head-tartan",
+      "name": "玫瑰格紋髮結",
+      "category": "head",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/head-tartan-thumb.webp",
+      "referenceImage": "assets/magic-workshop/head-tartan.webp",
+      "transparentLayer": null,
+      "promptDescription": "玫瑰格紋髮結",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "head-tartan",
+      "source": "work/v15-materials/11_accessories/accessories_combined.png"
+    },
+    {
+      "id": "head-knit",
+      "name": "奶油麻花毛帽",
+      "category": "head",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/head-knit-thumb.webp",
+      "referenceImage": "assets/magic-workshop/head-knit.webp",
+      "transparentLayer": null,
+      "promptDescription": "奶油麻花毛帽",
+      "colorOptions": [],
+      "tags": [
+        "帽子"
+      ],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "head-knit",
+      "source": "work/v15-materials/13_references/accessories_plain.png"
+    },
+    {
+      "id": "ear-moon",
+      "name": "銀月左耳飾",
+      "category": "ear",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/ear-moon-thumb.webp",
+      "referenceImage": "assets/magic-workshop/ear-moon.webp",
+      "transparentLayer": null,
+      "promptDescription": "銀月左耳飾",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "ear-moon",
+      "source": "work/v15-materials/13_references/accessories_plain.png"
+    },
+    {
+      "id": "neck-star",
+      "name": "金星垂墜項鍊",
+      "category": "neck",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/neck-star-thumb.webp",
+      "referenceImage": "assets/magic-workshop/neck-star.webp",
+      "transparentLayer": null,
+      "promptDescription": "金星垂墜項鍊",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "neck-star",
+      "source": "work/v15-materials/11_accessories/accessories_combined.png"
+    },
+    {
+      "id": "carry-lantern",
+      "name": "暖光提燈",
+      "category": "accessory",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/carry-lantern-thumb.webp",
+      "referenceImage": "assets/magic-workshop/carry-lantern.webp",
+      "transparentLayer": null,
+      "promptDescription": "暖光提燈",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "carry-lantern",
+      "source": "work/v15-materials/11_accessories/accessories_combined.png"
+    },
+    {
+      "id": "carry-bunny",
+      "name": "緞帶兔兔玩偶",
+      "category": "accessory",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/carry-bunny-thumb.webp",
+      "referenceImage": "assets/magic-workshop/carry-bunny.webp",
+      "transparentLayer": null,
+      "promptDescription": "緞帶兔兔玩偶",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "legacyId": "carry-bunny",
+      "source": "work/v15-materials/11_accessories/accessories_combined.png"
+    },
+    {
+      "id": "F03_crimson_snow_christmas_dress",
+      "name": "緋雪聖誕禮裙",
+      "category": "dress",
+      "genderCompatibility": [
+        "female"
+      ],
+      "thumbnail": "assets/magic-workshop/F03_crimson_snow_christmas_dress-thumb.webp",
+      "referenceImage": "assets/magic-workshop/F03_crimson_snow_christmas_dress.webp",
+      "transparentLayer": {
+        "path": "assets/dressup/f03-dress-aligned.png",
+        "rect": [
+          0,
+          0,
+          1086,
+          1448
+        ]
+      },
+      "promptDescription": "緋雪聖誕禮裙，緋紅裙身、白色毛絨滾邊及完整披肩",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "approved",
+      "conflicts": [
+        "top",
+        "bottom",
+        "outer"
+      ],
+      "source": "assets/dressup/f03-dress-aligned.png"
+    },
+    {
+      "id": "background-boutique",
+      "name": "聖誕小舖",
+      "category": "background",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": "assets/magic-workshop/background-boutique-thumb.webp",
+      "referenceImage": "assets/magic-workshop/background-boutique.webp",
+      "transparentLayer": null,
+      "promptDescription": "暖色洛可可聖誕小舖，地毯、金框和柔和燈光",
+      "colorOptions": [],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "reference-only",
+      "conflicts": [],
+      "source": "assets/dressup/boutique.webp"
+    },
+    {
+      "id": "hairColor-0",
+      "name": "香檳金",
+      "category": "hairColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "香檳金（#e9bd91）",
+      "colorOptions": [
+        {
+          "name": "香檳金",
+          "hex": "#e9bd91"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#e9bd91"
+    },
+    {
+      "id": "hairColor-1",
+      "name": "霧玫瑰粉",
+      "category": "hairColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "霧玫瑰粉（#cb839c）",
+      "colorOptions": [
+        {
+          "name": "霧玫瑰粉",
+          "hex": "#cb839c"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#cb839c"
+    },
+    {
+      "id": "hairColor-2",
+      "name": "深棕",
+      "category": "hairColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "深棕（#58342c）",
+      "colorOptions": [
+        {
+          "name": "深棕",
+          "hex": "#58342c"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#58342c"
+    },
+    {
+      "id": "hairColor-3",
+      "name": "黑色",
+      "category": "hairColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "黑色（#26212b）",
+      "colorOptions": [
+        {
+          "name": "黑色",
+          "hex": "#26212b"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#26212b"
+    },
+    {
+      "id": "irisColor-0",
+      "name": "蜜糖金",
+      "category": "irisColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "蜜糖金（#bc7e35）",
+      "colorOptions": [
+        {
+          "name": "蜜糖金",
+          "hex": "#bc7e35"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#bc7e35"
+    },
+    {
+      "id": "irisColor-1",
+      "name": "莓果紫",
+      "category": "irisColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "莓果紫（#876293）",
+      "colorOptions": [
+        {
+          "name": "莓果紫",
+          "hex": "#876293"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#876293"
+    },
+    {
+      "id": "irisColor-2",
+      "name": "松針綠",
+      "category": "irisColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "松針綠（#4d7660）",
+      "colorOptions": [
+        {
+          "name": "松針綠",
+          "hex": "#4d7660"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#4d7660"
+    },
+    {
+      "id": "irisColor-3",
+      "name": "冬夜藍",
+      "category": "irisColor",
+      "genderCompatibility": [
+        "female",
+        "male"
+      ],
+      "thumbnail": null,
+      "referenceImage": null,
+      "transparentLayer": null,
+      "promptDescription": "冬夜藍（#415d98）",
+      "colorOptions": [
+        {
+          "name": "冬夜藍",
+          "hex": "#415d98"
+        }
+      ],
+      "tags": [],
+      "enabled": true,
+      "referenceStatus": "reference-ready",
+      "layerStatus": "not-applicable",
+      "conflicts": [],
+      "swatch": "#415d98"
+    }
+  ],
+  "livePreview": {
+    "frames": {
+      "female": [
+        -85,
+        -75,
+        1256,
+        1595
+      ],
+      "male": [
+        -90,
+        -155,
+        1780,
+        2245
+      ]
+    },
+    "canvases": {
+      "female": [
+        1086,
+        1448
+      ],
+      "male": [
+        1600,
+        2000
+      ]
+    },
+    "femaleRearMask": "assets/magic-workshop/female-rear-occlusion.png",
+    "approvedPairs": {
+      "H01": [
+        "H01-front"
+      ],
+      "H02": [
+        "F02",
+        "F03",
+        "F04",
+        "F08",
+        "F09",
+        "F14"
+      ]
+    },
+    "hairAndDressPairs": [
+      [
+        "H01",
+        "H01-front",
+        "F03_crimson_snow_christmas_dress"
+      ]
+    ]
+  },
+  "themes": [
+    {
+      "id": "snow",
+      "name": "緋雪舞會",
+      "body": "female",
+      "materials": [
+        "H01",
+        "H01-front",
+        "F03_crimson_snow_christmas_dress",
+        "hairColor-0",
+        "irisColor-0",
+        "head-tartan",
+        "shoe-winter",
+        "background-boutique"
+      ]
+    },
+    {
+      "id": "rose",
+      "name": "玫瑰冬日",
+      "body": "female",
+      "materials": [
+        "H02",
+        "F02",
+        "top-rose",
+        "bottom-plaid",
+        "hairColor-1",
+        "socks-lace",
+        "eyes-almond"
+      ]
+    },
+    {
+      "id": "lantern",
+      "name": "冬夜提燈",
+      "body": "male",
+      "materials": [
+        "M01",
+        "F08",
+        "top-m-brown",
+        "bottom-m-check",
+        "outer-m-cape",
+        "hairColor-2",
+        "shoe-loafer",
+        "carry-lantern"
+      ]
+    }
+  ],
+  "generation": {
+    "enabled": false,
+    "transport": "disabled",
+    "endpoint": null
+  }
+}

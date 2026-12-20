@@ -1,0 +1,120 @@
+{
+  "status": "implementation-asset-map",
+  "route": "existing settings dialog",
+  "nameplate": {
+    "asset": "assets/ui/gilded/traveler-nameplate.png",
+    "avatarCenterNormalized": [
+      0.182,
+      0.508
+    ],
+    "avatarDiameterRelativeToWidth": 0.242,
+    "note": "名牌中的文字、貨幣、稱號徽章和頭像均由 DOM 動態呈現，不烘焙進背景圖。長暱稱視空間截斷並保留可存取完整名稱；不擠壓音樂、音效與設定按鈕。"
+  },
+  "avatars": [
+    {
+      "id": "char.lemon",
+      "name": "檸檬",
+      "source": "assets/story/lemon/neutral.webp",
+      "crop": [
+        92,
+        8,
+        419,
+        335
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/lemon.webp"
+    },
+    {
+      "id": "char.amon",
+      "name": "阿檬",
+      "source": "assets/story/transparent/amon.webp",
+      "crop": [
+        99,
+        18,
+        426,
+        345
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/amon.webp"
+    },
+    {
+      "id": "char.lemonade",
+      "name": "蕾夢",
+      "source": "assets/story/transparent/lemonade.webp",
+      "crop": [
+        100,
+        13,
+        427,
+        340
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/lemonade.webp"
+    },
+    {
+      "id": "char.lime",
+      "name": "小萊姆",
+      "source": "assets/story/transparent/lime.webp",
+      "crop": [
+        103,
+        8,
+        430,
+        335
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/lime.webp"
+    },
+    {
+      "id": "char.aurie",
+      "name": "歐芮",
+      "source": "assets/story/transparent/aurie.webp",
+      "crop": [
+        112,
+        10,
+        439,
+        337
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/aurie.webp"
+    },
+    {
+      "id": "char.blueberry",
+      "name": "藍莓",
+      "source": "assets/story/transparent/blueberry.webp",
+      "crop": [
+        110,
+        10,
+        437,
+        337
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/blueberry.webp"
+    },
+    {
+      "id": "char.amber",
+      "name": "阿珀",
+      "source": "assets/story/transparent/amber.webp",
+      "crop": [
+        109,
+        10,
+        436,
+        337
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/amber.webp"
+    },
+    {
+      "id": "char.xiaoxu",
+      "name": "小序",
+      "source": "assets/story/xiaoxu-neutral.webp",
+      "crop": [
+        9,
+        0,
+        184,
+        175
+      ],
+      "image": "assets/ui/gilded/traveler-avatars/xiaoxu.webp"
+    }
+  ],
+  "cropFormat": "left, top, right, bottom in source image pixels; CSS presentation only; do not modify canonical assets",
+  "proposedBehavior": {
+    "default": "保留原預設檸檬幣頭像",
+    "selection": "可選居民、預設或上傳圖片；頭像選擇與原遊客分身資料獨立，選擇後同步更新預覽與 HUD。新增功能尚未實裝。",
+    "custom": "僅使用瀏覽器本機使用者選取檔案，不連接外部服務；驗證圖片格式與可解碼性，限制輸入尺寸及壓縮後儲存量，確保舊存檔相容。儲存失敗保留原頭像。頭像是否隨 JSON 匯出需在實裝時確認。",
+    "title": "保留現有管理稱號入口與第29頁同步；使用目前裝備稱號對應徽章，不另新增獨立裝備欄。",
+    "existing": "保留暱稱20字與儲存暱稱、條件式遊客分身、匯出與備份、匯入確認、雙重確認重置、原音訊設定與樂園音樂製作與致謝；不得改動秘密會議室入口、觸發條件。"
+  },
+  "note": "image 為既有正式立繪的原核准裁切衍生圖，保留原素材。source/crop 供查證。"
+}

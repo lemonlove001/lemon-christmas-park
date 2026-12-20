@@ -1,0 +1,145 @@
+#venue[data-venue="exchange"] {
+  --shop-ink: #563646;
+  --shop-gold: #c5a17b;
+  --shop-paper: linear-gradient(155deg,#fff9ed,#f0e1ce);
+  justify-content: start;
+  gap: .45rem;
+  padding-block-end: 1rem;
+  background: radial-gradient(ellipse at top,#77566e,#44354e 38rem);
+}
+#venue[data-venue="exchange"]::after { background: none; }
+#venue[data-venue="exchange"] .scene-art {
+  height: clamp(235px,60vw,355px);
+  background-position: center 54%;
+  background-size: cover;
+  mask-image: linear-gradient(#000 0 84%,transparent 100%);
+}
+#venue[data-venue="exchange"] .scene-head {
+  display: grid;
+  min-height: clamp(218px,58vw,342px);
+  width: min(100%,67rem);
+  grid-template-columns: max-content minmax(0,1fr);
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  gap: .12rem .45rem;
+  padding: .4rem clamp(.55rem,2vw,1.2rem) .38rem;
+  margin-inline: auto;
+}
+#venue[data-venue="exchange"] .scene-head > a {
+  min-height: 44px;
+  padding-inline: .52rem;
+  font-size: clamp(.72rem,2.8vw,.86rem);
+  border: 1px solid var(--shop-gold);
+  background: var(--shop-paper);
+}
+#venue[data-venue="exchange"] #venue-title {
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  width: min(100%,23rem);
+  min-height: 58px;
+  aspect-ratio: 3;
+  margin: 0;
+  padding: .25em 10% 0;
+  border: 0;
+  background: url("./assets/ui/gilded/exchange/shop-title.png") center / 100% 100% no-repeat;
+  color: var(--shop-ink);
+  font: 800 clamp(1rem,4.85vw,1.86rem) / 1.2 var(--gilt-serif);
+  letter-spacing: .045em;
+  text-align: center;
+  text-shadow: none;
+}
+.exchange-keeper {
+  grid-column: 1 / -1;
+  align-self: end;
+  display: grid;
+  grid-template-columns: minmax(0,.9fr) minmax(0,1.78fr);
+  align-items: end;
+  gap: clamp(.3rem,2vw,.8rem);
+  color: var(--shop-ink);
+}
+.exchange-keeper img {
+  display: block;
+  width: 100%;
+  max-height: clamp(111px,35vw,212px);
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 3px 5px #50304565);
+}
+.exchange-keeper div {
+  padding: .45rem .62rem;
+  border: 3px double var(--shop-gold);
+  border-radius: .8rem;
+  background: var(--shop-paper);
+  box-shadow: 0 2px 7px #2d203a4c;
+}
+.exchange-keeper strong { font-family: var(--gilt-serif); color: #805168; }
+.exchange-keeper p { margin: .1rem 0 0; font-size: clamp(.82rem,3.3vw,.98rem); line-height: 1.45; }
+
+#venue[data-venue="exchange"] #venue-panel {
+  width: min(100% - 1rem,66rem);
+  margin-inline: auto;
+  display: grid;
+  gap: .65rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.exchange-tools {
+  padding: .46rem .56rem;
+  border: 3px double var(--shop-gold);
+  border-radius: .87rem;
+  background: var(--shop-paper);
+  color: var(--shop-ink);
+  box-shadow: 0 3px 8px #2b1e34a0;
+}
+.exchange-wallet {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .32rem .55rem;
+  padding-bottom: .35rem;
+  border-bottom: 1px solid #d2b592;
+}
+.exchange-wallet a { min-height: 44px; font-size: .86rem; padding-inline: .54rem; }
+.exchange-shards { display: grid; grid-template-columns: auto minmax(0,1fr); grid-template-areas: "art title" "art amount"; align-items: center; gap: 0 .28rem; }
+.exchange-shards > strong { grid-area: title; font-size: .75rem; color: #795366; }
+.exchange-shards .festival-currency { display: contents; }
+.exchange-shards .festival-currency img { grid-area: art; width: 29px; height: 29px; }
+.exchange-shards .festival-currency span { grid-area: amount; font-size: clamp(.95rem,4.2vw,1.25rem); font-weight: 850; line-height: 1.1; overflow-wrap: anywhere; }
+.exchange-filters { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .28rem; margin-top: .32rem; }
+.exchange-filters .festival-select { min-width: 0; font-size: .75rem; }
+.exchange-filters select { width: 100%; min-width: 0; min-height: 44px; padding-inline: .26rem; font-size: .78rem; }
+.exchange-shelf { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+.exchange-shelf .collection-card {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-width: 0;
+  gap: .25rem;
+  padding: .35rem;
+  border: 3px double var(--shop-gold);
+  border-radius: .85rem;
+  background: var(--shop-paper);
+  color: var(--shop-ink);
+  box-shadow: 0 3px 8px #30213760;
+}
+.exchange-shelf .collection-card-media { aspect-ratio: 1.2; padding: .24rem; border: 1px solid #d6b8a9; border-radius: .55rem; background: #efe1df; }
+.exchange-shelf .collection-card-media img { object-fit: contain; }
+.exchange-shelf .collection-card-info { padding: .25rem .16rem; min-width: 0; }
+.exchange-shelf .collection-card-name { min-height: 0; margin: 0 0 .24rem; font-size: clamp(.84rem,3.9vw,1.12rem); line-height: 1.3; }
+.exchange-shelf .collection-card-meta { gap: .22rem; }
+.exchange-shelf .collection-card-meta .festival-currency { flex-basis: 100%; padding-top: .25rem; border-top: 1px solid #dcc4a9; }
+.exchange-shelf .collection-card-actions { padding: 0; }
+.exchange-shelf .collection-card-actions .story-button { width: 100%; min-height: 44px; border: 1px solid #9a6f67; border-radius: .58rem; background: #855469; color: #fff6eb; }
+.exchange-shelf .collection-card-actions .story-button:disabled { background: #e6dbd6; color: #6f5962; border-color: #c4afa5; opacity: 1; }
+.exchange-shelf .festival-notice { grid-column: 1 / -1; }
+@media(min-width: 740px) {
+  .exchange-shelf { grid-template-columns: repeat(auto-fill,minmax(175px,1fr)); }
+  #venue[data-venue="exchange"] .scene-art { background-position: center 43%; }
+  .exchange-keeper { grid-template-columns: minmax(0,13rem) minmax(0,27rem); justify-content: start; }
+}
+@media(max-width: 310px) {
+  .exchange-filters { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .exchange-shelf { grid-template-columns: minmax(0,1fr); }
+}

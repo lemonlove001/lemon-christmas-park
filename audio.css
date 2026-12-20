@@ -1,0 +1,50 @@
+/* The compact audio controls share the park's existing dialog and HUD styling. */
+.title-audio {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .3rem .55rem;
+  margin: .35rem auto 0;
+}
+.title-audio button {
+  color: #fff2dc;
+  background: #4c3247ed;
+  border: 1px solid #f4cfaa9c;
+  border-radius: 999px;
+  min-height: 36px;
+  padding: .28rem .7rem;
+  font: inherit;
+  font-size: .81rem;
+  cursor: pointer;
+}
+.title-audio button:hover { background: #7b4869; }
+.title-audio button:focus-visible { outline: 2px solid #ffe6ab; outline-offset: 3px; }
+.title-audio button:disabled { opacity: .79; cursor: default; }
+.music-settings {
+  margin-block: .85rem .25rem;
+  padding: clamp(.65rem, 3vw, 1rem);
+  border: 1px solid #c69d7c;
+  border-radius: .9rem;
+  background: #fff2e7;
+  color: #523143;
+}
+.music-settings h3 { margin: 0 0 .7rem; }
+.music-now { display: grid; min-width: 0; overflow-wrap: anywhere; }
+.music-now > span, .music-status, .music-credit > span { font-size: .82rem; }
+.music-settings .music-status { margin: .3rem 0 .8rem; }
+.music-check { display: flex; gap: .55rem; align-items: center; min-height: 38px; }
+.music-check input { margin: 0; accent-color: #82546f; }
+.music-range { display:grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: .6rem; }
+.music-range input { grid-column: 1 / -1; width: 100%; margin: 0; min-height: 36px; accent-color: #82546f; }
+.music-percent { font-variant-numeric: tabular-nums; }
+.music-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin: .65rem 0; }
+.music-actions button[hidden] { display: none; }
+.music-credits { border-top: 1px solid #c69d7c; padding-top: .65rem; }
+.music-credits summary { cursor: pointer; font-weight: 700; }
+.music-credits ul { display: grid; gap: .65rem; margin: .6rem 0 0; padding: 0; list-style: none; }
+.music-credit { display: grid; gap: .15rem; padding: .5rem; border-radius: .45rem; background: #fae7dc; overflow-wrap: anywhere; }
+.music-credits a { color: #69405e; text-decoration: underline; text-underline-offset: .15em; }
+@media (max-height: 500px) and (orientation: landscape) {
+  .title-audio { margin-top: .2rem; }
+}
+
