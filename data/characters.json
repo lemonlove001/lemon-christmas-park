@@ -1,0 +1,51 @@
+[
+  {
+    "id": "LEMON",
+    "name": "檸檬",
+    "emoji": "🍋",
+    "color": "#D49AAE",
+    "personality": "甜美親切的樂園主人"
+  },
+  {
+    "id": "AMENG",
+    "name": "阿檬",
+    "emoji": "🍷",
+    "color": "#BD8F9F",
+    "personality": "沉穩溫柔，偶爾帶點壞心思"
+  },
+  {
+    "id": "REMENG",
+    "name": "蕾夢",
+    "emoji": "🎵",
+    "color": "#E8C991",
+    "personality": "甜美浪漫的駐唱歌手"
+  },
+  {
+    "id": "LIME",
+    "name": "小萊姆",
+    "emoji": "🍋‍🟩",
+    "color": "#B4CF86",
+    "personality": "活潑元氣的冬日精靈"
+  },
+  {
+    "id": "OURUI",
+    "name": "歐芮",
+    "emoji": "🍊",
+    "color": "#9CAEA5",
+    "personality": "文靜乖巧的乖乖牌"
+  },
+  {
+    "id": "BLUEBERRY",
+    "name": "藍莓",
+    "emoji": "🫐",
+    "color": "#939ACF",
+    "personality": "優雅端莊的大小姐"
+  },
+  {
+    "id": "APO",
+    "name": "阿珀",
+    "emoji": "🍎",
+    "color": "#963B50",
+    "personality": "酷帥成熟的大姊姊"
+  }
+]

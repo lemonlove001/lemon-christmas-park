@@ -1,0 +1,98 @@
+[
+  {
+    "id": "christmas_tree",
+    "name": "星願聖誕樹",
+    "rarity": "SR",
+    "image": "assets/furniture/christmas_tree.webp",
+    "placement": "floor",
+    "description": "聖誕樹頂端的星星收藏著旅人們的願望，每亮起一盞燈，就代表有一份幸福正在悄悄發芽。",
+    "displayName": "星願聖誕樹",
+    "composite": false,
+    "supportsItems": false,
+    "placementCalibration": "pending"
+  },
+  {
+    "id": "cream_sofa",
+    "name": "草莓奶油沙發",
+    "rarity": "R",
+    "image": "assets/furniture/cream_sofa.webp",
+    "placement": "floor",
+    "description": "柔軟得像一大塊草莓奶油蛋糕，是逛完樂園後最適合窩著休息的地方。",
+    "displayName": "草莓奶油沙發",
+    "composite": false,
+    "supportsItems": false,
+    "placementCalibration": "pending"
+  },
+  {
+    "id": "winter_fireplace",
+    "name": "暖冬星火壁爐",
+    "rarity": "SR",
+    "image": "assets/furniture/winter_fireplace.webp",
+    "placement": "againstWall",
+    "description": "據說這座壁爐的火焰從來不會熄滅，因為裡面燃燒的是大家在聖誕節收到的溫暖祝福。",
+    "displayName": "暖冬星火壁爐",
+    "composite": false,
+    "supportsItems": false,
+    "placementCalibration": "pending"
+  },
+  {
+    "id": "honey_round_table",
+    "name": "蜂蜜糖霜小圓桌",
+    "rarity": "N",
+    "image": "assets/furniture/honey_round_table.webp",
+    "placement": "floor",
+    "description": "小巧的圓桌剛好能放下一杯熱可可和一份甜點，也能盛放旅途中收集的珍貴回憶。",
+    "displayName": "蜂蜜糖霜小圓桌",
+    "composite": false,
+    "supportsItems": true,
+    "placementCalibration": "pending"
+  },
+  {
+    "id": "rose_bow_bed",
+    "name": "玫瑰蝴蝶結小床",
+    "rarity": "R",
+    "image": "assets/furniture/rose_bow_bed.webp",
+    "placement": "floor",
+    "description": "把今天的疲憊藏進柔軟被窩裡，今晚的夢境或許會通往另一座充滿糖果與星星的樂園。",
+    "displayName": "玫瑰蝴蝶結小床",
+    "composite": false,
+    "supportsItems": false,
+    "placementCalibration": "pending"
+  },
+  {
+    "id": "snowy_window",
+    "name": "冬日飄雪窗",
+    "rarity": "R",
+    "image": "assets/furniture/snowy_window.webp",
+    "placement": "wall",
+    "description": "無論小屋外面是什麼季節，只要透過這扇窗，就能看見樂園最美麗的飄雪夜晚。",
+    "displayName": "冬日飄雪窗",
+    "composite": false,
+    "supportsItems": false,
+    "placementCalibration": "pending"
+  },
+  {
+    "id": "lemon_rug",
+    "name": "檸檬奶霜地毯",
+    "rarity": "N",
+    "image": "assets/furniture/lemon_rug.webp",
+    "placement": "floor",
+    "description": "踩上去就像踏進一朵帶有檸檬香氣的奶油雲，連冬天冰冰冷冷的腳趾都能得到照顧。",
+    "displayName": "檸檬奶霜扶手椅與地毯",
+    "composite": true,
+    "supportsItems": false,
+    "placementCalibration": "pending"
+  },
+  {
+    "id": "starlight_display_cabinet",
+    "name": "星光珍藏展示櫃",
+    "rarity": "SR",
+    "image": "assets/furniture/starlight_display_cabinet.webp",
+    "placement": "againstWall",
+    "description": "每一件珍藏都有自己的故事，而這座展示櫃會替你保存那些值得反覆欣賞的聖誕奇遇。",
+    "displayName": "星光珍藏展示櫃",
+    "composite": false,
+    "supportsItems": true,
+    "placementCalibration": "pending"
+  }
+]

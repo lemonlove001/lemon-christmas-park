@@ -1,0 +1,212 @@
+[
+  {
+    "id": "LEMON_R_01",
+    "characterId": "LEMON",
+    "rarity": "R",
+    "name": "冬日檸檬糖",
+    "theme": "冬日針織穿搭",
+    "description": "冬日的街道飄著雪，口袋裡藏著幾顆檸檬糖。今天沒有必須完成的工作，只有值得慢慢享受的好心情。",
+    "dialogue": "今天的行程？當然是去買甜點，再找個暖暖的地方坐下來呀！",
+    "image": "assets/cards/lemon_r_01.webp"
+  },
+  {
+    "id": "LEMON_SR_01",
+    "characterId": "LEMON",
+    "rarity": "SR",
+    "name": "玫瑰糖霜的午後",
+    "theme": "洛可可甜點店主",
+    "description": "以玫瑰調香，以檸檬提味，再撒上一點甜甜的糖霜。檸檬的甜點店有一項不成文的規定：每位客人都值得被好好招待。",
+    "dialogue": "歡迎光臨！今天的隱藏菜單是玫瑰檸檬蛋糕，第一塊特別留給你。",
+    "image": "assets/cards/lemon_sr_01.webp"
+  },
+  {
+    "id": "LEMON_SSR_01",
+    "characterId": "LEMON",
+    "rarity": "SSR",
+    "name": "星願之境的女王",
+    "theme": "聖誕星願樂園女王",
+    "description": "傳說在聖誕鐘聲響起的那一刻，樂園女王會將旅人們的願望化為金色星光。每一顆星星，都承載著一份值得珍藏的幸福。",
+    "dialogue": "以星願之境女王的名義，願你的每一份期待，都能在這個冬天得到溫柔的回應。",
+    "image": "assets/cards/lemon_ssr_01.webp"
+  },
+  {
+    "id": "AMENG_R_01",
+    "characterId": "AMENG",
+    "rarity": "R",
+    "name": "暮色書報亭",
+    "theme": "復古文藝冬日穿搭",
+    "description": "雪落下來的時候，整條街都安靜了。阿檬停在街角的書報亭前，隨手翻開一本新到的雜誌，像是在等人，又像只是享受這一刻的寧靜。",
+    "dialogue": "天冷了，別站太久。要不要一起走一段？",
+    "image": "assets/cards/ameng_r_01.webp"
+  },
+  {
+    "id": "AMENG_SR_01",
+    "characterId": "AMENG",
+    "rarity": "SR",
+    "name": "午夜酒香",
+    "theme": "復古酒館調飲師",
+    "description": "聖誕夜的酒館總比平時熱鬧一些。阿檬仔細確認著今晚的酒單，吧檯上早已備好特別調製的節日飲品，等待每一位踏著雪花而來的客人。",
+    "dialogue": "今晚想喝點什麼？放心，無酒精的特調我也替你準備好了。",
+    "image": "assets/cards/ameng_sr_01.webp"
+  },
+  {
+    "id": "AMENG_SSR_01",
+    "characterId": "AMENG",
+    "rarity": "SSR",
+    "name": "午夜幻夢",
+    "theme": "午夜幻夢魔術師",
+    "description": "午夜的鐘聲尚未響起，劇院的最後一場演出才正要開始。沒有人知道那位魔術師究竟藏起了什麼，只記得他微笑著翻開紙牌，整座舞台便落下了漫天星光。",
+    "dialogue": "選一張牌吧。今晚的奇蹟，說不定早就藏在你的手中了。",
+    "image": "assets/cards/ameng_ssr_01.webp"
+  },
+  {
+    "id": "REMENG_R_01",
+    "characterId": "REMENG",
+    "rarity": "R",
+    "name": "雪絨小夜曲",
+    "theme": "冬日音樂系日常",
+    "description": "雪花輕輕落在曲譜上，蕾夢哼著尚未完成的旋律，腳步也不自覺變得輕快。她想在聖誕節來臨之前，寫出一首能讓大家微笑的歌曲。",
+    "dialogue": "啦啦啦～咦，被你聽見了？那你就是這首新歌的第一位聽眾囉！",
+    "image": "assets/cards/remeng_r_01.webp"
+  },
+  {
+    "id": "REMENG_SR_01",
+    "characterId": "REMENG",
+    "rarity": "SR",
+    "name": "玫瑰圓舞曲",
+    "theme": "復古音樂沙龍",
+    "description": "窗外白雪紛飛，玫瑰花香伴隨悠揚的歌聲，在古典音樂沙龍裡緩緩散開。這是一場沒有華麗舞台、只為知音而唱的冬日音樂會。",
+    "dialogue": "今天想聽什麼歌呢？坐近一點吧，這裡的位置特別為你留著。",
+    "image": "assets/cards/remeng_sr_01.webp"
+  },
+  {
+    "id": "REMENG_SSR_01",
+    "characterId": "REMENG",
+    "rarity": "SSR",
+    "name": "聖誕八音盒歌姬",
+    "theme": "夢幻八音盒舞台",
+    "description": "當聖誕八音盒的發條開始轉動，沉睡的音符化為璀璨星光。蕾夢站在金色舞台中央，將所有未曾說出口的祝福，編織成一首只在聖夜響起的歌。",
+    "dialogue": "燈光準備，旋律響起！接下來這首歌，獻給今晚來到樂園的每一個你。",
+    "image": "assets/cards/remeng_ssr_01.webp"
+  },
+  {
+    "id": "LIME_R_01",
+    "characterId": "LIME",
+    "rarity": "R",
+    "name": "雪松鈴聲",
+    "theme": "聖誕樹裝飾小幫手",
+    "description": "雪落下來的時候，小萊姆總是第一個衝進廣場。燈串、彩球、緞帶和鈴鐺，全都要親手掛上去，這樣才有真正的聖誕氣氛。",
+    "dialogue": "這裡還差一顆星星！啊，還有那邊的燈串也要亮起來才行！",
+    "image": "assets/cards/lime_r_01.webp"
+  },
+  {
+    "id": "LIME_SR_01",
+    "characterId": "LIME",
+    "rarity": "SR",
+    "name": "冬青禮物信差",
+    "theme": "聖誕森林送禮信差",
+    "description": "有人說，只要在雪夜裡看見小萊姆的身影，就代表聖誕老人已經悄悄把祝福送到了。她抱著滿懷禮物，跑過林間小路時，連雪花都像在替她鼓掌。",
+    "dialogue": "這份禮物是給你的！要小心拿好喔，裡面裝著今天最重要的驚喜！",
+    "image": "assets/cards/lime_sr_01.webp"
+  },
+  {
+    "id": "LIME_SSR_01",
+    "characterId": "LIME",
+    "rarity": "SSR",
+    "name": "極光馴鹿使者",
+    "theme": "極光雪原聖夜使者",
+    "description": "在極光照亮雪原的聖夜裡，馴鹿的鈴聲會先傳來，接著才會看見她的身影。小萊姆帶著滿天祝福穿越寒夜，把最閃亮的奇蹟送到每一位旅人身邊。",
+    "dialogue": "跟上我吧！今晚的雪原盡頭，還有一場只屬於聖誕夜的奇蹟在等著你！",
+    "image": "assets/cards/lime_ssr_01.webp"
+  },
+  {
+    "id": "OURUI_R_01",
+    "characterId": "OURUI",
+    "rarity": "R",
+    "name": "冬日圖書館的秘密",
+    "theme": "復古古典學院制服",
+    "description": "圖書館最深處的書架上，藏著一本只有聖誕節才會出現的故事書。歐芮已經替它整理好書籤，只等一位願意陪她讀完故事的旅人。",
+    "dialogue": "噓……這本書是我們之間的小秘密，不可以告訴其他人喔。",
+    "image": "assets/cards/ourui_r_01.webp"
+  },
+  {
+    "id": "OURUI_SR_01",
+    "characterId": "OURUI",
+    "rarity": "SR",
+    "name": "暖絨聖誕手帖",
+    "theme": "壁爐旁的聖誕手作",
+    "description": "每一封賀卡都經過仔細挑選，每一個蝴蝶結都打得端端正正。歐芮想把平日不好意思說出口的祝福，全部藏進這些小小的信封裡。",
+    "dialogue": "這封是特別為你準備的……希望你會喜歡。",
+    "image": "assets/cards/ourui_sr_01.webp"
+  },
+  {
+    "id": "OURUI_SSR_01",
+    "characterId": "OURUI",
+    "rarity": "SSR",
+    "name": "翡翠與金星的預言",
+    "theme": "冬夜星辰占卜師",
+    "description": "一隻眼睛映照著翡翠色的命運，另一隻眼睛收藏著金色的未來。在冬至過後最明亮的星夜，歐芮會悄悄翻開星圖，替旅人尋找下一年的幸運星。",
+    "dialogue": "讓我看看你的星星……啊，原來是一個很溫柔的未來呢。",
+    "image": "assets/cards/ourui_ssr_01.webp"
+  },
+  {
+    "id": "BLUEBERRY_R_01",
+    "characterId": "BLUEBERRY",
+    "rarity": "R",
+    "name": "雪庭茶會",
+    "theme": "雪中庭院下午茶",
+    "description": "冬日的下午總該配上一杯熱茶。藍莓坐在積雪覆蓋的庭院裡，靜靜等著茶香變暖，也等著某位遲到的客人來赴約。",
+    "dialogue": "茶還是熱的，慢慢來也沒關係。",
+    "image": "assets/cards/blueberry_r_01.webp"
+  },
+  {
+    "id": "BLUEBERRY_SR_01",
+    "characterId": "BLUEBERRY",
+    "rarity": "SR",
+    "name": "聖夜月光舞會",
+    "theme": "聖誕舞會千金",
+    "description": "鐘聲響起前的舞會廳裡，藍莓總是最安靜的那一位。她提著裙襬站在燈光下，像月光落進聖誕夜裡，溫柔得讓人不敢驚動。",
+    "dialogue": "這支舞……如果你願意的話，我可以陪你跳完。",
+    "image": "assets/cards/blueberry_sr_01.webp"
+  },
+  {
+    "id": "BLUEBERRY_SSR_01",
+    "characterId": "BLUEBERRY",
+    "rarity": "SSR",
+    "name": "冰晶薔薇的千金",
+    "theme": "冰晶薔薇冬夜禮服",
+    "description": "她的名字像冬夜裡一枚安靜發亮的寶石。當雪落在玫瑰窗前，藍莓提起裙襬回眸的那一刻，連整座樂園都像被霜色月光輕輕覆過。",
+    "dialogue": "今夜的雪很美……若你願意，就陪我多看一會兒吧。",
+    "image": "assets/cards/blueberry_ssr_01.webp"
+  },
+  {
+    "id": "APO_R_01",
+    "characterId": "APO",
+    "rarity": "R",
+    "name": "冬日公路情書",
+    "theme": "美式復古騎士裝",
+    "description": "比起待在暖洋洋的室內，阿珀更喜歡冬日公路上的自由。後座的禮物早已準備妥當，至於下一站是哪裡，就交給今天的心情決定吧。",
+    "dialogue": "上車吧，安全帽戴好。姊姊帶你去兜風。",
+    "image": "assets/cards/apo_r_01.webp"
+  },
+  {
+    "id": "APO_SR_01",
+    "characterId": "APO",
+    "rarity": "SR",
+    "name": "聖夜秘密行動",
+    "theme": "聖誕秘密特務",
+    "description": "代號「紅蘋果」的秘密特務接到了一項特殊任務：在午夜鐘聲響起之前，將神秘禮物送達指定地點。至於公事箱裡究竟裝著什麼？那可是最高機密。",
+    "dialogue": "噓，任務內容保密。不過看在你這麼可愛的份上，倒是可以讓你當我的助手。",
+    "image": "assets/cards/apo_sr_01.webp"
+  },
+  {
+    "id": "APO_SSR_01",
+    "characterId": "APO",
+    "rarity": "SSR",
+    "name": "緋紅禁果",
+    "theme": "暗黑童話禁果主人",
+    "description": "冬夜森林的盡頭，有一座被荊棘與紅蘋果包圍的古老莊園。傳聞莊園主人收藏著世間最珍貴的果實，只要得到她的青睞，便能獲贈一份意想不到的奇蹟。",
+    "dialogue": "呵，盯著姊姊看這麼久……究竟是想要蘋果，還是想要別的禮物呢？",
+    "image": "assets/cards/apo_ssr_01.webp"
+  }
+]

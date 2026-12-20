@@ -1,0 +1,38 @@
+[
+  {
+    "id": "entrance",
+    "name": "樂園入口",
+    "image": "assets/backgrounds/entrance.webp",
+    "interactiveRoom": false
+  },
+  {
+    "id": "gacha_plaza",
+    "name": "抽卡廣場",
+    "image": "assets/backgrounds/gacha_plaza.webp",
+    "interactiveRoom": false
+  },
+  {
+    "id": "minigame_plaza",
+    "name": "遊戲廣場",
+    "image": "assets/backgrounds/minigame_plaza.webp",
+    "interactiveRoom": false
+  },
+  {
+    "id": "cottage_entrance",
+    "name": "小屋園區入口",
+    "image": "assets/backgrounds/cottage_entrance.webp",
+    "interactiveRoom": false
+  },
+  {
+    "id": "cottage_showcase",
+    "name": "小屋佈置展示",
+    "image": "assets/backgrounds/cottage_showcase.webp",
+    "interactiveRoom": false
+  },
+  {
+    "id": "cottage_empty",
+    "name": "無窗空房；唯一正式可佈置背景",
+    "image": "assets/backgrounds/cottage_empty.webp",
+    "interactiveRoom": true
+  }
+]

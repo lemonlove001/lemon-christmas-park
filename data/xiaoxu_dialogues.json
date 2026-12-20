@@ -1,0 +1,384 @@
+{
+  "version": "1.0.0-preview",
+  "atlas": {
+    "columns": 8,
+    "rows": 11,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 2288
+  },
+  "states": {
+    "idle": {
+      "row": 0,
+      "frames": 6,
+      "frameMs": 420,
+      "type": "animation"
+    },
+    "running-right": {
+      "row": 1,
+      "frames": 8,
+      "frameMs": 105,
+      "type": "animation"
+    },
+    "running-left": {
+      "row": 2,
+      "frames": 8,
+      "frameMs": 105,
+      "type": "animation"
+    },
+    "waving": {
+      "row": 3,
+      "frames": 4,
+      "frameMs": 220,
+      "type": "animation"
+    },
+    "jumping": {
+      "row": 4,
+      "frames": 5,
+      "frameMs": 135,
+      "type": "animation"
+    },
+    "failed": {
+      "row": 5,
+      "frames": 8,
+      "frameMs": 190,
+      "type": "animation"
+    },
+    "waiting": {
+      "row": 6,
+      "frames": 6,
+      "frameMs": 300,
+      "type": "animation"
+    },
+    "running": {
+      "row": 7,
+      "frames": 6,
+      "frameMs": 160,
+      "type": "animation"
+    },
+    "review": {
+      "row": 8,
+      "frames": 6,
+      "frameMs": 240,
+      "type": "animation"
+    },
+    "look-row-9": {
+      "row": 9,
+      "frames": 8,
+      "frameMs": null,
+      "type": "direction"
+    },
+    "look-row-10": {
+      "row": 10,
+      "frames": 8,
+      "frameMs": null,
+      "type": "direction"
+    }
+  },
+  "interactions": [
+    {
+      "id": "pet",
+      "label": "摸摸小序",
+      "emoji": "💕",
+      "state": "idle",
+      "lines": [
+        {
+          "id": "xs_pet_01",
+          "text": "嘿嘿……再摸一下下就好！"
+        },
+        {
+          "id": "xs_pet_02",
+          "text": "小序今天的可愛值又增加了！"
+        },
+        {
+          "id": "xs_pet_03",
+          "text": "這是給認真工作的小序的獎勵嗎？"
+        },
+        {
+          "id": "xs_pet_04",
+          "text": "小序決定把你列入最喜歡的旅人名單！"
+        },
+        {
+          "id": "xs_pet_05",
+          "text": "舒服得快要變成一顆小麻糬了……"
+        }
+      ]
+    },
+    {
+      "id": "poke",
+      "label": "戳戳小序",
+      "emoji": "👆",
+      "state": "jumping",
+      "lines": [
+        {
+          "id": "xs_poke_01",
+          "text": "嗚哇！小序有在工作啦！"
+        },
+        {
+          "id": "xs_poke_02",
+          "text": "戳一下收一塊餅乾！"
+        },
+        {
+          "id": "xs_poke_03",
+          "text": "小序不是按鈕！……雖然也可以按。"
+        },
+        {
+          "id": "xs_poke_04",
+          "text": "再戳的話，小序就要反擊了！啾！"
+        },
+        {
+          "id": "xs_poke_05",
+          "text": "是不是想引起小序的注意呀？"
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "label": "餵小序餅乾",
+      "emoji": "🍪",
+      "state": "running",
+      "lines": [
+        {
+          "id": "xs_feed_01",
+          "text": "這是今天最幸福的時刻！"
+        },
+        {
+          "id": "xs_feed_02",
+          "text": "小序會慢慢吃……啊，吃完了。"
+        },
+        {
+          "id": "xs_feed_03",
+          "text": "這個不算偷吃！是旅人給的！"
+        },
+        {
+          "id": "xs_feed_04",
+          "text": "可以幫小序向歐芮保密嗎？"
+        },
+        {
+          "id": "xs_feed_05",
+          "text": "餅乾裡面一定有幸福魔法！"
+        }
+      ]
+    },
+    {
+      "id": "praise",
+      "label": "稱讚小序",
+      "emoji": "✨",
+      "state": "jumping",
+      "lines": [
+        {
+          "id": "xs_praise_01",
+          "text": "小序果然是世界上最可靠的導遊！"
+        },
+        {
+          "id": "xs_praise_02",
+          "text": "嘿嘿，請再說一次！"
+        },
+        {
+          "id": "xs_praise_03",
+          "text": "小序要把這句話寫進日記裡！"
+        },
+        {
+          "id": "xs_praise_04",
+          "text": "今天的努力沒有白費呢！"
+        },
+        {
+          "id": "xs_praise_05",
+          "text": "小序也覺得你超級棒！"
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "label": "陪小序休息",
+      "emoji": "💤",
+      "state": "failed",
+      "lines": [
+        {
+          "id": "xs_rest_01",
+          "text": "那我們一起偷懶五分鐘……"
+        },
+        {
+          "id": "xs_rest_02",
+          "text": "小序沒有睡著，只是在檢查眼皮。"
+        },
+        {
+          "id": "xs_rest_03",
+          "text": "呼……餅乾……好多餅乾……"
+        },
+        {
+          "id": "xs_rest_04",
+          "text": "今天辛苦了，休息一下也很好喔。"
+        },
+        {
+          "id": "xs_rest_05",
+          "text": "晚一點再出發吧，小序陪你。"
+        }
+      ]
+    },
+    {
+      "id": "chat",
+      "label": "和小序聊天",
+      "emoji": "💬",
+      "state": "waving",
+      "lines": [
+        {
+          "id": "xs_chat_01",
+          "text": "今天有遇見什麼開心的事情嗎？"
+        },
+        {
+          "id": "xs_chat_02",
+          "text": "小序知道一個秘密！可是現在不能說！"
+        },
+        {
+          "id": "xs_chat_03",
+          "text": "阿珀今天又幫小序修好了秘密基地。咦，這是不是不能說？"
+        },
+        {
+          "id": "xs_chat_04",
+          "text": "小序想把整座樂園都介紹給你！"
+        },
+        {
+          "id": "xs_chat_05",
+          "text": "只要你回來，小序就會很開心。"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "first_visit",
+      "label": "首次登入",
+      "state": "waving",
+      "text": "歡迎來到樂園！小序已經等你好久啦！"
+    },
+    {
+      "id": "return_visit",
+      "label": "再次登入",
+      "state": "waving",
+      "text": "你回來啦！今天也一起創造新的回憶吧！"
+    },
+    {
+      "id": "gacha_ssr",
+      "label": "抽到 SSR",
+      "state": "jumping",
+      "text": "嗚哇！閃閃發亮的！小序也要看看！"
+    },
+    {
+      "id": "gacha_duplicate",
+      "label": "抽到重複卡片",
+      "state": "review",
+      "text": "又遇見熟悉的朋友了呢！"
+    },
+    {
+      "id": "insufficient_coins",
+      "label": "金幣不足",
+      "state": "failed",
+      "text": "小序的餅乾存款也不太夠……我們一起努力！"
+    },
+    {
+      "id": "dessert_done",
+      "label": "完成甜點",
+      "state": "jumping",
+      "text": "好香！小序可以負責品質檢查嗎？"
+    },
+    {
+      "id": "fruit_game_done",
+      "label": "水果遊戲結束",
+      "state": "review",
+      "text": "小萊姆說，每一次實驗都很有價值！"
+    },
+    {
+      "id": "gift_game_done",
+      "label": "禮物整理完成",
+      "state": "jumping",
+      "text": "耶！今天的禮物沒有被小序弄丟！"
+    },
+    {
+      "id": "cottage_saved",
+      "label": "儲存小屋",
+      "state": "review",
+      "text": "好舒服的小屋！小序可以來過夜嗎？"
+    },
+    {
+      "id": "outfit_saved",
+      "label": "儲存魔法造型",
+      "state": "review",
+      "text": "好漂亮！可以讓小序也照照魔法鏡嗎？"
+    },
+    {
+      "id": "daily_done",
+      "label": "完成每日任務",
+      "state": "jumping",
+      "text": "今日的小小努力，全部收藏起來啦！"
+    },
+    {
+      "id": "starlight",
+      "label": "取得星光",
+      "state": "jumping",
+      "text": "快看！又有一顆幸福的星星亮起來了！"
+    },
+    {
+      "id": "secret_letter",
+      "label": "解鎖秘密信件",
+      "state": "waiting",
+      "text": "噓！小序什麼都不知道喔！"
+    },
+    {
+      "id": "inactive",
+      "label": "閒置一段時間",
+      "state": "failed",
+      "text": "旅人是不是去休息了？那小序也眯一下……"
+    },
+    {
+      "id": "night_visit",
+      "label": "夜間登入",
+      "state": "idle",
+      "text": "星星都出來了，今天也要記得早點休息喔。"
+    },
+    {
+      "id": "finale",
+      "label": "完成主線",
+      "state": "jumping",
+      "text": "小序最喜歡和大家一起度過的這個冬天！"
+    }
+  ],
+  "eggs": [
+    {
+      "id": "poke10",
+      "trigger": "連續戳小序10次",
+      "title": "戳戳警報",
+      "state": "failed",
+      "text": "小序要向園長提出抗議！除非你願意摸摸小序……"
+    },
+    {
+      "id": "pet5",
+      "trigger": "連續摸摸小序5次",
+      "title": "幸福小麻糬",
+      "state": "idle",
+      "text": "嗚……小序已經融化了，今天不能再工作了。"
+    },
+    {
+      "id": "feed6",
+      "trigger": "餵小序6次餅乾",
+      "title": "餅乾消失事件",
+      "state": "running",
+      "text": "六塊餅乾？什麼六塊餅乾？旅人有看到嗎？"
+    },
+    {
+      "id": "sleep_tap",
+      "trigger": "在小序睡覺時點擊牠",
+      "title": "夢中的秘密",
+      "state": "failed",
+      "text": "唔……園長……不要再加新功能了……呼……"
+    },
+    {
+      "id": "christmas",
+      "trigger": "聖誕節當天點擊小序",
+      "title": "聖誕限定祝福",
+      "state": "jumping",
+      "text": "聖誕快樂！小序今天把所有的好運都送給你！"
+    }
+  ]
+}
