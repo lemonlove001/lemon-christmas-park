@@ -1,0 +1,35 @@
+{
+  "categories": ["樂園公告", "節日活動", "居民消息", "樂園更新"],
+  "announcements": [
+    {
+      "id": "welcome-winter", "number": "ANN01", "title": "歡迎來到聖誕奇遇樂園", "category": "樂園公告",
+      "authorId": "char.lemon", "body": "親愛的旅人，歡迎來到我們的小小樂園！\n\n這裡有等待拆開的禮物、香噴噴的甜點、屬於你的小屋，以及許多尚未被發現的秘密。\n\n不必趕著完成所有事情，按照自己的步調，享受這個充滿奇遇的冬天吧！\n\n——樂園主人・檸檬", "pinned": true, "enabled": true,
+      "publishedAt": "2026-12-14", "publishImmediately": true, "requiredFeature": "park", "targetSceneId": "plaza"
+    },
+    {
+      "id": "scattered-starlight", "number": "ANN02", "title": "尋找散落的聖誕星光", "category": "節日活動",
+      "authorId": "char.lemon", "coAuthorIds": ["char.xiaoxu"], "body": "今年的願望之星似乎遇到了一點小麻煩……\n\n聽說在樂園裡創造美好的回憶，就能讓散落的星光重新亮起。\n\n邀請每一位旅人一起探索樂園，為今年的聖誕樹添上一點光芒！\n\n——檸檬與小序", "pinned": false, "enabled": true,
+      "publishedAt": "2026-12-14", "publishImmediately": true, "requiredFeature": "starlight", "targetSceneId": "plaza"
+    },
+    {
+      "id": "patisserie-tasters", "number": "ANN03", "title": "甜點店試吃員募集", "category": "居民消息",
+      "authorId": "char.aurie", "body": "本店近期正在研究新的冬日甜點，歡迎旅人前來自由創作。\n\n另，本店目前並未開放吉祥物無限量試吃服務。\n\n請小序不要自行張貼其他版本的公告。\n\n——聖誕甜點店・歐芮", "pinned": false, "enabled": true,
+      "publishedAt": "2026-12-14", "publishImmediately": true, "requiredFeature": "patisserie", "targetSceneId": "patisserie"
+    },
+    {
+      "id": "waiting-secrets", "number": "ANN04", "title": "有些秘密正在等你", "category": "居民消息",
+      "authorId": "char.blueberry", "body": "最近整理收藏室時，發現有幾封信件似乎被藏在樂園的不同角落。\n\n或許多和居民聊聊天，或是再去熟悉的地方逛一逛，就會發現意想不到的東西。\n\n至於信件藏在哪裡……還是留給你親自發現吧。\n\n——回憶收藏家・藍莓", "pinned": false, "enabled": true,
+      "publishedAt": "2026-12-14", "publishImmediately": true, "requiredFeature": "secret-letters", "targetSceneId": "collection"
+    },
+    {
+      "id": "magic-workshop", "number": "ANN05", "title": "魔法造型工坊開放中", "category": "居民消息",
+      "authorId": "char.lemonade", "body": "無論是優雅的冬日公主，還是帥氣的魔法冒險家，都歡迎來工坊尋找屬於自己的造型。\n\n偶爾試試隨機搭配，說不定會發現比原本想像更有趣的自己。\n\n——魔法造型設計師・蕾夢", "pinned": false, "enabled": true,
+      "publishedAt": "2026-12-14", "publishImmediately": true, "requiredFeature": "wardrobe", "targetSceneId": "wardrobe"
+    },
+    {
+      "id": "xiaoxu-notice", "number": "ANN06", "title": "小序的重大公告", "category": "居民消息",
+      "authorId": "char.xiaoxu", "body": "小序今天也有認真工作！\n\n如果在樂園裡遇見小序，請記得和小序打招呼。\n\n稱讚、摸摸和餅乾都是非常受歡迎的！\n\n——全樂園最可靠的導遊・小序\n\n園長備註：可靠程度仍在審核中。", "pinned": false, "enabled": true,
+      "publishedAt": "2026-12-14", "publishImmediately": true, "requiredFeature": "park", "targetSceneId": "plaza"
+    }
+  ]
+}

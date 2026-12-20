@@ -1,0 +1,19 @@
+{
+  "name": "聖誕奇遇・星願禮物祭",
+  "rates": {"N": 30, "R": 40, "SR": 25, "SSR": 5},
+  "counts": {"N": 7, "R": 14, "SR": 18, "SSR": 7},
+  "pity": {"character": 5, "sr": 10, "ssr": 30},
+  "arrivalCoins": 1000,
+  "costs": {"free": 0, "single": 100, "ten": 900},
+  "futureRewards": {"dailyTaskCoins": 100, "dailyMinigameCoinCap": 300},
+  "fragments": {"N": 5, "R": 15, "SR": 40, "SSR": 100},
+  "exchange": {"N": 25, "R": 75, "SR": 200, "SSR": 500},
+  "mascot": {
+    "N": ["小小的禮物，也藏著大大的聖誕祝福唷！"],
+    "R": ["哇！又多了一份值得收藏的回憶！"],
+    "SR": ["小序聞到星願魔法的味道了！"],
+    "SSR": ["哇啊啊！是傳說中的星光奇遇！快讓小序看看！"],
+    "duplicate": ["熟悉的禮物也能變成新的願望呢！"],
+    "complete": ["恭喜你，把樂園裡的所有星光都收集起來了！"]
+  }
+}

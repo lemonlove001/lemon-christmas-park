@@ -1,0 +1,486 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T16:59:07+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "verbatim": "本對話可見原稿或原始台詞附件；文字轉錄，結構欄位可另行整理。",
+      "reconstructed": "RC1 重寫正文已由原稿替代；禁止自動補寫。",
+      "engineering": "觸發鍵、時段、備援、ID 等為資料映射，須以實站盤點驗證。"
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene.title",
+      "name": "樂園入口"
+    },
+    {
+      "id": "scene.plaza",
+      "name": "中央廣場"
+    },
+    {
+      "id": "scene.gacha",
+      "name": "奇遇抽卡屋"
+    },
+    {
+      "id": "scene.cottage",
+      "name": "聖誕小屋"
+    },
+    {
+      "id": "scene.bakery",
+      "name": "聖誕甜點店"
+    },
+    {
+      "id": "scene.lab",
+      "name": "水果魔法研究所"
+    },
+    {
+      "id": "scene.sorting",
+      "name": "小序的禮物整理術"
+    },
+    {
+      "id": "scene.dressup",
+      "name": "魔法造型工坊"
+    },
+    {
+      "id": "scene.archive",
+      "name": "奇遇圖鑑"
+    }
+  ],
+  "events": [
+    {
+      "id": "event.first.plaza",
+      "sceneId": "scene.plaza",
+      "characterId": "char.lemon",
+      "title": "沒有星星的聖誕樹",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.plaza"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "廣場中央矗立著一棵掛滿緞帶、鈴鐺與玻璃球的巨大聖誕樹，然而本該最耀眼的樹梢，卻空蕩蕩的。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "檸檬！檸檬！小序把旅人帶來了！"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "歡迎你！一路上辛苦了。小序沒有帶你繞遠路吧？"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "才沒有！只多繞了兩圈而已！"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "……那就是有呢。"
+        },
+        {
+          "id": "beat.006",
+          "type": "narration",
+          "text": "檸檬笑著搖了搖頭，抬頭望向聖誕樹。"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "今年的願望之星失去了光芒，星光也散落在樂園各處。不過別擔心，我們沒有打算讓你一來就忙著拯救世界。"
+        },
+        {
+          "id": "beat.008",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "盡情享受這裡的一切吧。說不定，你在遊玩時感受到的那些快樂，就能讓星光重新亮起。"
+        }
+      ],
+      "starlightMessage": "每一段美好的故事，都始於一次相遇。"
+    },
+    {
+      "id": "event.first.gacha",
+      "sceneId": "scene.gacha",
+      "characterId": "char.amon",
+      "title": "命運的禮物",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.gacha"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "店內堆滿不同顏色的禮物盒，每個盒子都繫著精緻的緞帶，偶爾還會從縫隙透出微弱的光芒。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "哦？今年的新旅人？"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "這裡的禮物都有自己的小秘密。有些很普通，有些非常稀有，還有些……連我都不知道裡面藏著什麼。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "不過，稀有度可不代表一份禮物的價值。能抽到自己真正喜歡的東西，才是最值得開心的事。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "來吧，讓我看看今天命運為你準備了什麼。"
+        }
+      ],
+      "starlightMessage": "幸福有時藏在尚未拆開的禮物裡。"
+    },
+    {
+      "id": "event.first.cottage",
+      "sceneId": "scene.cottage",
+      "characterId": "char.amber",
+      "title": "屬於你的角落",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.cottage"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "阿珀正蹲在壁爐旁修理一張木製小椅子，聽見開門聲，她拍了拍手上的木屑。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "來了啊。鑰匙在桌上，這間小屋以後就是你的了。"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "家具的位置、牆上的裝飾，甚至你想在房間裡塞滿多少抱枕，都由你自己決定。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "不用管別人覺得好不好看。你每天回來，能夠舒服地坐下來休息，就夠了。"
+        },
+        {
+          "id": "beat.005",
+          "type": "narration",
+          "text": "她轉過身，又從櫃子裡取出一條柔軟的小毯子。"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "這個也給你。……剛好多做了一條而已。"
+        }
+      ],
+      "starlightMessage": "世界再大，也值得擁有一個屬於自己的角落。"
+    },
+    {
+      "id": "event.first.bakery",
+      "sceneId": "scene.bakery",
+      "characterId": "char.aurie",
+      "title": "幸福的配方",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.bakery"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "烤箱裡飄出濃郁的奶油香氣，歐芮戴著隔熱手套，端出一盤剛烤好的餅乾。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "歡迎光臨！來得正好，幫我試吃一塊餅乾吧！"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "今天想自己做甜點，還是幫忙完成客人的訂單呢？"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "就算不小心把蛋糕做得歪歪扭扭也沒關係。小序上次做了一個比自己還高的蛋糕，我們最後還是吃得很開心。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "甜點最重要的配方呀，是製作時的那份心情。"
+        }
+      ],
+      "starlightMessage": "親手製作的幸福，總是特別香甜。"
+    },
+    {
+      "id": "event.first.lab",
+      "sceneId": "scene.lab",
+      "characterId": "char.lime",
+      "title": "意外的發現",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.lab"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "研究桌上擺滿水果、筆記本與各式各樣奇怪的實驗器具。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "你來得太及時了！我正缺一位實驗助手！"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "根據我的研究，兩顆相同的水果碰在一起，就會變成更大的水果！"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "至於為什麼會這樣……嗯，這部分還在研究。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "快來試試看！就算失敗也沒關係，失敗的實驗也是珍貴的研究成果！"
+        },
+        {
+          "id": "beat.006",
+          "type": "narration",
+          "text": "遠處傳來歐芮的聲音。"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "記得把剩下的水果送來甜點店喔！"
+        }
+      ],
+      "starlightMessage": "每一次勇敢的嘗試，都可能帶來新的驚喜。"
+    },
+    {
+      "id": "event.first.sorting",
+      "sceneId": "scene.sorting",
+      "characterId": "char.xiaoxu",
+      "title": "不得了的大事件",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.sorting"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "一座由禮物盒堆成的小山出現在眼前，只露出小序的一顆腦袋。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "旅人！救命呀！"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "小序本來想把大家的聖誕禮物整理好，可是整理著整理著……它們就變得更多了！"
+        },
+        {
+          "id": "beat.004",
+          "type": "narration",
+          "text": "小序努力從禮物堆裡鑽出來，頭上還掛著一條蝴蝶結。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "這是非常、非常重要的聖誕任務！可以和小序一起完成嗎？"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "成功的話，小序會給你全世界最厲害的稱讚！"
+        }
+      ],
+      "starlightMessage": "願意伸出援手，本身就是一份珍貴的禮物。"
+    },
+    {
+      "id": "event.first.dressup",
+      "sceneId": "scene.dressup",
+      "characterId": "char.lemonade",
+      "title": "鏡中的另一個自己",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.dressup"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "柔粉色的窗簾垂落在金色雕花鏡框兩側，蕾夢正將一條漂亮的蕾絲緞帶掛回衣架。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "歡迎來到我的魔法造型工坊！"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "這面鏡子有一種特別的魔法，它可以將你腦海裡想像的造型變成漂亮的作品。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "今天可以是華麗的公主，明天可以是帥氣的冒險家。偶爾換個模樣，也是認識自己的一種方式。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "慢慢挑吧。這裡沒有標準答案，只有無限的可能性。"
+        }
+      ],
+      "starlightMessage": "所有你想成為的模樣，都值得被好好想像。"
+    },
+    {
+      "id": "event.first.archive",
+      "sceneId": "scene.archive",
+      "characterId": "char.blueberry",
+      "title": "不會消失的回憶",
+      "trigger": {
+        "type": "first_location_visit",
+        "sceneId": "scene.archive"
+      },
+      "once": true,
+      "replayable": true,
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+      },
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "藍莓坐在一張靠窗的書桌前，仔細地將一片乾燥花瓣夾進厚厚的收藏冊裡。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "你好。你的旅程已經開始留下痕跡了呢。"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "每一件收藏品、每一段相遇、每一個不經意發現的小秘密，我都會替你記下來。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "不必刻意把圖鑑填滿。回憶這種東西，慢慢累積才有意思。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "等到聖誕節過去，如果你想念這裡，隨時都可以回來翻一翻。"
+        }
+      ]
+    }
+  ]
+}

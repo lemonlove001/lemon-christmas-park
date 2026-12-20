@@ -1,0 +1,211 @@
+.scene[data-venue="minigames"] {
+  justify-content:flex-start;
+  gap:.6rem;
+  color:#57323f;
+  background:radial-gradient(ellipse at 50% 10%,#fff4e6,#f4e4dd 65%,#eed7df);
+}
+.scene[data-venue="minigames"]::after,
+.scene[data-venue="minigames"] .scene-art { display:none; }
+.scene[data-venue="minigames"] .scene-head {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.55rem .85rem;
+  width:min(1050px,100%);
+  padding:.6rem .85rem 0;
+  margin-inline:auto;
+}
+.scene[data-venue="minigames"] .scene-head h2 {
+  margin:0;
+  color:#71394e;
+  font-size:clamp(1.25rem,3.1vw,2rem);
+  text-shadow:none;
+}
+.carnival-panel {
+  container-type:inline-size;
+  display:grid;
+  gap:.7rem;
+  width:min(1050px,100%);
+  padding:0 .85rem 1.25rem;
+  margin:0 auto;
+  border:0;
+  background:transparent;
+  box-shadow:none;
+}
+.carnival-panorama {
+  display:block;
+  width:min(100%,clamp(31rem,calc((100dvh - 32rem) * 16 / 9),46rem));
+  height:auto;
+  aspect-ratio:16 / 9;
+  object-fit:contain;
+  margin-inline:auto;
+  border-radius:.8rem;
+  box-shadow:0 .25rem 1.1rem #78465329;
+}
+.carnival-reward {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:center;
+  gap:.5rem 1.15rem;
+  padding:.48rem .7rem;
+  border:1px solid #e4c9b3;
+  border-radius:.65rem;
+  background:#fff7ee;
+}
+.carnival-reward-label,.carnival-reward-value {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.15rem .4rem;
+}
+.carnival-reward-label { justify-content:space-between; }
+.carnival-reward-label h3 {
+  margin:0;
+  font-size:1.02rem;
+  color:#71394e;
+}
+.carnival-reward-value {
+  color:#65424d;
+  font-weight:750;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.carnival-reward-meter {
+  display:block;
+  appearance:none;
+  accent-color:#a65270;
+  width:100%;
+  height:.47rem;
+  margin-top:.32rem;
+  border:0;
+  border-radius:999px;
+  overflow:hidden;
+  background:#ecd7db;
+}
+.carnival-reward-meter::-webkit-progress-bar { background:#ecd7db; border-radius:999px; }
+.carnival-reward-meter::-webkit-progress-value { background:#a65270; border-radius:999px; }
+.carnival-reward-meter::-moz-progress-bar { background:#a65270; border-radius:999px; }
+.carnival-mascot.story-button {
+  min-height:44px;
+  padding:.28rem .52rem;
+  gap:.28rem;
+  font-size:.86rem;
+}
+.carnival-mascot .mascot-art { flex:none; width:29px; }
+.carnival-games {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:.72rem;
+}
+.carnival-card {
+  display:grid;
+  grid-template-rows:auto 1fr;
+  min-width:0;
+  background:#fff8ee;
+  border:1px solid #e0c4ae;
+  border-radius:.76rem;
+  box-shadow:0 .2rem .75rem #81505b18;
+}
+.carnival-card-image {
+  display:block;
+  width:100%;
+  aspect-ratio:16 / 9;
+  object-fit:cover;
+  object-position:center;
+  border-radius:.7rem .7rem 0 0;
+}
+.carnival-card[data-game="patisserie"] .carnival-card-image { object-position:center 40%; }
+.carnival-card-copy {
+  display:grid;
+  grid-template-rows:1fr auto;
+  gap:.27rem;
+  min-width:0;
+  padding:.6rem .72rem .7rem;
+}
+.carnival-card-caption { display: grid; align-content: start; gap: .18rem; min-width: 0; }
+.carnival-card-copy h3 {
+  margin:0;
+  color:#71394e;
+  font-size:clamp(1.08rem,2.35vw,1.32rem);
+  overflow-wrap:anywhere;
+}
+.carnival-card-copy p {
+  margin:0 0 .33rem;
+  color:#5c414b;
+  font-size:.95rem;
+  line-height:1.5;
+  overflow-wrap:anywhere;
+}
+.carnival-card-meta {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:.12rem .45rem;
+  color:#684b59;
+  font-size:.88rem;
+  font-weight:700;
+}
+.carnival-open {
+  color:#405d47;
+  background:#e5eee0;
+  border-radius:999px;
+  padding:.05rem .43rem;
+}
+.carnival-card-action .story-button {
+  display:flex;
+  justify-content:center;
+  width:100%;
+  min-height:44px;
+  padding:.35rem .62rem;
+  font-size:.94rem;
+}
+.carnival-card-action .carnival-coming-soon:disabled {
+  cursor:default;
+  color:#714d5c;
+  border-color:#dfbdc8;
+  background:#f4e3e9;
+  box-shadow:none;
+  transform:none;
+}
+@container (min-width:550px) {
+  .carnival-games { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@container (min-width:880px) {
+  .carnival-games { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:650px) {
+  .scene[data-venue="minigames"] .scene-head,
+  .carnival-panel { padding-inline:.6rem; }
+  .carnival-panel { gap:.55rem; }
+  .carnival-panorama { width:100%; }
+  .carnival-reward { gap:.55rem; }
+  .carnival-reward-label { gap:.12rem .28rem; }
+  .carnival-reward-label h3 { font-size:.96rem; }
+  .carnival-reward-value { font-size:.94rem; }
+  .carnival-card-copy { padding-block:.48rem .55rem; }
+}
+@media (max-width:759px) {
+  .carnival-games { grid-template-columns:minmax(0,1fr); gap:.47rem; }
+  .carnival-card-image {
+    aspect-ratio:2.65;
+    object-position:50% 45%;
+  }
+  .carnival-card-copy {
+    grid-template:minmax(0,1fr) / minmax(0,1fr) minmax(5.1rem,28%);
+    align-items:end;
+    padding:.42rem .48rem .47rem;
+  }
+  .carnival-card-caption { gap:.13rem; }
+  .carnival-card-copy h3 { font-size:clamp(.93rem,3.95vw,1.14rem); line-height:1.28; }
+  .carnival-card-copy p { font-size:.76rem; margin:0; line-height:1.38; }
+  .carnival-card-meta { justify-content:flex-start; font-size:.68rem; }
+  .carnival-card-action .story-button {
+    padding-inline:.2rem; min-height:44px; border-radius:.55rem; font-size:.77rem;
+  }
+  .carnival-reward { padding-block:.26rem; }
+}
+@media (max-width:365px) {
+  .carnival-reward { gap:.4rem; padding-inline:.5rem; }
+  .carnival-mascot .mascot-art { width:23px; }
+}

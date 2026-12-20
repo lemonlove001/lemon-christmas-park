@@ -1,0 +1,76 @@
+{
+  "status": "implementation-asset-map",
+  "note": "映射現有稱號 ID；兩項 original 使用原正式資產路徑，不覆寫。任何最新站新增稱號仍須用其現有資料／既有素材或標為待確認，不改稱號 ID/條件。",
+  "badges": [
+    {
+      "titleId": "traveler",
+      "displayName": "聖誕旅人",
+      "filename": "traveler.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/traveler.png"
+    },
+    {
+      "titleId": "collector",
+      "displayName": "奇遇收藏家",
+      "filename": "collector.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/collector.png"
+    },
+    {
+      "titleId": "decorator",
+      "displayName": "暖冬佈置師",
+      "filename": "decorator.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/decorator.png"
+    },
+    {
+      "titleId": "baker",
+      "displayName": "首席甜點師",
+      "filename": "baker.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/baker.png"
+    },
+    {
+      "titleId": "lemon_king",
+      "displayName": "檸檬家族之王",
+      "filename": "lemon_king.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/lemon_king.png"
+    },
+    {
+      "titleId": "gift_partner",
+      "displayName": "小序的最佳拍檔",
+      "filename": "gift_partner.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/gift_partner.png"
+    },
+    {
+      "titleId": "title.secret_diary_reader",
+      "displayName": "秘密日記讀者",
+      "filename": "secret_diary_reader.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/secret_diary_reader.png"
+    },
+    {
+      "titleId": "title.winter_secret_collector",
+      "displayName": "冬日秘密收藏家",
+      "filename": "winter_secret_collector.png",
+      "source": "new",
+      "image": "assets/ui/gilded/title-badges/winter_secret_collector.png"
+    },
+    {
+      "titleId": "title.starlight_guardian",
+      "displayName": "星光守護者",
+      "filename": "starlight_guardian_original.png",
+      "source": "original",
+      "image": "assets/story/finale/wish_star.png"
+    },
+    {
+      "titleId": "title.peeked_dev_team",
+      "displayName": "偷看開發組的旅人",
+      "filename": "secret_visitor_original.png",
+      "source": "original",
+      "image": "assets/story/committee/secret_visitor_badge.png"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "daily": [
+    {
+      "id": "entrance",
+      "name": "早安，聖誕樂園！",
+      "event": "park_entered",
+      "condition": "今日首次進入樂園",
+      "coins": 10,
+      "route": "park",
+      "icon": "lemon_wreath"
+    },
+    {
+      "id": "gacha",
+      "name": "今天的幸運星",
+      "event": "gacha_completed",
+      "condition": "完成任意一次有效抽卡",
+      "coins": 10,
+      "route": "gacha",
+      "icon": "gift_box"
+    },
+    {
+      "id": "dessert",
+      "name": "甜甜的聖誕心意",
+      "event": "patisserie_order_completed",
+      "condition": "完成一張有效甜點訂單",
+      "coins": 15,
+      "route": "patisserie-orders",
+      "icon": "gingerbread"
+    },
+    {
+      "id": "fruit",
+      "name": "水果們的奇遇",
+      "event": "fruit_merge_completed",
+      "condition": "正式結算一局達到 300 分的水果合成遊戲",
+      "score": 300,
+      "coins": 15,
+      "route": "fruit-merge",
+      "icon": "apple_pie"
+    },
+    {
+      "id": "gift",
+      "name": "小序的小幫手",
+      "event": "gift_sort_completed",
+      "condition": "成功通關任意難度的禮物整理術",
+      "coins": 15,
+      "route": "gift-sort",
+      "icon": "candy_cane"
+    },
+    {
+      "id": "cottage",
+      "name": "溫暖的小小角落",
+      "event": "cottage_saved",
+      "condition": "儲存一次有實際變更的小屋配置",
+      "coins": 10,
+      "route": "cottage-room",
+      "icon": "christmas_stocking"
+    }
+  ],
+  "bonus": {
+    "id": "happiness",
+    "name": "每日幸福禮物",
+    "condition": "領取任意三項每日任務獎勵",
+    "requiredClaims": 3,
+    "coins": 25
+  }
+}

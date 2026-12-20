@@ -1,0 +1,70 @@
+{
+  "states": {
+    "XS04": {
+      "label": "撒嬌",
+      "file": "assets/xiaoxu/states/XS04_affection.png",
+      "fallbackAtlasState": "idle"
+    },
+    "XS05": {
+      "label": "吃餅乾",
+      "file": "assets/xiaoxu/states/XS05_cookie.png",
+      "fallbackAtlasState": "running"
+    },
+    "XS06": {
+      "label": "得意",
+      "file": "assets/xiaoxu/states/XS06_proud.png",
+      "fallbackAtlasState": "jumping"
+    },
+    "XS07": {
+      "label": "睡覺",
+      "file": "assets/xiaoxu/states/XS07_sleep.png",
+      "fallbackAtlasState": "failed"
+    },
+    "XS08": {
+      "label": "嘟嘴抗議",
+      "file": "assets/xiaoxu/states/XS08_pouting.png",
+      "fallbackAtlasState": "failed"
+    },
+    "XS09": {
+      "label": "搬運禮物",
+      "file": "assets/xiaoxu/states/XS09_gifts.png",
+      "fallbackAtlasState": "jumping"
+    },
+    "XS10": {
+      "label": "緞帶騎士",
+      "file": "assets/xiaoxu/states/XS10_ribbon_knight.png",
+      "fallbackAtlasState": "jumping"
+    },
+    "XS11": {
+      "label": "抱金星",
+      "file": "assets/xiaoxu/states/XS11_star.png",
+      "fallbackAtlasState": "jumping"
+    },
+    "XS12": {
+      "label": "聖誕限定",
+      "file": "assets/xiaoxu/states/XS12_christmas.png",
+      "fallbackAtlasState": "jumping"
+    }
+  },
+  "interactions": {
+    "pet": "XS04",
+    "feed": "XS05",
+    "praise": "XS06",
+    "rest": "XS07"
+  },
+  "events": {
+    "dessert_done": "XS05",
+    "gift_game_done": "XS09",
+    "daily_done": "XS06",
+    "starlight": "XS11",
+    "inactive": "XS07",
+    "finale": "XS11"
+  },
+  "eggs": {
+    "poke10": "XS08",
+    "pet5": "XS04",
+    "feed6": "XS05",
+    "sleep_tap": "XS07",
+    "christmas": "XS12"
+  }
+}
