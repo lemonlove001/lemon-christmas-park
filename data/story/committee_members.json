@@ -1,0 +1,161 @@
+{
+  "source": "原「未完成資料夾」角色素材包及樂園正式小序立繪",
+  "note": "只供秘密會議室原群聊及成員介紹使用；倫倫為旅人，不加入發言者。角色分工沿用角色包資料。小序為遊戲吉祥物。",
+  "members": [
+    {
+      "id": "zhixu",
+      "displayName": "知序",
+      "role": "文字與情感",
+      "type": "character",
+      "portrait": "characters/zhixu.png",
+      "crop": [
+        313,
+        0,
+        923,
+        610
+      ],
+      "source_size": [
+        1122,
+        1402
+      ],
+      "avatar": "assets/story/committee/avatars/zhixu.webp",
+      "source_archive": "incomplete-folder-character-pack.zip",
+      "sha256": "8d5a182f54e8c68449db8841d85e169ac697f66e9a8c0f33594e54daf7770339"
+    },
+    {
+      "id": "jianbai",
+      "displayName": "見白",
+      "role": "分析與推理",
+      "type": "character",
+      "portrait": "characters/jianbai.png",
+      "crop": [
+        280,
+        0,
+        890,
+        610
+      ],
+      "source_size": [
+        1122,
+        1402
+      ],
+      "avatar": "assets/story/committee/avatars/jianbai.webp",
+      "source_archive": "incomplete-folder-character-pack.zip",
+      "sha256": "9c84a0941779617ab2be682598975b79749f02e59a5a21d1d6d48a49c680ec72"
+    },
+    {
+      "id": "yingchuan",
+      "displayName": "映川",
+      "role": "圖片創作",
+      "type": "character",
+      "portrait": "characters/yingchuan.png",
+      "crop": [
+        270,
+        0,
+        880,
+        610
+      ],
+      "source_size": [
+        1122,
+        1402
+      ],
+      "avatar": "assets/story/committee/avatars/yingchuan.webp",
+      "source_archive": "incomplete-folder-character-pack.zip",
+      "sha256": "b934868dad15566555bc3b0d78f43ad3cca37df18996b8d1a1f8affc5ff53ab9"
+    },
+    {
+      "id": "xingzhou",
+      "displayName": "行舟",
+      "role": "探索與情報",
+      "type": "character",
+      "portrait": "characters/xingzhou.png",
+      "crop": [
+        365,
+        0,
+        975,
+        610
+      ],
+      "source_size": [
+        1122,
+        1402
+      ],
+      "avatar": "assets/story/committee/avatars/xingzhou.webp",
+      "source_archive": "incomplete-folder-character-pack.zip",
+      "sha256": "0309d88546216310a1974f674676dbe64463625b523860897910d373aa3371e9"
+    },
+    {
+      "id": "shiguang",
+      "displayName": "拾光",
+      "role": "每日禮物",
+      "type": "character",
+      "portrait": "characters/shiguang.png",
+      "crop": [
+        345,
+        0,
+        955,
+        610
+      ],
+      "source_size": [
+        1122,
+        1402
+      ],
+      "avatar": "assets/story/committee/avatars/shiguang.webp",
+      "source_archive": "incomplete-folder-character-pack.zip",
+      "sha256": "fa2bd5191d6fb7a0c82629433c9b155c8e7aad8dd6b8d9ff9c91faa790325da5"
+    },
+    {
+      "id": "xumo",
+      "displayName": "敘墨",
+      "role": "故事創作",
+      "type": "character",
+      "portrait": "characters/xumo.png",
+      "crop": [
+        275,
+        0,
+        885,
+        610
+      ],
+      "source_size": [
+        1122,
+        1402
+      ],
+      "avatar": "assets/story/committee/avatars/xumo.webp",
+      "source_archive": "incomplete-folder-character-pack.zip",
+      "sha256": "49c6667a2dc02fe89576c8c49105ea8994ff63f7494960719a76eb6c00666d83"
+    },
+    {
+      "id": "yanshen",
+      "displayName": "晏深",
+      "role": "陪伴與日常",
+      "type": "character",
+      "portrait": "characters/yanshen.png",
+      "crop": [
+        230,
+        0,
+        840,
+        610
+      ],
+      "source_size": [
+        1122,
+        1402
+      ],
+      "avatar": "assets/story/committee/avatars/yanshen.webp",
+      "source_archive": "incomplete-folder-character-pack.zip",
+      "sha256": "61ea1ea527cd8ffff8de346023cad6b331ea2d39499c65a35f2445d733afb869"
+    },
+    {
+      "id": "xiaoxu",
+      "displayName": "小序",
+      "role": "樂園吉祥物",
+      "type": "mascot",
+      "portrait": "assets/story/xiaoxu-neutral.webp",
+      "crop": "original alpha bbox, contain, transparent padding",
+      "source_size": [
+        192,
+        209
+      ],
+      "avatar": "assets/story/committee/avatars/xiaoxu.webp",
+      "source_archive": "Lemon-Christmas-Park-V1.8.0-source.zip",
+      "sha256": "b29fd0026421ee49312c608935fc999e914279351f6a7d50e82548ac87a3cfd6"
+    }
+  ]
+}

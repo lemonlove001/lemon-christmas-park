@@ -1,0 +1,110 @@
+.pastry-panel { padding-bottom: .25rem; }
+.pastry-reception-stage {
+  position: relative;
+  overflow: hidden;
+  border: 4px double #cb9966;
+  border-radius: .73rem;
+  background: #e9c394;
+  box-shadow: var(--winter-shadow);
+}
+.pastry-reception-stage .pastry-scene-picture {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+}
+.pastry-reception-resident {
+  position: absolute;
+  left: 4%;
+  bottom: 1%;
+  height: 65%;
+  width: 38%;
+  object-fit: contain;
+  object-position: left bottom;
+  pointer-events: none;
+}
+.pastry-salon, .pastry-work-order, .pastry-tray, .pastry-selection-tools, .pastry-page {
+  border: 3px double var(--winter-border);
+  background: var(--winter-paper);
+  box-shadow: var(--winter-shadow);
+}
+.pastry-panel h3, .pastry-panel h4 { font-family: var(--winter-heading); }
+.pastry-reception-copy .pastry-mascot, .pastry-result .pastry-mascot {
+  background: #fff4e9; border: 1px solid #d7b594; padding: .38rem .42rem; border-radius: .5rem;
+}
+.pastry-doorways .story-button { justify-content: flex-start; text-align: start; }
+.pastry-doorways .story-button::after { content: "›" / ""; margin-inline-start: auto; font-size: 1.2rem; }
+.pastry-panel .story-button.is-primary, .pastry-panel .story-button[aria-pressed="true"],
+.pastry-display .story-button.is-primary { background: var(--winter-accent); color: #fff7e8; }
+.pastry-conditions li { min-width: 0; }
+.pastry-guest-card .pastry-conditions {
+  display: grid; gap: .16rem; padding-inline: .22rem; border-block: 1px solid #dfbb9f; padding-block: .28rem;
+}
+.pastry-guest-card .pastry-conditions li { background: transparent; border: 0; border-bottom: 1px dashed #dcc09d; padding: .42rem .25rem; }
+.pastry-guest-card .pastry-conditions li:last-child { border-bottom: 0; }
+.pastry-guest-card .pastry-row .is-primary { flex: 1 1 52%; }
+.pastry-panel .pastry-view-controls .story-button, .pastry-panel .pastry-history-controls .story-button { border-radius: .48rem; }
+.pastry-work-area .pastry-viewport, .pastry-result .pastry-viewport,
+.pastry-display-body .pastry-viewport, .pastry-page .pastry-viewport {
+  outline: 3px double #cb986e; outline-offset: -3px;
+}
+.pastry-material { border-color: #d7ac88; background: #fff8ec; }
+.pastry-display {
+  border: 5px double var(--winter-border);
+  background: var(--winter-paper);
+  box-shadow: 0 .65rem 2rem #3b263c76;
+}
+.pastry-display .collection-dialog-header { background: #fbecdc; }
+.pastry-display .collection-dialog-header h2 { color: var(--winter-ink); font-family: var(--winter-heading); }
+.pastry-display .pastry-display-actions { background: #fff4e2; }
+.pastry-result .pastry-score { color: #843c58; font-size: 1.06rem; }
+.pastry-result :is(.pastry-prize, [data-pastry-left]) { background: #faebd2; border: 1px solid #dfbf95; border-radius: .45rem; padding: .45rem; }
+.pastry-recipe {
+  grid-template-columns: minmax(5.5rem, 35%) minmax(0,1fr); padding: .5rem;
+  border: 3px double #d1a77b; border-radius: .6rem; background: #faead8;
+}
+.pastry-recipe :is(dt,dd) { padding-bottom: .15rem; overflow-wrap: anywhere; }
+.pastry-journal-toolbar { padding: .5rem; margin-bottom: .6rem; background: var(--winter-paper); border: 3px double var(--winter-border); border-radius: .6rem; }
+.pastry-journal-choices {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); flex: 1 0 100%;
+  gap: .25rem; min-width: 0; max-width: 100%; margin: 0; padding: .32rem 0 .1rem; border: 0;
+}
+.pastry-journal-choices legend { padding: 0; color: var(--winter-ink); font: 800 .94rem / 1.35 var(--winter-heading); }
+.pastry-panel .pastry-journal-choices .story-button {
+  min-width: 0; padding-inline: .2rem; font-size: .76rem; line-height: 1.3;
+}
+@media(max-width: 680px) {
+  .pastry-panel { padding-inline: .6rem; }
+  .pastry-reception { grid-template-columns: minmax(0,1fr); gap: .54rem; }
+  .pastry-display-modes { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pastry-result .pastry-salon > .pastry-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
+.pastry-doorways .story-button { min-height: 56px; gap: .55rem; }
+.pastry-doorway-icon { width: 2.5rem; height: 2.5rem; flex: 0 0 auto; object-fit: contain; }
+.pastry-guest-card .pastry-conditions li { display: flex; align-items: center; gap: .45rem; }
+.pastry-condition-art { display: inline-flex; gap: .12rem; flex: 0 0 auto; }
+.pastry-condition-art img { width: 1.35rem; height: 1.35rem; object-fit: contain; }
+.pastry-result-score, .pastry-result-rewards, .pastry-result-comment { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: center; gap: .45rem; }
+.pastry-result-score { grid-template-columns: auto minmax(0,1fr); }
+.pastry-result-rewards > p { margin: 0; height: 100%; }
+.pastry-result-comment { grid-template-columns: auto minmax(0,1fr); margin-top: .45rem; padding: .35rem; border: 1px solid #e1c2ad; border-radius: .5rem; }
+.pastry-result-comment blockquote { margin: 0; }
+.pastry-display-choices .story-button[aria-pressed="true"] { outline: 2px solid #9b5973; outline-offset: -3px; }
+.pastry-display-actions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.pastry-display-actions .story-button { min-height: 44px; }
+@media (max-width: 650px) {
+  .pastry-workspace, .pastry-workspace:has(.pastry-work-order[hidden]) { grid-template-areas: "order" "canvas" "edit" "tray"; }
+  .pastry-workspace:has(.pastry-work-order[hidden]) { grid-template-areas: "canvas" "edit" "tray"; }
+  .pastry-palette { grid-template-columns: repeat(3,minmax(0,1fr)); grid-auto-flow: row; grid-auto-columns: auto; max-height: none; overflow: visible; scroll-snap-type: none; }
+  .pastry-material-name { font-size: .76rem; }
+  .pastry-material-actions .story-button { min-height: 44px; }
+  .pastry-tabs { flex-wrap: wrap; overflow: visible; }
+  .pastry-tabs .story-button { font-size: .78rem; padding-inline: .35rem; }
+  .pastry-journal-list { grid-template-columns: minmax(0,1fr); }
+  .pastry-page-copy .story-button { min-height: 44px; }
+  .pastry-display-choices { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .pastry-display-choices .story-button { min-height: 64px; }
+  .pastry-display-choices img { width: 50px; height: 42px; }
+}

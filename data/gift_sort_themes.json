@@ -1,0 +1,254 @@
+[
+  {
+    "id": "christmas",
+    "name": "聖誕小物",
+    "tiles": [
+      {
+        "id": "xmas_gingerbread",
+        "name": "薑餅人",
+        "theme": "christmas",
+        "assetId": "gingerbread",
+        "image": "assets/items/food/gingerbread.webp",
+        "size": 0.9,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_hot_cocoa",
+        "name": "熱可可",
+        "theme": "christmas",
+        "assetId": "hot_cocoa",
+        "image": "assets/items/food/hot_cocoa.webp",
+        "size": 0.83,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_candy_cane",
+        "name": "拐杖糖",
+        "theme": "christmas",
+        "assetId": "candy_cane",
+        "image": "assets/items/food/candy_cane.webp",
+        "size": 0.88,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_christmas_stocking",
+        "name": "聖誕襪",
+        "theme": "christmas",
+        "assetId": "christmas_stocking",
+        "image": "assets/items/decorations/christmas_stocking.webp",
+        "size": 0.87,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_gift_box",
+        "name": "聖誕禮物盒",
+        "theme": "christmas",
+        "assetId": "gift_box",
+        "image": "assets/items/gifts/gift_box.webp",
+        "size": 0.92,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_bow_pink",
+        "name": "粉色蝴蝶結",
+        "theme": "christmas",
+        "assetId": "bow_pink",
+        "image": "assets/minigames/patisserie/decorations/bow_pink.webp",
+        "size": 1,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_festive_bells",
+        "name": "金色鈴鐺",
+        "theme": "christmas",
+        "assetId": "festive_bells",
+        "image": "assets/minigames/patisserie/decorations/festive_bells.webp",
+        "size": 0.92,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_snowflake",
+        "name": "雪花糖飾",
+        "theme": "christmas",
+        "assetId": "snowflake",
+        "image": "assets/minigames/patisserie/decorations/snowflake.webp",
+        "size": 0.95,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_apple_pie",
+        "name": "蘋果派",
+        "theme": "christmas",
+        "assetId": "apple_pie",
+        "image": "assets/items/food/apple_pie.webp",
+        "size": 1,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_piping_strawberry_rosette",
+        "name": "草莓奶油甜點",
+        "theme": "christmas",
+        "assetId": "piping_strawberry_rosette",
+        "image": "assets/minigames/patisserie/piping/piping_strawberry_rosette.png",
+        "size": 0.92,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_holly_simple",
+        "name": "冬青葉",
+        "theme": "christmas",
+        "assetId": "holly_simple",
+        "image": "assets/minigames/patisserie/sweets/holly_simple.webp",
+        "size": 0.94,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "xmas_snow_globe",
+        "name": "聖誕雪球",
+        "theme": "christmas",
+        "assetId": "snow_globe",
+        "image": "assets/items/decorations/snow_globe.webp",
+        "size": 0.88,
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fruit",
+    "name": "水果家族",
+    "tiles": [
+      {
+        "id": "fruit_blueberry",
+        "name": "藍莓",
+        "theme": "fruit",
+        "assetId": "blueberry",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_01_blueberry.webp",
+        "size": 0.96,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "fruit_cherry",
+        "name": "阿檬・雙櫻桃",
+        "theme": "fruit",
+        "assetId": "cherry",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_02_cherry.webp",
+        "size": 1,
+        "offset": [
+          0,
+          0.02
+        ]
+      },
+      {
+        "id": "fruit_lime",
+        "name": "小萊姆",
+        "theme": "fruit",
+        "assetId": "lime",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_03_lime.webp",
+        "size": 0.93,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "fruit_pink_lemon",
+        "name": "蕾夢・粉色檸檬",
+        "theme": "fruit",
+        "assetId": "pink_lemon",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_04_pink_lemon.webp",
+        "size": 0.92,
+        "offset": [
+          -0.015,
+          0
+        ]
+      },
+      {
+        "id": "fruit_orange",
+        "name": "歐芮・橘子",
+        "theme": "fruit",
+        "assetId": "orange",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_05_orange.webp",
+        "size": 0.92,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "fruit_apple",
+        "name": "阿珀・紅蘋果",
+        "theme": "fruit",
+        "assetId": "apple",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_06_apple.webp",
+        "size": 0.93,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "fruit_lemon",
+        "name": "檸檬",
+        "theme": "fruit",
+        "assetId": "lemon",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_07_lemon.webp",
+        "size": 0.96,
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "fruit_royal_lemon",
+        "name": "皇冠超級大檸檬",
+        "theme": "fruit",
+        "assetId": "royal_lemon",
+        "image": "assets/minigames/fruit_merge/fruits/fruit_08_royal_lemon.webp",
+        "size": 0.97,
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ]
+  }
+]

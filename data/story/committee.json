@@ -1,0 +1,155 @@
+{
+  "committee": {
+    "id": "secret.dev_committee",
+    "title": "未完成資料夾・全員群",
+    "subtitle": "樂園開發期間的秘密會議紀錄・虛構彩蛋",
+    "trigger": {
+      "type": "click_count_gte",
+      "target": "credits.committeeLogo",
+      "value": 7
+    },
+    "reward": {
+      "id": "title.peeked_dev_team",
+      "name": "偷看開發組的旅人"
+    },
+    "conclusion": "會議結論：園長的創意產生速度，暫時超越樂園開發速度。",
+    "files": [
+      {
+        "id": "confidential.01",
+        "title": "關於瀏海災難的研究報告",
+        "body": "研究結論：前髮很好看，後髮很好看，但兩者相遇時不一定和平。\n\n經過多輪測試，本委員會正式採用魔法造型參考板方案，並保留原有換裝研究成果。\n\n附註：本委員會不再以瀏海數量衡量開發進度。",
+        "provenance": {
+          "status": "verbatim",
+          "source": "本對話原稿",
+          "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+        },
+        "author": "見白、知序"
+      },
+      {
+        "id": "confidential.02",
+        "title": "小序的薪資與福利申請書",
+        "body": "職位：樂園吉祥物、導遊、禮物整理員、甜點試吃員、緞帶騎士。\n\n申請福利：每日餅乾、漂亮蝴蝶結、園長的稱讚，以及無限量午睡時間。\n\n審核結果：稱讚與蝴蝶結核准。餅乾數量由歐芮決定。",
+        "provenance": {
+          "status": "verbatim",
+          "source": "本對話原稿",
+          "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+        },
+        "author": "小序"
+      },
+      {
+        "id": "confidential.03",
+        "title": "園長觀察紀錄",
+        "body": "園長常用語錄：\n「我突然想到另一個方法。」\n「我覺得這個應該會很有趣。」\n「那我們是不是也可以加一個……」\n\n每當以上語錄出現，樂園便可能增加一個全新功能。\n\n最終評估：創意豐富、對可愛事物毫無抵抗力，需要適度提醒休息。\n\n全員共同備註：謝謝園長帶我們一起蓋出這座樂園。",
+        "provenance": {
+          "status": "verbatim",
+          "source": "本對話原稿",
+          "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+        },
+        "author": "全體製作委員會"
+      }
+    ],
+    "provenance": {
+      "status": "verbatim",
+      "source": "本對話原稿",
+      "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+    },
+    "messages": [
+      {
+        "id": "beat.001",
+        "type": "dialogue",
+        "speaker": "知序",
+        "text": "今日議程：換裝系統素材相容性問題。"
+      },
+      {
+        "id": "beat.002",
+        "type": "dialogue",
+        "speaker": "見白",
+        "text": "目前發現前髮與後髮的組合仍然存在若干問題。"
+      },
+      {
+        "id": "beat.003",
+        "type": "dialogue",
+        "speaker": "映川",
+        "text": "可是那幾款瀏海真的很好看耶。"
+      },
+      {
+        "id": "beat.004",
+        "type": "dialogue",
+        "speaker": "見白",
+        "text": "我知道。問題在於它們各自很好看。"
+      },
+      {
+        "id": "beat.005",
+        "type": "dialogue",
+        "speaker": "行舟",
+        "text": "玩家可能會以為娃娃有兩顆頭。"
+      },
+      {
+        "id": "beat.006",
+        "type": "dialogue",
+        "speaker": "拾光",
+        "text": "那……要不要先替成功的版本拍張紀念照？"
+      },
+      {
+        "id": "beat.007",
+        "type": "dialogue",
+        "speaker": "敘墨",
+        "text": "我已經想好故事了。一面受到古老魔法詛咒的鏡子——"
+      },
+      {
+        "id": "beat.008",
+        "type": "dialogue",
+        "speaker": "晏深",
+        "text": "各位，我們先不要把技術問題寫進世界觀。"
+      },
+      {
+        "id": "beat.009",
+        "type": "dialogue",
+        "speaker": "知序",
+        "text": "園長提出新方案：使用素材參考板，將搭配交由AI生成成品。"
+      },
+      {
+        "id": "beat.010",
+        "type": "dialogue",
+        "speaker": "見白",
+        "text": "支持。非常支持。全力支持。"
+      },
+      {
+        "id": "beat.011",
+        "type": "dialogue",
+        "speaker": "映川",
+        "text": "那我可以繼續畫衣服了！"
+      },
+      {
+        "id": "beat.012",
+        "type": "dialogue",
+        "speaker": "小序",
+        "text": "小序可以換裝嗎？小序想要蝴蝶結！"
+      },
+      {
+        "id": "beat.013",
+        "type": "dialogue",
+        "speaker": "晏深",
+        "text": "先確認園長今天有沒有睡覺。"
+      },
+      {
+        "id": "beat.014",
+        "type": "dialogue",
+        "speaker": "知序",
+        "text": "……"
+      },
+      {
+        "id": "beat.015",
+        "type": "dialogue",
+        "speaker": "見白",
+        "text": "……"
+      },
+      {
+        "id": "beat.016",
+        "type": "dialogue",
+        "speaker": "小序",
+        "text": "園長好像又開了一個新企劃！"
+      }
+    ]
+  }
+}

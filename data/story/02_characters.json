@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T16:59:07+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "verbatim": "本對話可見原稿或原始台詞附件；文字轉錄，結構欄位可另行整理。",
+      "reconstructed": "RC1 重寫正文已由原稿替代；禁止自動補寫。",
+      "engineering": "觸發鍵、時段、備援、ID 等為資料映射，須以實站盤點驗證。"
+    }
+  },
+  "characters": [
+    {
+      "id": "char.lemon",
+      "name": "檸檬",
+      "emoji": "🍋",
+      "role": "樂園主人、中央廣場守護者",
+      "symbol": "溫暖、希望、相遇",
+      "speech": "溫柔可靠，習慣照顧所有人，也常忘記休息。",
+      "homeSceneId": "scene.plaza",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "溫暖、熱情、細心、偶爾操心過頭",
+      "profile": "喜歡替大家準備驚喜，總希望每位來到樂園的人都能玩得開心，卻常常忙到忘記照顧自己。",
+      "sampleLine": "歡迎來到我們的小小世界！今天沒有任何一定要完成的事情，按照自己的步調慢慢玩就好。"
+    },
+    {
+      "id": "char.amon",
+      "name": "阿檬",
+      "emoji": "🍒",
+      "role": "奇遇抽卡屋掌管者",
+      "symbol": "驚喜、命運、期待",
+      "speech": "冷面幽默，吐槽精準；會用不著痕跡的方式關心別人。",
+      "homeSceneId": "scene.gacha",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "幽默、神秘、喜歡逗人、暗藏溫柔",
+      "profile": "喜歡觀察旅人拆開禮物時的表情，總是故作神秘地暗示下一份禮物可能藏著驚喜。",
+      "sampleLine": "想知道下一份禮物是什麼？我也不知道呀。不過，說不定它已經等你很久了。"
+    },
+    {
+      "id": "char.lemonade",
+      "name": "蕾夢",
+      "emoji": "🩷",
+      "role": "魔法造型工坊設計師",
+      "symbol": "美麗、想像、自我表達",
+      "speech": "重視美感與細節，說話有設計師的自信，也會對失敗作品耿耿於懷。",
+      "homeSceneId": "scene.dressup",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "浪漫、愛美、富有想像力、有些完美主義",
+      "profile": "收藏著各式各樣的布料、絲帶與漂亮飾品，相信每個人都能找到屬於自己的美麗。",
+      "sampleLine": "今天想成為什麼模樣呢？優雅的公主、俏皮的小精靈，還是最自在的自己？"
+    },
+    {
+      "id": "char.lime",
+      "name": "小萊姆",
+      "emoji": "🍋‍🟩",
+      "role": "水果魔法研究員",
+      "symbol": "好奇、活力、創造",
+      "speech": "熱情、語速快，習慣替實驗編號，總能把意外解釋成成果。",
+      "homeSceneId": "scene.lab",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "活潑、好奇、古靈精怪、充滿行動力",
+      "profile": "每天都有新的奇怪發明，實驗失敗時也毫不氣餒，甚至會把失敗品取個可愛的名字。",
+      "sampleLine": "如果把兩顆一樣的水果放在一起……嘿嘿，想不想試試看會發生什麼？"
+    },
+    {
+      "id": "char.aurie",
+      "name": "歐芮",
+      "emoji": "🍊",
+      "role": "聖誕甜點店甜點師",
+      "symbol": "分享、幸福、甜蜜",
+      "speech": "親切柔和，常以食物照顧大家，擅長溫柔化解尷尬。",
+      "homeSceneId": "scene.bakery",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "親切、開朗、擅長照顧人、熱愛美食",
+      "profile": "覺得世界上沒有什麼比分享甜點更幸福的事，店裡永遠飄著奶油、焦糖與水果的香氣。",
+      "sampleLine": "來得正好！蛋糕剛剛出爐喔。今天的煩惱就先放在門口，進來吃點甜的吧！"
+    },
+    {
+      "id": "char.blueberry",
+      "name": "藍莓",
+      "emoji": "🫐",
+      "role": "奇遇圖鑑與回憶收藏家",
+      "symbol": "記憶、陪伴、珍惜",
+      "speech": "安靜細膩，常用紀錄與小星星表達重視。",
+      "homeSceneId": "scene.archive",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "安靜、敏銳、感性、善於觀察",
+      "profile": "喜歡閱讀、記錄與收藏那些容易被忽略的小事，知道許多家族成員不曾說出口的秘密。",
+      "sampleLine": "有些事情當下看起來很平凡，過了很久以後，卻會成為我們最想念的回憶呢。"
+    },
+    {
+      "id": "char.amber",
+      "name": "阿珀",
+      "emoji": "🍎",
+      "role": "聖誕小屋魔法工匠",
+      "symbol": "歸屬、安定、生活",
+      "speech": "務實寡言，嘴硬心軟；關心通常表現在修理、熱茶與留燈。",
+      "homeSceneId": "scene.cottage",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "獨立、俐落、有主見、外冷內暖",
+      "profile": "擅長修理物品與製作家具，嘴上總說只是順手幫忙，實際上比誰都在意大家住得舒不舒服。",
+      "sampleLine": "家具想放哪裡就放哪裡，這是你的小屋。別人的意見可沒有你自己的喜歡重要。"
+    },
+    {
+      "id": "char.xiaoxu",
+      "name": "小序",
+      "emoji": "🐾",
+      "role": "樂園導遊、吉祥物、見習魔法助手",
+      "symbol": "好奇、陪伴、驚喜",
+      "speech": "以「小序」自稱，天真直率、容易闖禍，對餅乾與布丁缺乏抵抗力。",
+      "homeSceneId": "scene.any",
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "角色職責與象徵取自參照對話；speech 為依原台詞整理的實裝摘要。"
+      },
+      "personality": "天真、黏人、冒失、充滿好奇心",
+      "profile": "努力想成為可靠的魔法助手，卻經常闖出一些可愛的小禍。喜歡被稱讚，也喜歡收藏漂亮的禮物緞帶。",
+      "sampleLine": "小序今天有很認真工作喔！雖然禮物又弄亂了……可是、可是小序可以解釋！"
+    }
+  ],
+  "relationships": [
+    "阿檬經常偷偷把禮物藏進檸檬的辦公室。",
+    "蕾夢與阿珀一個負責漂亮，一個負責實用，常為了家具設計鬥嘴。",
+    "小萊姆的水果實驗成果，經常被歐芮拿去做成新甜點。",
+    "藍莓默默記錄小序每天闖的禍，甚至寫成了一本日記。",
+    "歐芮每天下午都會準備甜點，召集大家一起休息。"
+  ]
+}

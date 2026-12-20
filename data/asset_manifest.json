@@ -1,0 +1,470 @@
+[
+  {
+    "path": "assets/cards/lemon_r_01.webp",
+    "source": "from-PixAI-2084529720313790814.png",
+    "kind": "card",
+    "width": 1254,
+    "height": 1254,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/lemon_sr_01.webp",
+    "source": "from-PixAI-2084468817545750355-1.png",
+    "kind": "card",
+    "width": 1104,
+    "height": 1824,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/lemon_ssr_01.webp",
+    "source": "from-PixAI-2084524941834928424-0.png",
+    "kind": "card",
+    "width": 971,
+    "height": 1620,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/ameng_r_01.webp",
+    "source": "from-PixAI-2085956829640132524 (1).png",
+    "kind": "card",
+    "width": 1408,
+    "height": 1408,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/ameng_sr_01.webp",
+    "source": "from-PixAI-2085956030609555980.png",
+    "kind": "card",
+    "width": 768,
+    "height": 1280,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/ameng_ssr_01.webp",
+    "source": "from-PixAI-2085957916444191904.png",
+    "kind": "card",
+    "width": 768,
+    "height": 1280,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/remeng_r_01.webp",
+    "source": "from-PixAI-2085961334203751035.png",
+    "kind": "card",
+    "width": 1408,
+    "height": 1408,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/remeng_sr_01.webp",
+    "source": "from-PixAI-2085961647419739249.png",
+    "kind": "card",
+    "width": 1104,
+    "height": 1824,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/remeng_ssr_01.webp",
+    "source": "from-PixAI-2085964438799305705.png",
+    "kind": "card",
+    "width": 800,
+    "height": 1328,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/lime_r_01.webp",
+    "source": "from-PixAI-2085965587265514814.png",
+    "kind": "card",
+    "width": 1408,
+    "height": 1408,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/lime_sr_01.webp",
+    "source": "from-PixAI-2085965682514762397.png",
+    "kind": "card",
+    "width": 1104,
+    "height": 1824,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/lime_ssr_01.webp",
+    "source": "from-PixAI-2085967474252123312-0.png",
+    "kind": "card",
+    "width": 800,
+    "height": 1328,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/ourui_r_01.webp",
+    "source": "from-PixAI-2085969655277363504(1).png",
+    "kind": "card",
+    "width": 1408,
+    "height": 1408,
+    "transparent": false,
+    "notes": "歐芮無字修正版"
+  },
+  {
+    "path": "assets/cards/ourui_sr_01.webp",
+    "source": "from-PixAI-2085967842471002702.png",
+    "kind": "card",
+    "width": 1408,
+    "height": 1408,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/ourui_ssr_01.webp",
+    "source": "from-PixAI-2085969413599272942(1).png",
+    "kind": "card",
+    "width": 800,
+    "height": 1328,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/blueberry_r_01.webp",
+    "source": "from-PixAI-2085970101744094770.png",
+    "kind": "card",
+    "width": 1408,
+    "height": 1408,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/blueberry_sr_01.webp",
+    "source": "from-PixAI-2085972995710583053.png",
+    "kind": "card",
+    "width": 1088,
+    "height": 1824,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/blueberry_ssr_01.webp",
+    "source": "from-PixAI-2085973177190380518.png",
+    "kind": "card",
+    "width": 800,
+    "height": 1328,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/apo_r_01.webp",
+    "source": "from-PixAI-2085973738397759051(1).png",
+    "kind": "card",
+    "width": 1408,
+    "height": 1408,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/apo_sr_01.webp",
+    "source": "from-PixAI-2085973900432153270-2(1).png",
+    "kind": "card",
+    "width": 1104,
+    "height": 1824,
+    "transparent": false,
+    "notes": ""
+  },
+  {
+    "path": "assets/cards/apo_ssr_01.webp",
+    "source": "酒紅狼剪風格的貴族女王(1).png",
+    "kind": "card",
+    "width": 1024,
+    "height": 1536,
+    "transparent": false,
+    "notes": "阿珀單呆毛壞笑修正版"
+  },
+  {
+    "path": "assets/items/food/gingerbread.webp",
+    "source": "gingerbread.png",
+    "kind": "item",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "notes": "原圖去背版本"
+  },
+  {
+    "path": "assets/items/food/hot_cocoa.webp",
+    "source": "hot_cocoa.png",
+    "kind": "item",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "notes": "原圖去背版本"
+  },
+  {
+    "path": "assets/items/food/candy_cane.webp",
+    "source": "candy_cane.png",
+    "kind": "item",
+    "width": 1024,
+    "height": 1024,
+    "transparent": true,
+    "notes": "原圖去背版本"
+  },
+  {
+    "path": "assets/items/decorations/christmas_stocking.webp",
+    "source": "手繪暖紅聖誕禮物襪.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/gifts/gift_box.webp",
+    "source": "粉金緞帶檸檬禮盒.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/accessories/santa_hat.webp",
+    "source": "手繪聖誕帽與金色閃耀裝飾.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/accessories/reindeer_headband.webp",
+    "source": "水彩聖誕麋鹿蝴蝶結髮箍.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/food/apple_pie.webp",
+    "source": "焦糖網格蘋果派插畫.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/decorations/lemon_wreath.webp",
+    "source": "手繪橙香果實聖誕花環.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/decorations/snow_globe.webp",
+    "source": "透明背景復古雪景球_奇米影视.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/special/lemon_scepter.webp",
+    "source": "華麗金橙柑橘權杖徽章.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/special/ameng_magic_hat.webp",
+    "source": "水彩黑色高帽與玫瑰撲克牌.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/special/remeng_music_box.webp",
+    "source": "粉金玫瑰華麗旋轉木馬音樂盒.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/special/lime_aurora_bells.webp",
+    "source": "水彩金鈴與冰晶蝴蝶結掛飾.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/special/ourui_crystal_ball.webp",
+    "source": "華麗金色星辰水晶球人體藝術.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/special/blueberry_rose_teacup.webp",
+    "source": "藍玫瑰水彩茶杯與茶碟.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/items/special/apo_crimson_apple.webp",
+    "source": "水彩金色花飾紅蘋果.png",
+    "kind": "item",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本；可能與原圖有差異"
+  },
+  {
+    "path": "assets/furniture/christmas_tree.webp",
+    "source": "透明背景水彩聖誕樹裝飾插畫.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本"
+  },
+  {
+    "path": "assets/furniture/cream_sofa.webp",
+    "source": "復古奶油色雙人沙發與繽紛抱枕.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本"
+  },
+  {
+    "path": "assets/furniture/winter_fireplace.webp",
+    "source": "華麗奶油色壁爐與松枝花環.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本"
+  },
+  {
+    "path": "assets/furniture/honey_round_table.webp",
+    "source": "手繪水彩風奶油金邊圓形雕花_pedestal_桌.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本"
+  },
+  {
+    "path": "assets/furniture/rose_bow_bed.webp",
+    "source": "透明背景華麗粉彩雕花床.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本"
+  },
+  {
+    "path": "assets/furniture/snowy_window.webp",
+    "source": "透明背景冬夜拱窗水彩插畫.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本"
+  },
+  {
+    "path": "assets/furniture/lemon_rug.webp",
+    "source": "檸檬抱枕復古奶油扶手椅與圓形花毯.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "組合家具：扶手椅與地毯一張圖，不可獨立拆放；既有生成式去背"
+  },
+  {
+    "path": "assets/furniture/starlight_display_cabinet.webp",
+    "source": "奶油金雕花展示櫃與粉色蝴蝶結.png",
+    "kind": "furniture",
+    "width": 1254,
+    "height": 1254,
+    "transparent": true,
+    "notes": "既有生成式去背版本"
+  },
+  {
+    "path": "assets/backgrounds/entrance.webp",
+    "source": "a_highly_detailed_soft_pastel_warm_glowing_whims.png",
+    "kind": "background",
+    "width": 1086,
+    "height": 1448,
+    "transparent": false,
+    "notes": "樂園入口"
+  },
+  {
+    "path": "assets/backgrounds/gacha_plaza.webp",
+    "source": "檸檬夢幻聖誕扭蛋廣場.png",
+    "kind": "background",
+    "width": 941,
+    "height": 1672,
+    "transparent": false,
+    "notes": "抽卡廣場"
+  },
+  {
+    "path": "assets/backgrounds/minigame_plaza.webp",
+    "source": "夢幻洛可可甜點聖誕樂園.png",
+    "kind": "background",
+    "width": 1672,
+    "height": 941,
+    "transparent": false,
+    "notes": "聖誕遊戲嘉年華橫式全景"
+  },
+  {
+    "path": "assets/backgrounds/cottage_entrance.webp",
+    "source": "溫馨聖誕小屋互動房間.png",
+    "kind": "background",
+    "width": 941,
+    "height": 1672,
+    "transparent": false,
+    "notes": "小屋園區入口"
+  },
+  {
+    "path": "assets/backgrounds/cottage_showcase.webp",
+    "source": "檸檬花園暖夜聖誕套房.png",
+    "kind": "background",
+    "width": 1448,
+    "height": 1086,
+    "transparent": false,
+    "notes": "小屋佈置展示"
+  },
+  {
+    "path": "assets/backgrounds/cottage_empty.webp",
+    "source": "無窗華麗粉彩洛可可牆景.png",
+    "kind": "background",
+    "width": 1448,
+    "height": 1086,
+    "transparent": false,
+    "notes": "無窗空房；唯一正式可佈置背景"
+  }
+]
