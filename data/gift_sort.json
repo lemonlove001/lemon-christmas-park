@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "match": 3,
+  "points": 30,
+  "rackSize": 7,
+  "tempSize": 3,
+  "art": {
+    "background": "assets/minigames/gift_sort/backgrounds/gift_sort_bg.webp",
+    "tile": "assets/minigames/gift_sort/ui/gift_sort_tile.webp",
+    "tray": "assets/minigames/gift_sort/ui/gift_sort_tray.webp",
+    "trayAspect": 2.9979466119096507,
+    "slots": [
+      [
+        0.1427255985267035,
+        0.5593922651933702
+      ],
+      [
+        0.26427255985267034,
+        0.5593922651933702
+      ],
+      [
+        0.3835174953959484,
+        0.5593922651933702
+      ],
+      [
+        0.5009208103130756,
+        0.5593922651933702
+      ],
+      [
+        0.6192449355432781,
+        0.5593922651933702
+      ],
+      [
+        0.7380294659300184,
+        0.5593922651933702
+      ],
+      [
+        0.8586556169429097,
+        0.5593922651933702
+      ]
+    ],
+    "slotSize": [
+      0.10865561694290976,
+      0.3411602209944751
+    ],
+    "tileIcon": [
+      0.5,
+      0.564,
+      0.695,
+      0.605
+    ],
+    "effectiveFace": 0.865
+  },
+  "board": {
+    "width": 8.15,
+    "height": 5.05,
+    "tile": 0.99,
+    "step": 1.045,
+    "overlap": 0.18
+  },
+  "difficulties": [
+    {
+      "id": "easy",
+      "name": "聖誕暖身",
+      "label": "簡單",
+      "count": 36,
+      "layers": [
+        2,
+        3
+      ],
+      "icons": {
+        "christmas": 6,
+        "fruit": 6
+      },
+      "reward": 20,
+      "patterns": [
+        "tower",
+        "bow"
+      ],
+      "interleave": 2
+    },
+    {
+      "id": "normal",
+      "name": "禮物大作戰",
+      "label": "普通",
+      "count": 72,
+      "layers": [
+        3,
+        5
+      ],
+      "icons": {
+        "christmas": 9,
+        "fruit": 7
+      },
+      "reward": 40,
+      "patterns": [
+        "bow",
+        "wreath",
+        "symmetry"
+      ],
+      "interleave": 3
+    },
+    {
+      "id": "hard",
+      "name": "小序的聖誕奇蹟",
+      "label": "困難",
+      "count": 108,
+      "layers": [
+        4,
+        6
+      ],
+      "icons": {
+        "christmas": 12,
+        "fruit": 8
+      },
+      "reward": 60,
+      "patterns": [
+        "wreath",
+        "symmetry",
+        "tower",
+        "bow"
+      ],
+      "interleave": 3
+    }
+  ],
+  "lines": {
+    "welcome": "聖誕禮物實在太多啦！可以幫小序把三個相同的小物整理在一起嗎？",
+    "first": "成功啦！這三份禮物都收拾好了！",
+    "warning": "要小心收納空間唷，快找找有沒有相同的禮物！",
+    "undo": "沒關係，我們把剛才那一步重新來過吧！",
+    "shuffle": "讓小序重新整理一下這些禮物！",
+    "stash": "這幾個先交給小序保管吧！",
+    "easy": "太棒啦！今天的第一批禮物整理完成！",
+    "normal": "哇，這麼多禮物都被你整理好了！",
+    "hard": "你是小序見過最厲害的聖誕禮物整理師！",
+    "lost": "禮物太多，收納欄裝不下啦！休息一下再來挑戰吧。",
+    "cap": "今天的檸檬幣獎勵都領完啦，不過還是可以繼續陪小序整理禮物喔！"
+  }
+}

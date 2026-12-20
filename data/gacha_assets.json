@@ -1,0 +1,20 @@
+{
+  "cardBacks": {
+    "card": {"R": "assets/cardbacks/character_r.webp", "SR": "assets/cardbacks/character_sr.webp", "SSR": "assets/cardbacks/character_ssr.webp"},
+    "item": "assets/cardbacks/item_base.webp",
+    "treasure": "assets/cardbacks/treasure_base.webp",
+    "furniture": "assets/cardbacks/furniture_base.webp"
+  },
+  "palette": {"N": "#E5DED3", "R": "#C7D9E9", "SR": "#D6C1E5", "SSR": "#F2D69B"},
+  "gift": {
+    "closed": {"path": "assets/gacha/gift_reference.webp", "x": 50, "y": 57, "size": 73},
+    "body": {"path": "assets/gacha/gift_body.webp", "x": 50, "y": 68, "size": 66},
+    "lid": {"path": "assets/gacha/gift_lid.webp", "x": 52, "y": 31, "size": 60},
+    "bow": {"path": "assets/gacha/gift_bow.webp", "x": 50, "y": 19, "size": 32}
+  },
+  "currency": {
+    "coins": {"path": "assets/currency/lemon_coin.webp", "name": "檸檬幣"},
+    "fragments": {"path": "assets/currency/star_fragment.webp", "name": "星願碎片"}
+  },
+  "timing": {"opening": 1250, "flip": 420, "reducedMotion": 0}
+}

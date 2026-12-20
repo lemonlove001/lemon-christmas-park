@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 2,
+  "coordinateSpace": "body-master-px",
+  "background": "assets/dressup/boutique.webp",
+  "bodies": {
+    "female": {
+      "canvas": [
+        1086,
+        1448
+      ],
+      "anchors": {
+        "origin": [
+          0,
+          0
+        ]
+      },
+      "ranges": {
+        "face": [
+          296,
+          15,
+          500,
+          503
+        ],
+        "head": [
+          296,
+          15,
+          500,
+          503
+        ]
+      },
+      "part": {
+        "path": "assets/dressup/f03-fixture-body.png",
+        "rect": [
+          0,
+          0,
+          1086,
+          1448
+        ],
+        "visibleBounds": [
+          184,
+          18,
+          702,
+          1401
+        ],
+        "mask": "assets/dressup/f03-fixture-skin.webp"
+      }
+    },
+    "male": {
+      "canvas": [
+        1600,
+        2000
+      ],
+      "anchors": {
+        "headTop": [
+          792,
+          332
+        ],
+        "hairline": [
+          792,
+          516
+        ],
+        "rightEye": [
+          691,
+          653
+        ],
+        "leftEye": [
+          893,
+          653
+        ],
+        "rightBrow": [
+          697,
+          567
+        ],
+        "leftBrow": [
+          887,
+          567
+        ],
+        "nose": [
+          792,
+          693
+        ],
+        "mouth": [
+          792,
+          734
+        ],
+        "rightEar": [
+          603,
+          734
+        ],
+        "leftEar": [
+          987,
+          735
+        ],
+        "neck": [
+          792,
+          844
+        ],
+        "rightShoulder": [
+          699,
+          847
+        ],
+        "leftShoulder": [
+          885,
+          847
+        ],
+        "rightWrist": [
+          543,
+          1095
+        ],
+        "leftWrist": [
+          1048,
+          1105
+        ],
+        "rightPalm": [
+          508,
+          1143
+        ],
+        "leftPalm": [
+          1074,
+          1145
+        ],
+        "chest": [
+          792,
+          960
+        ],
+        "waist": [
+          792,
+          1095
+        ],
+        "hips": [
+          792,
+          1200
+        ],
+        "rightKnee": [
+          721,
+          1404
+        ],
+        "leftKnee": [
+          863,
+          1404
+        ],
+        "rightAnkle": [
+          699,
+          1640
+        ],
+        "leftAnkle": [
+          887,
+          1640
+        ],
+        "rightSole": [
+          701,
+          1738
+        ],
+        "leftSole": [
+          879,
+          1738
+        ],
+        "rightElbow": [
+          635,
+          1006
+        ],
+        "leftElbow": [
+          951,
+          1005
+        ],
+        "rightFoot": [
+          701,
+          1708
+        ],
+        "leftFoot": [
+          879,
+          1708
+        ]
+      },
+      "ranges": {
+        "head": [
+          544,
+          320,
+          497,
+          493
+        ],
+        "top": [
+          457,
+          803,
+          682,
+          437
+        ],
+        "bottom": [
+          599,
+          1061,
+          390,
+          555
+        ],
+        "rightFoot": [
+          596,
+          1547,
+          185,
+          247
+        ],
+        "leftFoot": [
+          807,
+          1547,
+          185,
+          247
+        ],
+        "hair": [
+          467,
+          155,
+          651,
+          1158
+        ],
+        "face": [
+          629,
+          539,
+          328,
+          227
+        ]
+      },
+      "part": {
+        "path": "assets/dressup/male_base_clean.png",
+        "rect": [
+          0,
+          0,
+          1600,
+          2000
+        ],
+        "visibleBounds": [
+          447,
+          332,
+          687,
+          1407
+        ],
+        "mask": "assets/dressup/male_skin-mask.webp"
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "F03_crimson_snow_christmas_dress",
+      "name": "緋雪聖誕禮裙",
+      "status": "approved",
+      "slot": "dress",
+      "tags": [
+        "F03",
+        "試穿"
+      ],
+      "style": "聖誕",
+      "color": "緋紅",
+      "thumb": "assets/dressup/f03-dress-aligned.png",
+      "fits": {
+        "female": {
+          "canvas": [
+            1086,
+            1448
+          ],
+          "anchor": "origin",
+          "pivot": [
+            0,
+            0
+          ],
+          "bounds": [
+            229,
+            503,
+            606,
+            555
+          ],
+          "parts": [
+            {
+              "id": "complete-dress",
+              "path": "assets/dressup/f03-dress-aligned.png",
+              "rect": [
+                0,
+                0,
+                1086,
+                1448
+              ],
+              "visibleBounds": [
+                229,
+                503,
+                606,
+                555
+              ],
+              "layer": "dress"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "presets": []
+}
