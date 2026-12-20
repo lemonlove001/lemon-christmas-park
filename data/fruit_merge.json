@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "background": "assets/minigames/fruit_merge/backgrounds/fruit_merge_bg.webp",
+  "container": "assets/minigames/fruit_merge/container/fruit_container.webp",
+  "world": {
+    "width": 420,
+    "height": 560,
+    "left": 48,
+    "right": 372,
+    "floor": 475,
+    "top": -510,
+    "dropY": 67,
+    "previewY": 29,
+    "warningY": 143,
+    "baseDiameter": 31.6
+  },
+  "physics": {
+    "stepMs": 16.666666666666668,
+    "maxSteps": 5,
+    "gravity": 1.08,
+    "restitution": 0.12,
+    "friction": 0.46,
+    "frictionStatic": 0.65,
+    "air": 0.016,
+    "density": 0.0011,
+    "positionIterations": 9,
+    "velocityIterations": 8,
+    "sleep": 50,
+    "mergeVelocity": 0.66,
+    "maxMergedSpeed": 4,
+    "settleSpeed": 0.34
+  },
+  "timing": {
+    "cooldownMs": 450,
+    "overflowMs": 2000,
+    "dropGraceMs": 925,
+    "mergeGraceMs": 320,
+    "comboMs": 850,
+    "checkpointMs": 450,
+    "minToastMs": 2300
+  },
+  "rewards": {
+    "perScore": 20,
+    "runCap": 60
+  },
+  "miracle": {
+    "score": 100,
+    "label": "皇家檸檬奇蹟！"
+  },
+  "fruits": [
+    {
+      "id": "blueberry",
+      "name": "藍莓",
+      "character": "藍莓",
+      "description": "粉紫色的眼睛藏著好奇心，最喜歡在雪地裡打滾。",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_01_blueberry.webp",
+      "level": 1,
+      "diameter": 1,
+      "score": 0,
+      "weight": 40,
+      "next": "cherry",
+      "shapes": [
+        {
+          "x": 0,
+          "y": 0,
+          "r": 1
+        }
+      ],
+      "rotation": 0,
+      "artwork": {
+        "width": 2.2225,
+        "height": 2.3042,
+        "x": -1.0732,
+        "y": -1.3493
+      }
+    },
+    {
+      "id": "cherry",
+      "name": "阿檬・雙櫻桃",
+      "character": "阿檬",
+      "description": "一顆眨眼，一顆吐舌。這對形影不離的櫻桃總是一起出現。",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_02_cherry.webp",
+      "level": 2,
+      "diameter": 1.3,
+      "score": 3,
+      "weight": 30,
+      "next": "lime",
+      "shapes": [
+        {
+          "x": -0.46,
+          "y": -0.105,
+          "r": 0.532
+        },
+        {
+          "x": 0.47,
+          "y": 0.074,
+          "r": 0.55
+        }
+      ],
+      "rotation": 0.13,
+      "artwork": {
+        "width": 2.0667,
+        "height": 1.9978,
+        "x": -1.0194,
+        "y": -1.3763
+      }
+    },
+    {
+      "id": "lime",
+      "name": "小萊姆",
+      "character": "小萊姆",
+      "description": "清新的萊姆切面上，一雙銀灰色眼睛映著冬日星光。",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_03_lime.webp",
+      "level": 3,
+      "diameter": 1.6,
+      "score": 6,
+      "weight": 20,
+      "next": "pink_lemon",
+      "shapes": [
+        {
+          "x": 0,
+          "y": 0,
+          "r": 1
+        }
+      ],
+      "rotation": 0,
+      "artwork": {
+        "width": 2.0412,
+        "height": 2.6796,
+        "x": -1.016,
+        "y": -1.6178
+      }
+    },
+    {
+      "id": "pink_lemon",
+      "name": "蕾夢・粉色檸檬",
+      "character": "蕾夢",
+      "description": "從玫瑰粉到檸檬黃，像暮色裡的一抹甜甜暖光。",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_04_pink_lemon.webp",
+      "level": 4,
+      "diameter": 2,
+      "score": 10,
+      "weight": 10,
+      "next": "orange",
+      "shapes": [
+        {
+          "x": 0,
+          "y": 0,
+          "r": 1
+        }
+      ],
+      "rotation": 0,
+      "artwork": {
+        "width": 2.4858,
+        "height": 2.8959,
+        "x": -1.0063,
+        "y": -1.8139
+      }
+    },
+    {
+      "id": "orange",
+      "name": "歐芮・橘子",
+      "character": "歐芮",
+      "description": "一隻眼睛像翡翠，一隻像金蜜，微笑總是暖洋洋。",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_05_orange.webp",
+      "level": 5,
+      "diameter": 2.5,
+      "score": 15,
+      "weight": 0,
+      "next": "apple",
+      "shapes": [
+        {
+          "x": 0,
+          "y": 0,
+          "r": 1
+        }
+      ],
+      "rotation": 0,
+      "artwork": {
+        "width": 2.1206,
+        "height": 2.4975,
+        "x": -1.0528,
+        "y": -1.5101
+      }
+    },
+    {
+      "id": "apple",
+      "name": "阿珀・紅蘋果",
+      "character": "阿珀",
+      "description": "兩顆小痣配上金色眼睛，笑咪咪地藏著一點淘氣。",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_06_apple.webp",
+      "level": 6,
+      "diameter": 3.1,
+      "score": 21,
+      "weight": 0,
+      "next": "lemon",
+      "shapes": [
+        {
+          "x": 0,
+          "y": 0,
+          "r": 1
+        }
+      ],
+      "rotation": 0,
+      "artwork": {
+        "width": 2.1131,
+        "height": 2.3304,
+        "x": -1.0476,
+        "y": -1.3304
+      }
+    },
+    {
+      "id": "lemon",
+      "name": "檸檬",
+      "character": "檸檬",
+      "description": "金黃色的檸檬露出招牌貓咪嘴，下一步就是傳說中的皇冠！",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_07_lemon.webp",
+      "level": 7,
+      "diameter": 3.8,
+      "score": 28,
+      "weight": 0,
+      "next": "royal_lemon",
+      "shapes": [
+        {
+          "x": 0,
+          "y": 0,
+          "r": 1
+        }
+      ],
+      "rotation": 0,
+      "artwork": {
+        "width": 2.3818,
+        "height": 2.2905,
+        "x": -1.0203,
+        "y": -1.2162
+      }
+    },
+    {
+      "id": "royal_lemon",
+      "name": "皇冠超級大檸檬",
+      "character": "皇冠檸檬",
+      "description": "戴著金冠的傳說水果。兩顆皇家檸檬相遇會帶來聖誕奇蹟。",
+      "image": "assets/minigames/fruit_merge/fruits/fruit_08_royal_lemon.webp",
+      "level": 8,
+      "diameter": 4.7,
+      "score": 50,
+      "weight": 0,
+      "next": null,
+      "shapes": [
+        {
+          "x": 0,
+          "y": 0,
+          "r": 1
+        }
+      ],
+      "rotation": 0,
+      "artwork": {
+        "width": 2.3035,
+        "height": 2.3341,
+        "x": -1.0494,
+        "y": -1.3247
+      }
+    }
+  ]
+}

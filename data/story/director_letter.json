@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T16:59:07+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "verbatim": "本對話可見原稿或原始台詞附件；文字轉錄，結構欄位可另行整理。",
+      "reconstructed": "RC1 重寫正文已由原稿替代；禁止自動補寫。",
+      "engineering": "觸發鍵、時段、備援、ID 等為資料映射，須以實站盤點驗證。"
+    }
+  },
+  "directorLetter": {
+    "id": "letter.director",
+    "title": "給來到這座小小樂園的你",
+    "body": "## 給來到這座小小樂園的你\n\n聖誕快樂呀！\n\n其實一開始，我只是想做一個小小的聖誕禮物送給大家，沒想到做著做著，居然真的蓋出了一座樂園。XD\n\n從最初的一張圖片，到後來的抽卡、甜點、小屋、換裝和各種小遊戲，每次想到新的點子，就忍不住想再多加一點東西進去。\n\n製作的過程有很多開心的時候，當然也有卡關、重做，甚至懷疑自己到底能不能完成的時候。\n\n這座樂園或許還有不夠完美的地方，但每一個小角落，都是我認真想過、挑選過，也滿懷期待地準備給你們的。\n\n希望你在這裡抽到喜歡的卡片、做出漂亮的甜點、布置一間屬於自己的小屋，或是單純聽著音樂，看看可愛的居民們說些什麼。\n\n不用很厲害，也不用把所有收藏都集滿。\n\n只要你曾經在這裡開心地笑了一下，那麼我花在這座樂園上的時間，就已經很值得了。\n\n謝謝你成為我的朋友，也謝謝你願意來到這個由好多奇思妙想拼湊而成的小小世界。\n\n希望未來的每一個冬天，你都能遇見值得收藏的小幸福。\n\n願你被溫柔以待，也永遠記得好好照顧自己。\n\nMerry Christmas & Happy New Year!\n\n檸檬家族・聖誕奇遇樂園  \n園長 薛倫 敬上",
+    "trigger": {
+      "type": "event_completed",
+      "id": "chapter.05"
+    },
+    "provenance": {
+      "status": "verbatim",
+      "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+      "note": "Phase 10 逐字取回；來源註明為製作人信件初稿，正式署名前仍以園長心意為準。"
+    }
+  }
+}

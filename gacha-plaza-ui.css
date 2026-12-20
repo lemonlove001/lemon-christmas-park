@@ -1,0 +1,303 @@
+.gacha-resident { display: none; }
+
+#venue[data-venue="gacha"] {
+  --wish-stage-height: clamp(372px, 99vw, 500px);
+  --wish-story-clearance: clamp(103px, 31vw, 130px);
+  display: grid;
+  grid-template: "stage" var(--wish-stage-height) "controls" auto / minmax(0, 1fr);
+  align-content: start;
+  gap: 0;
+  padding-bottom: .95rem;
+  background: radial-gradient(ellipse at 50% 21%, #87608a 0%, #553d68 43%, #38294e 78%);
+}
+#venue[data-venue="gacha"]:has(.winter-story-controls > button:not([hidden]) ~ button:not([hidden])) {
+  --wish-story-clearance: clamp(145px, 37vw, 165px);
+}
+#venue[data-venue="gacha"]::after { content: none; }
+#venue[data-venue="gacha"] .scene-head,
+#venue[data-venue="gacha"] #venue-panel,
+#venue[data-venue="gacha"] .festival-gacha-layout { display: contents; }
+
+#venue[data-venue="gacha"] .scene-art {
+  position: relative;
+  inset: auto;
+  z-index: 0;
+  grid-area: stage;
+  justify-self: center;
+  width: min(100%, 66rem);
+  background-position: center 37%;
+  mask-image: linear-gradient(90deg, transparent, #000 6% 94%, transparent);
+}
+#venue[data-venue="gacha"] .scene-art::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#3b26588f, #57366d23 39%, transparent 69%, #48315b79);
+  content: "";
+  pointer-events: none;
+}
+
+#venue[data-venue="gacha"] .scene-head > a {
+  grid-area: stage;
+  z-index: 4;
+  align-self: start;
+  justify-self: start;
+  margin: .27rem 0 0 max(.45rem, calc((100% - 64.5rem) / 2));
+  padding-inline: .6rem;
+  border: 3px double #c8935f;
+  background: linear-gradient(#fff9e9, #f3deca);
+  color: var(--gilt-ink);
+  font-size: .74rem;
+}
+#venue[data-venue="gacha"] .scene-head > a::before {
+  width: .35rem;
+  height: .35rem;
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  rotate: 45deg;
+  content: "";
+}
+
+#venue[data-venue="gacha"] #venue-title {
+  grid-area: stage;
+  z-index: 3;
+  align-self: start;
+  justify-self: center;
+  width: max-content;
+  max-width: 58%;
+  margin: .42rem .6rem 0;
+  padding: .42rem clamp(.5rem, 2.9vw, 1.35rem);
+  border: 1px solid #d7b99c;
+  border-radius: 1.14rem .68rem 1.14rem .68rem;
+  background: linear-gradient(128deg,#f2ddd9,#ddb9bd);
+  color: #5f374b;
+  box-shadow: inset 0 0 0 2px #fff6e777, 0 2px 9px #52334c4d;
+  font: 800 clamp(1rem, 4.4vw, 1.6rem) / 1.34 var(--gilt-serif);
+  letter-spacing: .085em;
+  text-align: center;
+  text-shadow: none;
+}
+#venue[data-venue="gacha"] #venue-title:focus { outline: none; }
+
+#venue[data-venue="gacha"] .gacha-resident {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  grid-area: stage;
+  align-self: end;
+  justify-self: center;
+  width: min(46%, 18rem, calc((var(--wish-stage-height) - var(--wish-story-clearance) - 2.35rem) * .81));
+  margin: 0 min(48vw, 29rem) var(--wish-story-clearance) 0;
+  pointer-events: none;
+}
+#venue[data-venue="gacha"] .gacha-resident img {
+  width: 100%;
+  height: auto;
+  /* Supplies original eye-white pixels underneath the cutout's transparent areas. */
+  background: url("./assets/ui/gilded/amon-eye-matte.png") center / 100% 100% no-repeat;
+}
+#venue[data-venue="gacha"] .gacha-resident figcaption {
+  position: absolute;
+  inset: auto auto clamp(1.1rem, 7vw, 1.88rem);
+  padding: .18rem 1.25rem;
+  border: 3px double #e4b674;
+  border-radius: .65rem 1.2rem .65rem 1.2rem;
+  background: linear-gradient(#af6076, #75374f);
+  color: #fff4d7;
+  font: 800 clamp(.84rem, 3.5vw, 1.05rem) / 1.2 var(--gilt-serif);
+  letter-spacing: .09em;
+  box-shadow: 0 3px 7px #3b253881;
+}
+
+#venue[data-venue="gacha"] .festival-plinth {
+  grid-area: stage;
+  align-self: end;
+  justify-self: center;
+  z-index: 1;
+  width: min(61%, 22rem);
+  max-width: none;
+  margin: 0 0 .65rem min(39vw, 23rem);
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+#venue[data-venue="gacha"] .festival-plinth::before {
+  inset: auto 5% 6%;
+  height: 27%;
+  border: 1px solid #ffe6aecc;
+  border-radius: 50%;
+  background: repeating-radial-gradient(ellipse, transparent 0 20%, #ffd89870 21% 22%, transparent 23% 29%), radial-gradient(ellipse, #fbd9a665, transparent 74%);
+  box-shadow: 0 0 1rem #ffc379a0, inset 0 0 1.25rem #ffe7a769;
+  pointer-events: none;
+}
+#venue[data-venue="gacha"] .festival-plinth .festival-gift { width: 100%; aspect-ratio: 1; }
+#venue[data-venue="gacha"] .festival-plinth .gift-closed { filter: drop-shadow(0 .55rem .5rem #522f4dac); }
+
+#venue[data-venue="gacha"] .park-story-entry {
+  grid-area: stage;
+  z-index: 3;
+  align-self: end;
+  justify-self: center;
+  display: grid;
+  gap: .22rem;
+  width: min(44%, 14rem);
+  margin: 0 min(48vw, 29rem) .65rem 0;
+  padding: .18rem;
+}
+#venue[data-venue="gacha"] .park-story-entry .winter-story-controls { display: contents; }
+#venue[data-venue="gacha"] .park-story-entry .story-button {
+  width: 100%;
+  padding: .25rem .35rem;
+  border: 3px double #c99862;
+  background: linear-gradient(#fff9e8, #f4dac6);
+  color: var(--gilt-ink);
+  font-size: clamp(.73rem, 3vw, .9rem);
+  line-height: 1.2;
+  box-shadow: 0 2px 6px #4b294b82;
+}
+#venue[data-venue="gacha"] .plaza-story-notice:empty { display: none; }
+#venue[data-venue="gacha"] .winter-discovery {
+  color: #fff4e4;
+  font-size: .74rem;
+  text-shadow: 0 1px 3px #482742, 0 1px 4px #482742;
+}
+#venue[data-venue="gacha"] .postal-hotspots {
+  grid-area: stage;
+  z-index: 2;
+  align-self: start;
+  justify-self: center;
+  width: min(95%, 63rem);
+  margin-top: clamp(7rem, 30vw, 9.5rem);
+}
+
+#venue[data-venue="gacha"] .festival-gacha-copy,
+#venue[data-venue="gacha"] #venue-panel > .festival-notice {
+  position: relative;
+  z-index: 3;
+  grid-area: controls;
+  justify-self: center;
+  width: min(calc(100% - .85rem), 46rem);
+  margin-top: -.22rem;
+  padding: .75rem clamp(.55rem, 2.5vw, 1.35rem) .85rem;
+  border: 4px double #cfa06a;
+  border-radius: 1.6rem 1rem 1.5rem 1rem;
+  background: radial-gradient(ellipse at 50% 0, #fffcef, transparent 82%), linear-gradient(138deg, #fff3e1, #fae3d4);
+  color: var(--gilt-ink);
+  box-shadow: inset 0 0 0 1px #fff9ed, inset 0 0 1.25rem #d5895530, 0 7px 20px #2f203f90;
+}
+#venue[data-venue="gacha"] .festival-kicker {
+  margin: 0 0 .18rem;
+  color: #8c475f;
+  text-align: center;
+  font-size: .71rem;
+  letter-spacing: .14em;
+}
+#venue[data-venue="gacha"] .festival-gacha-copy h3 {
+  margin: 0 0 .45rem;
+  color: #773449;
+  text-align: center;
+  font: 800 clamp(1rem, 4.4vw, 1.55rem) / 1.25 var(--gilt-serif);
+}
+#venue[data-venue="gacha"] .festival-balances { justify-content: center; gap: .3rem; margin-block: .35rem; }
+#venue[data-venue="gacha"] .festival-balances > span { padding: .11rem .52rem; }
+
+#venue[data-venue="gacha"] .festival-draw-buttons { gap: .3rem; margin: .55rem 0; }
+#venue[data-venue="gacha"] .festival-draw-buttons button {
+  min-width: 0;
+  min-height: 4.1rem;
+  padding: .35rem .22rem;
+  border: 4px double #c98d5d;
+  border-radius: .85rem .7rem;
+  background: linear-gradient(#fffae9, #f0d4b9);
+  color: var(--gilt-ink);
+  font: 850 clamp(.7rem, 3.1vw, 1rem) / 1.2 var(--gilt-serif);
+  box-shadow: inset 0 0 0 1px #fff9e7, 0 2px 4px #a9675238;
+}
+#venue[data-venue="gacha"] .festival-draw-buttons .is-primary {
+  border-color: #f5c585;
+  background: radial-gradient(ellipse at 58% 0, #c77085, #994761 55%, #813650);
+  color: #fff7e9;
+  box-shadow: inset 0 0 0 1px #facac0, 0 2px 4px #aa666650;
+}
+#venue[data-venue="gacha"] .festival-draw-buttons small {
+  padding: .15rem .4rem;
+  border-radius: 999px;
+  background: #f3dfcf;
+  color: #71465a;
+  font: 800 .66rem / 1.1 system-ui, sans-serif;
+}
+#venue[data-venue="gacha"] .festival-draw-buttons button:disabled { opacity: .72; }
+#venue[data-venue="gacha"] .pity-list {
+  margin: .5rem 0;
+  padding: .35rem .45rem;
+  border: 1px solid #dbb68f;
+  border-radius: .7rem;
+  background: #fff4df;
+}
+#venue[data-venue="gacha"] .pity-list li { grid-template-columns: minmax(5.1rem, auto) minmax(0, 1fr) 3.35rem; gap: .35rem; font-size: .73rem; line-height: 1.25; }
+#venue[data-venue="gacha"] .festival-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .27rem; }
+#venue[data-venue="gacha"] .festival-links .story-button {
+  padding: .3rem .36rem;
+  border: 3px double #cfa475;
+  background: linear-gradient(#fff9e8, #f5dfca);
+  font-size: .77rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+#festival-draw {
+  overflow-anchor: none;
+  overscroll-behavior: contain;
+  border: 5px double #ce9b63;
+  border-radius: 1.45rem 1.05rem;
+  background: radial-gradient(ellipse at 50% 0, #fffbec, transparent 72%), linear-gradient(148deg, #fdf0d9, #f6e1db);
+  box-shadow: inset 0 0 0 1px #fff6e2, inset 0 0 1.35rem #bd6d4c30, 0 22px 60px #291a35aa;
+}
+#festival-draw > h2 {
+  width: min(calc(100% - 2.7rem), 24rem);
+  margin: 0 auto .5rem;
+  padding: .52rem .58rem;
+  border: 4px double #e6b776;
+  border-radius: .64rem 1.45rem .64rem 1.45rem;
+  background: linear-gradient(105deg, #77374e, #a95c73 50%, #77374e);
+  color: #fff4d6;
+  font: 800 clamp(1.25rem, 5vw, 1.8rem) / 1.25 "Noto Serif TC", "PMingLiU", serif;
+  text-align: center;
+}
+#festival-draw .festival-gift {
+  background: radial-gradient(ellipse at 50% 65%, #bc7f95, #784965 53%, #51385e 84%);
+  border-color: #dbad72;
+  box-shadow: inset 0 0 1.4rem #ffd5ac3f;
+}
+#festival-draw .festival-hand .collection-card {
+  border: 3px double #c79a68;
+  background: linear-gradient(#fff9ec, #f8e5d2);
+  box-shadow: inset 0 0 0 1px #fff8e7;
+}
+#festival-draw .festival-hand .collection-card-actions .story-button { border-color: #cda675; background: #fff6e4; }
+#festival-draw .festival-result-status { color: #743952; }
+#festival-draw .festival-spotlight, #festival-draw .festival-single-story { border-color: #cfa370; background: #fff0d7; }
+#festival-spotlight-dialog { width: min(34rem, calc(100% - 1.1rem)); }
+#festival-spotlight-dialog .festival-spotlight { margin: 0; }
+#festival-spotlight-dialog h3 { font-size: clamp(1.12rem, 4.8vw, 1.7rem); }
+#festival-draw-content > .festival-links {
+  position: sticky;
+  z-index: 1;
+  inset-block-end: -.15rem;
+  justify-content: center;
+  padding: .42rem .35rem;
+  border: 1px solid #dbb287;
+  border-radius: .76rem;
+  background: #fff1dd;
+  box-shadow: 0 -3px 9px #701e4322;
+}
+
+@media (max-width: 680px) {
+  #venue[data-venue="gacha"] #venue-title { justify-self: end; }
+  #venue[data-venue="gacha"] .scene-art { mask-image: none; }
+  #venue[data-venue="gacha"] .postal-hotspot-amon { width: 46px; height: 46px; }
+}
+
+@media (min-width: 681px) {
+  #venue[data-venue="gacha"] .festival-links { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T16:59:07+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "verbatim": "本對話可見原稿或原始台詞附件；文字轉錄，結構欄位可另行整理。",
+      "reconstructed": "RC1 重寫正文已由原稿替代；禁止自動補寫。",
+      "engineering": "觸發鍵、時段、備援、ID 等為資料映射，須以實站盤點驗證。"
+    }
+  },
+  "count": 8,
+  "events": [
+    {
+      "id": "hidden.01",
+      "title": "園長也需要休息",
+      "unlocks": [
+        "letter.lemon"
+      ],
+      "trigger": {
+        "type": "click_count_gte",
+        "target": "char.lemon",
+        "value": 5
+      },
+      "rewards": [],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.plaza",
+      "triggerDescription": "連續點擊檸檬五次",
+      "dialogue": "咦？一直找我，是有什麼事情嗎？……只是想陪我？那我們就一起休息一下吧。",
+      "characterId": "char.lemon"
+    },
+    {
+      "id": "hidden.02",
+      "title": "阿檬的私藏",
+      "unlocks": [
+        "letter.amon"
+      ],
+      "trigger": {
+        "type": "hidden_object_interaction",
+        "sceneId": "scene.gacha",
+        "objectKey": "secret.letter.amon"
+      },
+      "rewards": [],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.gacha",
+      "triggerDescription": "點擊角落未標示的禮物盒",
+      "dialogue": "喂喂，那個是我的私人收藏……算了，被你發現就送給你吧。",
+      "characterId": "char.amon"
+    },
+    {
+      "id": "hidden.03",
+      "title": "今天不當公主",
+      "unlocks": [
+        "letter.lemonade"
+      ],
+      "trigger": {
+        "type": "flag",
+        "key": "saved.randomDressup",
+        "equals": true
+      },
+      "rewards": [],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.dressup",
+      "triggerDescription": "儲存一次隨機造型",
+      "dialogue": "哇！這個搭配我從來沒想過。果然偶爾交給命運決定也很有趣呢。",
+      "characterId": "char.lemonade"
+    },
+    {
+      "id": "hidden.04",
+      "title": "研究所的黑歷史",
+      "unlocks": [
+        "letter.lime"
+      ],
+      "trigger": {
+        "type": "counter_gte",
+        "key": "merge.completedCount",
+        "value": 3
+      },
+      "rewards": [],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.lab",
+      "triggerDescription": "累積完成三次水果遊戲",
+      "dialogue": "等等！那本筆記不能看！那是我把水果變成巨大布丁的實驗紀錄！",
+      "characterId": "char.lime"
+    },
+    {
+      "id": "hidden.05",
+      "title": "不營業的甜點",
+      "unlocks": [
+        "letter.aurie"
+      ],
+      "trigger": {
+        "type": "flag",
+        "key": "completed.freeFruitDessert",
+        "equals": true
+      },
+      "rewards": [],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.bakery",
+      "triggerDescription": "使用水果素材製作一份自由甜點",
+      "dialogue": "這份不賣喔，我們留著自己吃吧！",
+      "characterId": "char.aurie"
+    },
+    {
+      "id": "hidden.06",
+      "title": "未完成的故事",
+      "unlocks": [
+        "letter.blueberry"
+      ],
+      "trigger": {
+        "type": "counter_gte",
+        "key": "secretLetters.otherReadCount",
+        "value": 1
+      },
+      "rewards": [],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.archive",
+      "triggerDescription": "首次閱讀其他居民的秘密信件",
+      "dialogue": "每個人都有沒說出口的故事。謝謝你願意花時間認識我們。",
+      "characterId": "char.blueberry"
+    },
+    {
+      "id": "hidden.07",
+      "title": "口是心非的工匠",
+      "unlocks": [
+        "letter.amber"
+      ],
+      "trigger": {
+        "type": "any",
+        "conditions": [
+          {
+            "type": "flag",
+            "key": "saved.nightStyleCottage",
+            "equals": true
+          },
+          {
+            "type": "flag",
+            "key": "secret.cottageLampFallback",
+            "equals": true
+          }
+        ]
+      },
+      "rewards": [],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.cottage",
+      "triggerDescription": "首次儲存夜間風格的小屋",
+      "dialogue": "晚上記得蓋好毯子。別誤會，我只是怕你著涼之後沒人幫我試家具。",
+      "characterId": "char.amber"
+    },
+    {
+      "id": "hidden.08",
+      "title": "小序的秘密基地",
+      "unlocks": [
+        "letter.xiaoxu"
+      ],
+      "trigger": {
+        "type": "hidden_object_interaction",
+        "sceneId": "scene.plaza",
+        "objectKey": "secret.letter.xiaoxu"
+      },
+      "rewards": [
+        "title.secret_diary_reader"
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "source": "本對話原稿",
+        "note": "原始彩蛋名稱、條件、台詞；trigger 為實裝映射，阿珀備援暫定。"
+      },
+      "sceneId": "scene.plaza",
+      "triggerDescription": "點擊藏在角落的小序",
+      "dialogue": "噓！這裡是小序收藏蝴蝶結的秘密基地！現在也分你一半！",
+      "characterId": "char.xiaoxu"
+    }
+  ]
+}

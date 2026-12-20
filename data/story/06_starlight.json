@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T16:59:07+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "verbatim": "本對話可見原稿或原始台詞附件；文字轉錄，結構欄位可另行整理。",
+      "reconstructed": "RC1 重寫正文已由原稿替代；禁止自動補寫。",
+      "engineering": "觸發鍵、時段、備援、ID 等為資料映射，須以實站盤點驗證。"
+    }
+  },
+  "count": 7,
+  "starlights": [
+    {
+      "id": "star.encounter",
+      "name": "相遇星光",
+      "description": "初次抵達中央廣場",
+      "oneTime": true,
+      "consumed": false,
+      "expires": false,
+      "trigger": {
+        "type": "flag",
+        "key": "firstVisit.plaza",
+        "equals": true
+      },
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "名稱、取得方式、一次取得、不消耗且不限時均取自參照對話。"
+      },
+      "message": "每一段美好的故事，都始於一次相遇。"
+    },
+    {
+      "id": "star.adventure",
+      "name": "奇遇星光",
+      "description": "完成一次抽卡",
+      "oneTime": true,
+      "consumed": false,
+      "expires": false,
+      "trigger": {
+        "type": "flag",
+        "key": "completed.gacha",
+        "equals": true
+      },
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "名稱、取得方式、一次取得、不消耗且不限時均取自參照對話。"
+      },
+      "message": "幸福有時藏在尚未拆開的禮物裡。"
+    },
+    {
+      "id": "star.belonging",
+      "name": "歸屬星光",
+      "description": "完成一次小屋布置並儲存",
+      "oneTime": true,
+      "consumed": false,
+      "expires": false,
+      "trigger": {
+        "type": "flag",
+        "key": "saved.cottage",
+        "equals": true
+      },
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "名稱、取得方式、一次取得、不消耗且不限時均取自參照對話。"
+      },
+      "message": "世界再大，也值得擁有一個屬於自己的角落。"
+    },
+    {
+      "id": "star.sweetness",
+      "name": "甜蜜星光",
+      "description": "完成一份甜點",
+      "oneTime": true,
+      "consumed": false,
+      "expires": false,
+      "trigger": {
+        "type": "flag",
+        "key": "completed.bakery",
+        "equals": true
+      },
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "名稱、取得方式、一次取得、不消耗且不限時均取自參照對話。"
+      },
+      "message": "親手製作的幸福，總是特別香甜。"
+    },
+    {
+      "id": "star.creativity",
+      "name": "創意星光",
+      "description": "完成一次水果合成遊戲",
+      "oneTime": true,
+      "consumed": false,
+      "expires": false,
+      "trigger": {
+        "type": "flag",
+        "key": "completed.merge",
+        "equals": true
+      },
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "名稱、取得方式、一次取得、不消耗且不限時均取自參照對話。"
+      },
+      "message": "每一次勇敢的嘗試，都可能帶來新的驚喜。"
+    },
+    {
+      "id": "star.thoughtfulness",
+      "name": "心意星光",
+      "description": "完成一次禮物整理遊戲",
+      "oneTime": true,
+      "consumed": false,
+      "expires": false,
+      "trigger": {
+        "type": "flag",
+        "key": "completed.sorting",
+        "equals": true
+      },
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "名稱、取得方式、一次取得、不消耗且不限時均取自參照對話。"
+      },
+      "message": "願意伸出援手，本身就是一份珍貴的禮物。"
+    },
+    {
+      "id": "star.dream",
+      "name": "夢想星光",
+      "description": "儲存一份魔法造型設定",
+      "oneTime": true,
+      "consumed": false,
+      "expires": false,
+      "trigger": {
+        "type": "flag",
+        "key": "saved.dressup",
+        "equals": true
+      },
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "名稱、取得方式、一次取得、不消耗且不限時均取自參照對話。"
+      },
+      "message": "所有你想成為的模樣，都值得被好好想像。"
+    }
+  ],
+  "completion": {
+    "requiredCount": 7,
+    "unlocks": "chapter.05"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "image": "assets/backgrounds/park_map.webp",
+  "width": 1536,
+  "height": 1024,
+  "mascot": { "x": 67.7, "y": 63.5 },
+  "locations": [
+    { "scene": "gacha", "name": "星願抽卡廣場", "status": "open", "bounds": [3, 10, 25, 32], "sign": [57, 90], "effect": "sparkle",
+      "background": "assets/backgrounds/gacha_plaza.webp",
+      "description": "聖誕奇遇・星願禮物祭現已開放。" },
+    { "scene": "minigames", "name": "聖誕小遊戲樂園", "status": "open", "bounds": [29, 2, 42, 29], "sign": [68, 63], "effect": "music",
+      "background": "assets/backgrounds/minigame_plaza.webp",
+      "description": "檸檬的聖誕甜點店開張了。" },
+    { "scene": "collection", "name": "奇遇收藏館", "status": "open", "bounds": [73, 12, 25, 30], "sign": [52, 89], "effect": "book", "background": "assets/backgrounds/park_map.webp" },
+    { "scene": "plaza", "name": "中央聖誕廣場", "status": "open", "bounds": [36, 31, 28, 35], "sign": [48, 91], "effect": "glow",
+      "background": "assets/backgrounds/park_map.webp",
+      "description": "小序在聖誕樹旁等你。",
+      "features": ["活動公告", "每日任務"] },
+    { "scene": "cottage", "name": "我的聖誕小屋", "status": "open", "bounds": [2, 45, 26, 32], "sign": [55, 88], "effect": "smoke",
+      "background": "assets/backgrounds/cottage_entrance.webp",
+      "description": "小屋的燈正亮著。" },
+    { "scene": "wardrobe", "name": "魔法造型工坊", "status": "open", "bounds": [73, 42, 26, 33], "sign": [42, 88], "effect": "ribbon",
+      "background": "assets/dressup/boutique.webp" },
+    { "scene": "entrance", "name": "樂園入口", "status": "open", "bounds": [34, 71, 33, 27], "sign": [49, 78], "background": "assets/backgrounds/entrance.webp" }
+  ]
+}

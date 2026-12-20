@@ -1,0 +1,158 @@
+#game {
+  --gilt-ink: #55263c;
+  --gilt-serif: "Noto Serif TC", "PMingLiU", serif;
+}
+
+.game-hud {
+  gap: .4rem;
+  padding: max(.45rem, env(safe-area-inset-top)) max(.55rem, env(safe-area-inset-right)) .45rem max(.55rem, env(safe-area-inset-left));
+  color: var(--gilt-ink);
+  border: 0;
+  border-bottom: 1px solid #e0b47f;
+  background: radial-gradient(ellipse at 14% 0, #775061, transparent 70%), linear-gradient(115deg, #442b4b, #2d2244);
+}
+
+.traveler {
+  gap: .45rem;
+  min-height: 52px;
+  padding: .2rem .75rem .2rem .28rem;
+  border: 4px double #c39452;
+  border-radius: 2rem 1rem 1.2rem 2rem;
+  background: radial-gradient(ellipse at 40% 0, #fff9e8, #f4d5c4);
+  box-shadow: inset 0 0 0 1px #fff9ed, 0 0 0 1px #f1c692, 0 3px 7px #2516339e;
+}
+
+.traveler-avatar {
+  width: 39px;
+  height: 39px;
+  border: 3px double #b7804d;
+  background: url("./assets/currency/lemon_coin.webp") center / 70% no-repeat, radial-gradient(circle at 35% 28%, #fff9d8, #e9ac67);
+  box-shadow: 0 0 0 1px #fce5b7, 0 2px 3px #8b4c4252;
+}
+
+#player-name { font-family: var(--gilt-serif); font-size: .94rem; }
+#player-title { display: block; color: #74374f; font-size: .69rem; }
+.game-hud .wallet { display: flex; align-items: center; gap: .25rem; font-size: .74rem; color: var(--gilt-ink); }
+.game-hud .hud-controls { flex: 0 0 auto; gap: .25rem; }
+
+.game-hud .hud-controls button {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  min-width: 44px;
+  min-height: 46px;
+  padding: .16rem .31rem;
+  border: 3px double #c5935e;
+  border-radius: 1.5rem;
+  background: radial-gradient(ellipse at 44% 14%, #fff9ea, #eed0b7);
+  color: var(--gilt-ink);
+  font-size: .71rem;
+  line-height: 1.05;
+  box-shadow: inset 0 0 0 1px #fff4d9, 0 2px 3px #23172d7a;
+}
+
+.game-hud .hud-controls i { font: 700 1.1rem / 1.15 Georgia, serif; }
+.hud-speaker { position: relative; width: 18px; height: 20px; }
+.hud-speaker::before {
+  position: absolute;
+  inset: 2px auto 2px 0;
+  width: 11px;
+  background: currentColor;
+  clip-path: polygon(0 34%, 36% 34%, 100% 0, 100% 100%, 36% 66%, 0 66%);
+  content: "";
+}
+.hud-speaker::after {
+  position: absolute;
+  inset: 4px 0 4px auto;
+  width: 6px;
+  border: solid currentColor;
+  border-width: 0 2px 0 0;
+  border-radius: 50%;
+  content: "";
+}
+.game-hud [data-audio-label] { display: inline; color: inherit; }
+.game-hud .hud-controls button[aria-pressed="true"] { background: linear-gradient(#f8ddd7, #ebb4bb); }
+
+.quick-dock {
+  position: relative;
+  isolation: isolate;
+  justify-content: center;
+  gap: 0;
+  padding: .47rem max(.82rem, env(safe-area-inset-right)) max(.48rem, env(safe-area-inset-bottom)) max(.82rem, env(safe-area-inset-left));
+  border: 0;
+  background: linear-gradient(0deg, #332746, #463457 57%, #4f3b6310);
+  box-shadow: none;
+}
+
+.quick-dock::after {
+  position: absolute;
+  z-index: -1;
+  inset: -.2rem 0 .06rem;
+  width: min(100%, 570px);
+  margin-inline: auto;
+  background: url("./assets/ui/gilded/dock-rail.webp") center / 100% 100% no-repeat;
+  filter: drop-shadow(0 -2px 6px #cda7d476);
+  content: "";
+  pointer-events: none;
+}
+
+.quick-dock a, .quick-dock #starlight-open:not([hidden]) {
+  position: relative;
+  display: grid;
+  grid-template: 39px auto / minmax(0, 1fr);
+  align-content: center;
+  justify-items: center;
+  flex: 0 1 5.1rem;
+  gap: .12rem;
+  min-width: 0;
+  min-height: 61px;
+  padding: .14rem .07rem;
+  border: 1px solid transparent;
+  border-radius: .66rem;
+  background: transparent;
+  color: var(--gilt-ink);
+  font: 800 clamp(.73rem, 3vw, .88rem) / 1.15 var(--gilt-serif);
+  white-space: nowrap;
+}
+
+.quick-dock a + a::before, .quick-dock #starlight-open:not([hidden]) + a::before {
+  position: absolute;
+  inset: .35rem auto .35rem -.07rem;
+  width: 1px;
+  background: linear-gradient(transparent, #c7966263, transparent);
+  content: "";
+  pointer-events: none;
+}
+
+.quick-dock a[aria-current="page"], .quick-dock a:hover, .quick-dock #starlight-open:hover {
+  border-color: #f7ce9e;
+  background: radial-gradient(ellipse at 50% 80%, #ffe4d1, #f4b5c5 70%, #ed9db3);
+  box-shadow: inset 0 0 0 1px #fff6e3, 0 0 8px #fff5d8;
+}
+
+.quick-dock #starlight-open span { color: #743b50; font: 700 .62rem / 1 system-ui, sans-serif; }
+.quick-dock .dock-art {
+  align-self: center;
+  width: min(100%, 44px);
+  height: 39px;
+  background: var(--dock-icon) center / contain no-repeat;
+  filter: drop-shadow(0 2px 1px #6d3a4752);
+}
+.dock-star { --dock-icon: url("./assets/ui/gilded/dock-star.webp"); }
+.dock-map { --dock-icon: url("./assets/ui/gilded/dock-map.webp"); }
+.dock-bag { --dock-icon: url("./assets/ui/gilded/dock-bag.webp"); }
+.dock-book { --dock-icon: url("./assets/ui/gilded/dock-book.webp"); }
+.dock-tasks { --dock-icon: url("./assets/ui/gilded/dock-tasks.webp"); }
+.dock-house { --dock-icon: url("./assets/ui/gilded/dock-house.webp"); }
+
+/* The central plaza keeps its illustrated banner. */
+#venue[data-venue="plaza"] #venue-title {
+  aspect-ratio: 1024 / 258;
+  background: url("./assets/ui/gilded/plaza-ribbon.webp") center / contain no-repeat;
+  color: #fff0d2;
+  font: 800 clamp(1.23rem, 5.4vw, 2.1rem) / 1.2 var(--gilt-serif);
+  letter-spacing: .085em;
+  text-shadow: 0 2px 3px #4f1c32;
+  filter: drop-shadow(0 .22rem .3rem #281a3d85);
+  white-space: nowrap;
+}

@@ -1,0 +1,892 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T00:00:00+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "canonical": "正文與指定原始檔逐字一致。",
+      "verbatim": "可由企劃對話逐字取回。",
+      "source_missing": "沒有可讀 canonical 正文；不得以 RC1 補寫稿替代。"
+    }
+  },
+  "count": 8,
+  "theaters": [
+    {
+      "id": "theater.01",
+      "title": "難得的五分鐘",
+      "sceneId": "scene.plaza",
+      "cast": [
+        "char.lemon",
+        "char.amon",
+        "char.amber",
+        "char.aurie",
+        "char.blueberry",
+        "char.lemonade",
+        "char.lime",
+        "char.xiaoxu"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "starlight_owned",
+            "id": "star.belonging"
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.plaza"
+          }
+        ]
+      },
+      "cgId": "cg.rest_five_minutes",
+      "text": "檸檬終於放下手中的工作清單，在廣場旁的長椅坐了下來。原本只想閉眼休息一下，卻在暖洋洋的午後陽光中睡著了。\n**阿檬：**「難得啊，居然真的睡著了。」\n**歐芮：**「噓！小聲一點，我才剛把熱茶送過來。」\n**阿珀：**「把她稍微扶起來，椅腳有點鬆，我修一下。」\n**小萊姆：**「大家快看！我發明了新的——」\n**蕾夢：**「噓！」\n**小萊姆：**「……新的靜音說話方式。」\n小序原本想爬上長椅，卻被蕾夢抱進懷裡。阿檬將毯子輕輕蓋在檸檬身上，藍莓則悄悄翻開了自己的筆記本。\n**藍莓：**「十二月，晴。今天大家共同完成了一件很重要的事。」\n**阿檬：**「什麼事？」\n**藍莓：**「讓檸檬好好睡了一覺。」\n檸檬在睡夢中輕輕彎起嘴角，絲毫不知道自己難得的午休，已經被大家當成了值得紀念的大事件。",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "檸檬終於放下手中的工作清單，在廣場旁的長椅坐了下來。原本只想閉眼休息一下，卻在暖洋洋的午後陽光中睡著了。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "難得啊，居然真的睡著了。"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "噓！小聲一點，我才剛把熱茶送過來。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "把她稍微扶起來，椅腳有點鬆，我修一下。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "大家快看！我發明了新的——"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "噓！"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "……新的靜音說話方式。"
+        },
+        {
+          "id": "beat.008",
+          "type": "narration",
+          "text": "小序原本想爬上長椅，卻被蕾夢抱進懷裡。阿檬將毯子輕輕蓋在檸檬身上，藍莓則悄悄翻開了自己的筆記本。"
+        },
+        {
+          "id": "beat.009",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "十二月，晴。今天大家共同完成了一件很重要的事。"
+        },
+        {
+          "id": "beat.010",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "什麼事？"
+        },
+        {
+          "id": "beat.011",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "讓檸檬好好睡了一覺。"
+        },
+        {
+          "id": "beat.012",
+          "type": "narration",
+          "text": "檸檬在睡夢中輕輕彎起嘴角，絲毫不知道自己難得的午休，已經被大家當成了值得紀念的大事件。"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    },
+    {
+      "id": "theater.02",
+      "title": "第027號實驗",
+      "sceneId": "scene.lab",
+      "cast": [
+        "char.lime",
+        "char.aurie",
+        "char.amber",
+        "char.xiaoxu"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "counter_gte",
+            "key": "merge.completedCount",
+            "value": 2
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.lab"
+          }
+        ]
+      },
+      "cgId": "cg.experiment_027",
+      "text": "研究室裡傳出一聲悶響。當大家趕來查看時，研究桌上赫然出現了一顆比小序還大的焦糖布丁。\n**小萊姆：**「成功了！」\n**阿珀：**「你原本不是要研究水果嗎？」\n**小萊姆：**「科學研究偶爾會有一些意想不到的發展。」\n**歐芮：**「這個焦糖色澤真漂亮！可以切開試吃嗎？」\n**阿珀：**「先等一下，桌子快塌了。」\n**小序：**「小序願意犧牲自己，幫忙減輕桌子的重量！」\n**阿珀：**「把湯匙放下。」\n最後，歐芮將巨大布丁搬去了甜點店，小萊姆獲得一份新的研究報告，而阿珀獲得了一張需要修理的桌子。\n至於小序，牠獲得了三份布丁。\n**小萊姆：**「旅人，請在實驗紀錄上寫下：本次研究獲得極大成功！」\n**阿珀：**「順便記上家具維修費。」",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "研究室裡傳出一聲悶響。當大家趕來查看時，研究桌上赫然出現了一顆比小序還大的焦糖布丁。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "成功了！"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "你原本不是要研究水果嗎？"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "科學研究偶爾會有一些意想不到的發展。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "這個焦糖色澤真漂亮！可以切開試吃嗎？"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "先等一下，桌子快塌了。"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "小序願意犧牲自己，幫忙減輕桌子的重量！"
+        },
+        {
+          "id": "beat.008",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "把湯匙放下。"
+        },
+        {
+          "id": "beat.009",
+          "type": "narration",
+          "text": "最後，歐芮將巨大布丁搬去了甜點店，小萊姆獲得一份新的研究報告，而阿珀獲得了一張需要修理的桌子。"
+        },
+        {
+          "id": "beat.010",
+          "type": "narration",
+          "text": "至於小序，牠獲得了三份布丁。"
+        },
+        {
+          "id": "beat.011",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "旅人，請在實驗紀錄上寫下：本次研究獲得極大成功！"
+        },
+        {
+          "id": "beat.012",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "順便記上家具維修費。"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    },
+    {
+      "id": "theater.03",
+      "title": "緞帶騎士小序",
+      "sceneId": "scene.dressup",
+      "cast": [
+        "char.lemonade",
+        "char.xiaoxu",
+        "char.amon"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "flag",
+            "key": "saved.dressup.random",
+            "equals": true
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.dressup"
+          }
+        ]
+      },
+      "cgId": "cg.ribbon_knight",
+      "text": "蕾夢正在整理一箱不滿意的設計稿與剩餘布料，忽然發現箱子裡少了一大半的東西。\n**蕾夢：**「奇怪，我昨天明明還放在這裡……」\n門口突然出現一道小小的身影。牠披著拼接布料做成的斗篷，頭上綁著三個不同顏色的蝴蝶結。\n**小序：**「旅人！蕾夢！請迎接偉大的緞帶騎士！」\n**蕾夢：**「這些是……我之前不要的布料？」\n**小序：**「不要的？可是它們明明都很漂亮呀！」\n小序興奮地轉了一圈，斗篷上的緞帶隨著動作飄起。\n**阿檬：**「不錯嘛，這套造型應該列為SSR。」\n**蕾夢：**「你不要什麼都拿去做卡片啦！」\n她蹲下身替小序重新繫好歪掉的蝴蝶結，忍不住笑了。\n**蕾夢：**「那麼，騎士大人，今天要守護什麼呢？」\n**小序：**「守護所有漂亮的蝴蝶結！還有歐芮的餅乾！」\n**阿檬：**「第二項恐怕需要先守護餅乾遠離你。」",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "蕾夢正在整理一箱不滿意的設計稿與剩餘布料，忽然發現箱子裡少了一大半的東西。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "奇怪，我昨天明明還放在這裡……"
+        },
+        {
+          "id": "beat.003",
+          "type": "narration",
+          "text": "門口突然出現一道小小的身影。牠披著拼接布料做成的斗篷，頭上綁著三個不同顏色的蝴蝶結。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "旅人！蕾夢！請迎接偉大的緞帶騎士！"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "這些是……我之前不要的布料？"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "不要的？可是它們明明都很漂亮呀！"
+        },
+        {
+          "id": "beat.007",
+          "type": "narration",
+          "text": "小序興奮地轉了一圈，斗篷上的緞帶隨著動作飄起。"
+        },
+        {
+          "id": "beat.008",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "不錯嘛，這套造型應該列為SSR。"
+        },
+        {
+          "id": "beat.009",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "你不要什麼都拿去做卡片啦！"
+        },
+        {
+          "id": "beat.010",
+          "type": "narration",
+          "text": "她蹲下身替小序重新繫好歪掉的蝴蝶結，忍不住笑了。"
+        },
+        {
+          "id": "beat.011",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "那麼，騎士大人，今天要守護什麼呢？"
+        },
+        {
+          "id": "beat.012",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "守護所有漂亮的蝴蝶結！還有歐芮的餅乾！"
+        },
+        {
+          "id": "beat.013",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "第二項恐怕需要先守護餅乾遠離你。"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    },
+    {
+      "id": "theater.04",
+      "title": "為你留一盞燈",
+      "sceneId": "scene.cottage",
+      "cast": [
+        "char.amber",
+        "char.blueberry",
+        "char.lemon"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "starlight_owned",
+            "id": "star.belonging"
+          },
+          {
+            "type": "any",
+            "conditions": [
+              {
+                "type": "time_range",
+                "from": "18:00",
+                "to": "05:59"
+              },
+              {
+                "type": "replay_or_fallback",
+                "key": "story.nonTimedUnlock"
+              }
+            ]
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.cottage"
+          }
+        ]
+      },
+      "cgId": "cg.leave_a_light",
+      "text": "夜色漸深，樂園的商店陸續熄燈，只有阿珀的小屋窗邊還亮著一盞暖黃色的燈。\n**藍莓：**「妳今天也在等大家回來嗎？」\n**阿珀：**「只是忘記關燈。」\n**藍莓：**「連續忘記了好多個冬天呢。」\n**阿珀：**「……妳的記性可以不用那麼好。」\n遠處傳來腳步聲，檸檬抱著一疊尚未整理完的邀請函，慢慢走了過來。\n**檸檬：**「還好有妳的燈，我剛剛差點走錯小路。」\n**阿珀：**「桌上有熱茶，先坐下來。」\n**檸檬：**「阿珀，妳真的很溫柔耶。」\n**阿珀：**「喝妳的茶。」\n藍莓低頭笑了笑，轉身望向旅人的小屋。那裡也有一盞相同的燈。\n**藍莓：**「真好。現在又多了一個有人可以回去的地方。」",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "夜色漸深，樂園的商店陸續熄燈，只有阿珀的小屋窗邊還亮著一盞暖黃色的燈。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "妳今天也在等大家回來嗎？"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "只是忘記關燈。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "連續忘記了好多個冬天呢。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "……妳的記性可以不用那麼好。"
+        },
+        {
+          "id": "beat.006",
+          "type": "narration",
+          "text": "遠處傳來腳步聲，檸檬抱著一疊尚未整理完的邀請函，慢慢走了過來。"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "還好有妳的燈，我剛剛差點走錯小路。"
+        },
+        {
+          "id": "beat.008",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "桌上有熱茶，先坐下來。"
+        },
+        {
+          "id": "beat.009",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "阿珀，妳真的很溫柔耶。"
+        },
+        {
+          "id": "beat.010",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "喝妳的茶。"
+        },
+        {
+          "id": "beat.011",
+          "type": "narration",
+          "text": "藍莓低頭笑了笑，轉身望向旅人的小屋。那裡也有一盞相同的燈。"
+        },
+        {
+          "id": "beat.012",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "真好。現在又多了一個有人可以回去的地方。"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    },
+    {
+      "id": "theater.05",
+      "title": "消失的六塊餅乾",
+      "sceneId": "scene.bakery",
+      "cast": [
+        "char.aurie",
+        "char.xiaoxu",
+        "char.amon"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "flag",
+            "key": "completed.bakery",
+            "equals": true
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.bakery"
+          }
+        ]
+      },
+      "cgId": null,
+      "text": "**歐芮：**「小序，我剛剛放在這裡的六塊餅乾呢？」\n**小序：**「它們……去了很遠的地方。」\n**歐芮：**「多遠？」\n**小序：**「可能再也回不來了。」\n正好進門的阿檬看了看桌上的空盤，又看了看小序嘴角的餅乾碎屑。\n**阿檬：**「需要我替餅乾舉辦一場追思會嗎？」\n**小序：**「不要！小序會很想念它們的！」\n歐芮笑著拿出另一盤剛烤好的餅乾，放在旅人面前。\n**歐芮：**「這次我們一起吃，好不好？」\n**小序：**「好！」\n**歐芮：**「一人兩塊。」\n**小序：**「……可以重新討論分配制度嗎？」",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "小序，我剛剛放在這裡的六塊餅乾呢？"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "它們……去了很遠的地方。"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "多遠？"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "可能再也回不來了。"
+        },
+        {
+          "id": "beat.005",
+          "type": "narration",
+          "text": "正好進門的阿檬看了看桌上的空盤，又看了看小序嘴角的餅乾碎屑。"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "需要我替餅乾舉辦一場追思會嗎？"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "不要！小序會很想念它們的！"
+        },
+        {
+          "id": "beat.008",
+          "type": "narration",
+          "text": "歐芮笑著拿出另一盤剛烤好的餅乾，放在旅人面前。"
+        },
+        {
+          "id": "beat.009",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "這次我們一起吃，好不好？"
+        },
+        {
+          "id": "beat.010",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "好！"
+        },
+        {
+          "id": "beat.011",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "一人兩塊。"
+        },
+        {
+          "id": "beat.012",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "……可以重新討論分配制度嗎？"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    },
+    {
+      "id": "theater.06",
+      "title": "沒有寄件人的禮物",
+      "sceneId": "scene.gacha",
+      "cast": [
+        "char.amon",
+        "char.lemon",
+        "char.amber"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "starlight_owned",
+            "id": "star.adventure"
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.gacha"
+          }
+        ]
+      },
+      "cgId": null,
+      "text": "**檸檬：**「阿檬，你是不是又把禮物放進我的辦公室了？」\n**阿檬：**「有證據嗎？」\n**檸檬：**「上面有你的緞帶。」\n**阿檬：**「緞帶是無辜的。」\n檸檬拆開盒子，裡面是一只小巧的檸檬造型沙漏。\n**阿檬：**「每天翻一次，沙子漏完以前，不准處理任何工作。」\n**檸檬：**「這是……？」\n**阿珀：**「五分鐘的沙漏。他前幾天來找我訂做的。」\n**阿檬：**「工匠小姐，妳的客戶保密制度呢？」\n**阿珀：**「沒付保密費。」\n檸檬捧著沙漏笑了起來。\n**檸檬：**「好啦，今天就聽你們的。」\n**阿檬：**「旅人，你要幫我作證啊。她剛剛可是親口答應了。」",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "阿檬，你是不是又把禮物放進我的辦公室了？"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "有證據嗎？"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "上面有你的緞帶。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "緞帶是無辜的。"
+        },
+        {
+          "id": "beat.005",
+          "type": "narration",
+          "text": "檸檬拆開盒子，裡面是一只小巧的檸檬造型沙漏。"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "每天翻一次，沙子漏完以前，不准處理任何工作。"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "這是……？"
+        },
+        {
+          "id": "beat.008",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "五分鐘的沙漏。他前幾天來找我訂做的。"
+        },
+        {
+          "id": "beat.009",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "工匠小姐，妳的客戶保密制度呢？"
+        },
+        {
+          "id": "beat.010",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "沒付保密費。"
+        },
+        {
+          "id": "beat.011",
+          "type": "narration",
+          "text": "檸檬捧著沙漏笑了起來。"
+        },
+        {
+          "id": "beat.012",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "好啦，今天就聽你們的。"
+        },
+        {
+          "id": "beat.013",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "旅人，你要幫我作證啊。她剛剛可是親口答應了。"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    },
+    {
+      "id": "theater.07",
+      "title": "一本很可疑的筆記",
+      "sceneId": "scene.archive",
+      "cast": [
+        "char.blueberry",
+        "char.xiaoxu",
+        "char.lime"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "counter_gte",
+            "key": "secretLetters.readCount",
+            "value": 1
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.archive"
+          }
+        ]
+      },
+      "cgId": null,
+      "text": "**小序：**「藍莓，這本書為什麼叫《樂園特殊事件觀察紀錄》？」\n**藍莓：**「因為裡面記錄了樂園裡發生的特殊事件呀。」\n**小序：**「那為什麼每一頁都有小序？」\n**藍莓：**「這就是它最特殊的地方。」\n小萊姆好奇地湊了過來。\n**小萊姆：**「哇！連布丁實驗都有紀錄！」\n**小序：**「小序要求修改歷史！」\n**藍莓：**「可以補充你的觀點。」\n小序立刻拿起筆，在那本厚厚的紀錄冊最後一頁，努力寫下一行歪歪扭扭的字。\n「小序每天都很努力，也很喜歡大家。」\n藍莓看著那行字，安靜地在旁邊畫了一顆小小的星星。\n**藍莓：**「嗯，這一條很重要，要好好保存。」",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "藍莓，這本書為什麼叫《樂園特殊事件觀察紀錄》？"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "因為裡面記錄了樂園裡發生的特殊事件呀。"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "那為什麼每一頁都有小序？"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "這就是它最特殊的地方。"
+        },
+        {
+          "id": "beat.005",
+          "type": "narration",
+          "text": "小萊姆好奇地湊了過來。"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "哇！連布丁實驗都有紀錄！"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "小序要求修改歷史！"
+        },
+        {
+          "id": "beat.008",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "可以補充你的觀點。"
+        },
+        {
+          "id": "beat.009",
+          "type": "narration",
+          "text": "小序立刻拿起筆，在那本厚厚的紀錄冊最後一頁，努力寫下一行歪歪扭扭的字。"
+        },
+        {
+          "id": "beat.010",
+          "type": "narration",
+          "text": "「小序每天都很努力，也很喜歡大家。」"
+        },
+        {
+          "id": "beat.011",
+          "type": "narration",
+          "text": "藍莓看著那行字，安靜地在旁邊畫了一顆小小的星星。"
+        },
+        {
+          "id": "beat.012",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "嗯，這一條很重要，要好好保存。"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    },
+    {
+      "id": "theater.08",
+      "title": "秘密禮物作戰",
+      "sceneId": "scene.plaza",
+      "cast": [
+        "char.lemon",
+        "char.amon",
+        "char.lemonade",
+        "char.lime",
+        "char.aurie",
+        "char.blueberry",
+        "char.amber",
+        "char.xiaoxu"
+      ],
+      "trigger": {
+        "type": "all",
+        "conditions": [
+          {
+            "type": "starlight_count_gte",
+            "value": 6
+          },
+          {
+            "type": "location_visit",
+            "sceneId": "scene.plaza"
+          }
+        ]
+      },
+      "cgId": "cg.secret_gift_operation",
+      "text": "旅人經過廣場時，發現七位居民正圍在桌旁，神神秘秘地包裝著禮物。\n**檸檬：**「等等，這份是給阿珀的，不可以讓她看到！」\n**阿珀：**「我就在這裡。」\n**檸檬：**「啊。」\n**蕾夢：**「誰把我的蝴蝶結拿走了？」\n**小序：**「小序正在保管！」\n**歐芮：**「大家先吃點餅乾，包禮物也需要體力喔。」\n**小萊姆：**「我替每個禮物盒設計了自動開啟裝置！」\n**阿珀、阿檬：**「不准。」\n藍莓坐在一旁，將每個人的名字仔細寫在小卡片上。\n**藍莓：**「還有一份沒有寫名字呢。」\n所有人不約而同地看向旅人。\n**阿檬：**「糟糕，被發現了。」\n**檸檬：**「這份可是我們大家一起準備的喔。不過現在還不能拆！」\n**小序：**「小序也有幫忙！上面最大的蝴蝶結是小序選的！」\n那是一個繫著八條不同顏色緞帶的禮物盒，安安靜靜地放在聖誕樹下，等待最後一顆星光亮起的時刻。",
+      "script": [
+        {
+          "id": "beat.001",
+          "type": "narration",
+          "text": "旅人經過廣場時，發現七位居民正圍在桌旁，神神秘秘地包裝著禮物。"
+        },
+        {
+          "id": "beat.002",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "等等，這份是給阿珀的，不可以讓她看到！"
+        },
+        {
+          "id": "beat.003",
+          "type": "dialogue",
+          "speaker": "阿珀",
+          "text": "我就在這裡。"
+        },
+        {
+          "id": "beat.004",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "啊。"
+        },
+        {
+          "id": "beat.005",
+          "type": "dialogue",
+          "speaker": "蕾夢",
+          "text": "誰把我的蝴蝶結拿走了？"
+        },
+        {
+          "id": "beat.006",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "小序正在保管！"
+        },
+        {
+          "id": "beat.007",
+          "type": "dialogue",
+          "speaker": "歐芮",
+          "text": "大家先吃點餅乾，包禮物也需要體力喔。"
+        },
+        {
+          "id": "beat.008",
+          "type": "dialogue",
+          "speaker": "小萊姆",
+          "text": "我替每個禮物盒設計了自動開啟裝置！"
+        },
+        {
+          "id": "beat.009",
+          "type": "dialogue",
+          "speaker": "阿珀、阿檬",
+          "text": "不准。"
+        },
+        {
+          "id": "beat.010",
+          "type": "narration",
+          "text": "藍莓坐在一旁，將每個人的名字仔細寫在小卡片上。"
+        },
+        {
+          "id": "beat.011",
+          "type": "dialogue",
+          "speaker": "藍莓",
+          "text": "還有一份沒有寫名字呢。"
+        },
+        {
+          "id": "beat.012",
+          "type": "narration",
+          "text": "所有人不約而同地看向旅人。"
+        },
+        {
+          "id": "beat.013",
+          "type": "dialogue",
+          "speaker": "阿檬",
+          "text": "糟糕，被發現了。"
+        },
+        {
+          "id": "beat.014",
+          "type": "dialogue",
+          "speaker": "檸檬",
+          "text": "這份可是我們大家一起準備的喔。不過現在還不能拆！"
+        },
+        {
+          "id": "beat.015",
+          "type": "dialogue",
+          "speaker": "小序",
+          "text": "小序也有幫忙！上面最大的蝴蝶結是小序選的！"
+        },
+        {
+          "id": "beat.016",
+          "type": "narration",
+          "text": "那是一個繫著八條不同顏色緞帶的禮物盒，安安靜靜地放在聖誕樹下，等待最後一顆星光亮起的時刻。"
+        }
+      ],
+      "provenance": {
+        "status": "verbatim",
+        "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+        "note": "標題、台詞、敘述與建議觸發取自參照對話 Phase 07。"
+      }
+    }
+  ]
+}

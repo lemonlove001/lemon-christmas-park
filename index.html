@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#3d304c" />
+    <meta name="description" content="走進檸檬家族的聖誕奇遇樂園，在雪景地圖探索園區、拜訪小序與翻閱收藏圖鑑。" />
+    <meta name="application-name" content="檸檬家族・聖誕奇遇樂園 V2.0.0" />
+    <title>檸檬家族・聖誕奇遇樂園｜冬日旅人的到來</title>
+    <link rel="icon" type="image/webp" href="./assets/currency/lemon_coin.webp" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./game.css" />
+    <link rel="stylesheet" href="./festival.css" />
+    <link rel="stylesheet" href="./collection.css" />
+    <link rel="stylesheet" href="./cottage.css" />
+    <link rel="stylesheet" href="./patisserie.css" />
+    <link rel="stylesheet" href="./handbook.css" />
+    <link rel="stylesheet" href="./dressup.css" />
+    <link rel="stylesheet" href="./magic-workshop.css" />
+    <link rel="stylesheet" href="./story-player.css" />
+    <link rel="stylesheet" href="./letter-reader.css" />
+    <link rel="stylesheet" href="./secret-post.css" />
+    <link rel="stylesheet" href="./finale.css" />
+    <link rel="stylesheet" href="./committee-room.css" />
+    <link rel="stylesheet" href="./starlight.css" />
+    <link rel="stylesheet" href="./announcements.css" />
+    <link rel="stylesheet" href="./minigames.css" />
+    <link rel="stylesheet" href="./fruit-merge.css" />
+    <link rel="stylesheet" href="./gift-sort.css" />
+    <link rel="stylesheet" href="./audio.css" />
+    <link rel="stylesheet" href="./xiaoxu.css" />
+    <link rel="stylesheet" href="./ui-shell.css" />
+    <link rel="stylesheet" href="./plaza-ui.css" />
+    <link rel="stylesheet" href="./park-map-ui.css" />
+    <link rel="stylesheet" href="./gacha-plaza-ui.css" />
+    <link rel="stylesheet" href="./bag-ui.css" />
+    <link rel="stylesheet" href="./archive-ui.css" />
+    <link rel="stylesheet" href="./winter-ui.css" />
+    <link rel="stylesheet" href="./winter-venues.css" />
+    <link rel="stylesheet" href="./winter-patisserie.css" />
+    <link rel="stylesheet" href="./winter-games.css" />
+    <link rel="stylesheet" href="./final-ui.css" />
+    <link rel="stylesheet" href="./exchange-shop.css" />
+    <link rel="stylesheet" href="./review-ui.css" />
+    <script type="module" src="./game.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到遊園畫面</a>
+    <main id="main" tabindex="-1">
+      <section class="hero screen" id="entrance" aria-labelledby="hero-title">
+        <img class="hero-image" src="./assets/backgrounds/entrance.webp" alt="雪景中的聖誕奇遇樂園入口" fetchpriority="high" />
+        <div class="hero-shade"></div>
+        <div class="snow" aria-hidden="true"></div>
+        <div class="entrance-crest">
+          <div class="crest-mark" aria-hidden="true"><i></i>🍋<i></i></div>
+          <h1 id="hero-title" tabindex="-1"><span>檸檬家族</span>聖誕奇遇樂園</h1>
+          <a class="gate-button" href="#park"><span aria-hidden="true">✧</span> 進入樂園 <span aria-hidden="true">✧</span></a>
+          <div class="park-story-entry" hidden></div>
+          <div class="title-audio">
+            <button type="button" data-title-audio aria-pressed="false"><span aria-hidden="true">♫</span> <span data-audio-label>啟用樂園音樂</span></button>
+            <button type="button" data-title-music-settings>音樂設定</button>
+          </div>
+        </div>
+      </section>
+      <div id="game" hidden>
+        <header class="game-hud" aria-label="玩家資訊">
+          <div class="hud-controls">
+            <button type="button" data-audio-mute aria-pressed="false"><i aria-hidden="true">♫</i><span data-audio-label>靜音</span></button>
+            <button type="button" data-preference="sound" aria-pressed="false"><i class="hud-speaker" aria-hidden="true"></i>音效</button>
+            <button type="button" data-settings><i aria-hidden="true">⚙</i>設定</button>
+          </div>
+        </header>
+        <div class="stage" id="stage">
+          <section class="screen map-screen" id="park" aria-labelledby="park-title" hidden>
+            <header class="map-head">
+              <a class="story-button map-back" href="#plaza"><span>返回<wbr>中央廣場</span></a>
+              <h2 id="park-title" tabindex="-1">園區地圖</h2>
+            </header>
+            <div class="map-frame">
+              <div class="map-viewport" id="map-viewport" role="region" aria-label="可縮放的樂園全景" aria-describedby="map-help" tabindex="0">
+                <div class="map-plane" id="map-plane"></div>
+              </div>
+            </div>
+            <div class="map-tools">
+              <div class="map-controls" aria-label="地圖顯示控制">
+                <button type="button" data-zoom="in" aria-label="放大地圖" title="放大地圖">＋</button>
+                <button type="button" data-zoom="out" aria-label="縮小地圖" title="縮小地圖">−</button>
+                <button type="button" data-zoom="reset" aria-label="完整地圖" title="完整地圖">◎</button>
+              </div>
+              <p id="map-help"><span class="touch-help">拖曳移動・雙指縮放</span><span class="mouse-help">拖曳移動・滾輪縮放</span><span class="map-help-reset">按 <b aria-hidden="true">◎</b> 回到全圖</span></p>
+            </div>
+            <p id="map-status" class="sr-only" role="status"></p>
+          </section>
+          <section class="screen scene" id="venue" aria-labelledby="venue-title" hidden>
+            <div class="scene-art" id="venue-art" aria-hidden="true"></div>
+            <div class="scene-ambience" aria-hidden="true"></div>
+            <figure class="gacha-resident">
+              <img src="./assets/story/transparent/amon.webp" alt="" width="544" height="672" loading="lazy" />
+              <figcaption>阿檬</figcaption>
+            </figure>
+            <ul class="plaza-landmarks" aria-label="廣場地景">
+              <li>星願抽卡廣場</li>
+              <li>聖誕小遊戲樂園</li>
+              <li>奇遇收藏館</li>
+              <li>我的聖誕小屋</li>
+              <li>魔法造型工坊</li>
+            </ul>
+            <header class="scene-head">
+              <a class="story-button" href="#park">返回中央地圖</a>
+              <h2 id="venue-title" tabindex="-1"></h2>
+              <div class="exchange-keeper" hidden>
+                <img src="./assets/ui/gilded/exchange/shopkeeper.png" alt="" width="1202" height="1309" loading="lazy" />
+                <div><strong>小序店長</strong><p>可使用星願碎片兌換尚未取得的收藏。</p></div>
+              </div>
+              <div class="park-story-entry" hidden></div>
+            </header>
+            <div class="scene-panel" id="venue-panel"></div>
+            <div class="plaza-greeting">
+              <span class="plaza-greeting-name">小序</span>
+              <div id="plaza-greeting-line"></div>
+              <button type="button" class="story-button is-primary" id="plaza-greeting-action">和小序說話</button>
+            </div>
+          </section>
+          <section class="screen collection-section" id="collection" aria-labelledby="collection-title" hidden>
+            <header class="archive-banner">
+              <a class="story-button" href="#park">返回中央地圖</a>
+              <img class="archive-resident" src="./assets/story/transparent/blueberry.webp" alt="" loading="lazy" />
+              <h2 id="collection-title" tabindex="-1">奇遇收藏館</h2>
+              <div class="park-story-entry" hidden></div>
+            </header>
+            <div class="section-shell archive-body">
+              <div class="archive-reading" role="group" aria-label="收藏館閱讀入口">
+                <button id="winter-memories-open" class="story-button" type="button" hidden>冬日回憶</button>
+                <button id="secret-post-open" class="story-button" type="button" aria-haspopup="dialog" hidden>冬日密信 <span>0/8</span></button>
+              </div>
+              <section id="finale-collection" class="finale-collection" aria-label="主線回顧與冬日紀念" hidden></section>
+              <section id="committee-collection" class="committee-collection" aria-label="特別收藏" hidden></section>
+              <div class="archive-catalog-head">
+                <h3 class="archive-catalog-title">聖誕收藏圖鑑</h3>
+                <details class="archive-progress-fold">
+                  <summary>收藏進度 <strong id="archive-total-progress"></strong></summary>
+                  <div class="archive-progress" id="archive-progress" aria-label="收藏進度"></div>
+                  <div class="archive-progress archive-characters" id="archive-character-progress" aria-label="角色卡完成度"></div>
+                </details>
+              </div>
+              <form class="filters" id="filters" aria-label="圖鑑篩選">
+                <label class="search-field">
+                  <span class="sr-only">搜尋收藏</span><span aria-hidden="true">⌕</span>
+                  <input type="search" id="search" placeholder="搜尋名稱、主題或文案" autocomplete="off" />
+                </label>
+                <details class="archive-filter-fold">
+                  <summary>篩選</summary>
+                  <div class="archive-filter-fields">
+                    <fieldset>
+                      <legend>收藏分類</legend>
+                      <div class="segmented" id="type-filters">
+                        <button class="is-active" type="button" data-type="all">全部</button>
+                        <button type="button" data-type="card">角色卡</button>
+                        <button type="button" data-type="item">聖誕小物</button>
+                        <button type="button" data-type="treasure">專屬珍藏</button>
+                        <button type="button" data-type="furniture">小屋家具</button>
+                      </div>
+                    </fieldset>
+                    <fieldset>
+                      <legend>稀有度</legend>
+                      <div class="chip-row" id="rarity-filters">
+                        <button class="is-active" type="button" data-rarity="all">全部</button>
+                        <button type="button" data-rarity="N">N</button>
+                        <button type="button" data-rarity="R">R</button>
+                        <button type="button" data-rarity="SR">SR</button>
+                        <button type="button" data-rarity="SSR">SSR</button>
+                      </div>
+                    </fieldset>
+                    <fieldset>
+                      <legend>取得狀態</legend>
+                      <div class="chip-row" id="ownership-filters">
+                        <button type="button" data-ownership="all">全部</button>
+                        <button type="button" data-ownership="owned">已取得</button>
+                        <button type="button" data-ownership="locked">尚未取得</button>
+                        <button type="button" data-ownership="new">NEW</button>
+                      </div>
+                    </fieldset>
+                    <fieldset>
+                      <legend>家族成員</legend>
+                      <div class="character-filter-row" id="character-filters"></div>
+                    </fieldset>
+                  </div>
+                </details>
+              </form>
+              <div class="results-bar" aria-live="polite">
+                <span id="result-summary">正在翻開圖鑑…</span>
+                <button id="reset-filters" type="button">清除篩選</button>
+              </div>
+              <div class="collection-grid" id="collection-grid" aria-busy="true"></div>
+              <div class="empty-state" id="empty-state" hidden>
+                <span aria-hidden="true">❄</span><h3>沒有找到這份收藏</h3><p>換個名稱或清除篩選再看看。</p>
+              </div>
+            </div>
+          </section>
+          <section class="screen committee-room" id="committee" aria-labelledby="committee-room-title" hidden>
+            <div class="committee-backdrop" data-committee-backdrop aria-hidden="true"></div>
+            <div class="committee-portrait" data-committee-portrait aria-hidden="true"></div>
+            <header class="committee-room-header">
+              <a class="story-button" href="#collection">返回奇遇收藏館</a>
+              <div class="committee-banner"><h2 id="committee-room-title" tabindex="-1">製作委員會・秘密會議室</h2></div>
+            </header>
+            <div class="committee-room-body" data-committee-body></div>
+          </section>
+        </div>
+        <div class="park-feedback">
+          <div id="park-notices" class="park-notices">
+            <div id="starlight-toast" class="starlight-toast" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+        <nav class="quick-dock" aria-label="遊園快捷導覽">
+          <button type="button" id="starlight-open" aria-label="開啟星光紀錄" hidden><i class="dock-art dock-star" aria-hidden="true"></i><b>星光 <span>0/7</span></b></button>
+          <a href="#park"><i class="dock-art dock-map" aria-hidden="true"></i>地圖</a>
+          <a href="#bag"><i class="dock-art dock-bag" aria-hidden="true"></i>背包</a>
+          <a href="#collection"><i class="dock-art dock-book" aria-hidden="true"></i>圖鑑</a>
+          <a href="#tasks"><i class="dock-art dock-tasks" aria-hidden="true"></i>任務<span id="handbook-dot" aria-label="有可領取獎勵" hidden></span></a>
+          <a href="#cottage"><i class="dock-art dock-house" aria-hidden="true"></i>小屋</a>
+        </nav>
+      </div>
+    </main>
+    <dialog id="winter-memories-dialog" class="storybook winter-memories" aria-labelledby="winter-memories-title">
+      <div class="storybook-heading">
+        <h2 id="winter-memories-title">冬日回憶</h2>
+        <form method="dialog"><button class="storybook-button">關閉</button></form>
+      </div>
+      <section aria-labelledby="winter-memory-stories-title">
+        <h3 id="winter-memory-stories-title">小劇場回顧</h3>
+        <div id="winter-memory-stories"></div>
+      </section>
+      <section aria-labelledby="winter-memory-album-title">
+        <h3 id="winter-memory-album-title">紀念插畫相簿</h3>
+        <p id="winter-photo-count"></p>
+        <div id="winter-memory-album"></div>
+      </section>
+    </dialog>
+    <dialog id="winter-cg-dialog" class="storybook winter-memories winter-cg-viewer" aria-labelledby="winter-cg-title">
+      <div class="storybook-heading">
+        <h2 id="winter-cg-title"></h2>
+        <form method="dialog"><button class="storybook-button">返回相簿</button></form>
+      </div>
+      <img alt="" />
+      <p role="status"></p>
+      <button id="winter-cg-download" class="storybook-button storybook-primary" type="button">下載原始紀念插畫</button>
+    </dialog>
+    <dialog id="announcement-dialog" class="storybook announcement-dialog" aria-labelledby="announcement-title">
+      <div class="storybook-heading">
+        <h2 id="announcement-title">冬日佈告欄</h2>
+        <form method="dialog"><button class="storybook-button">關閉</button></form>
+      </div>
+      <div class="announcement-desk">
+        <label>公告分類 <select><option value="">全部公告</option></select></label>
+        <div id="announcement-list" aria-live="polite"></div>
+      </div>
+    </dialog>
+    <dialog id="starlight-dialog" class="storybook starlight-dialog" aria-labelledby="starlight-title">
+      <div class="storybook-heading">
+        <div><h2 id="starlight-title">冬日星光收藏</h2><p>收集進度 <strong id="starlight-meter">0/7</strong></p></div>
+        <form method="dialog"><button class="storybook-button">關閉</button></form>
+      </div>
+      <ul id="starlight-list" class="starlight-list"></ul>
+      <p id="starlight-notice" role="status"></p>
+    </dialog>
+    <dialog class="story-dialog" id="story-dialog" aria-labelledby="story-title">
+      <form method="dialog"><button type="submit" class="dialog-close" aria-label="關閉對話">×</button></form>
+      <div class="story-mascot" aria-hidden="true"><span class="mascot-art"></span></div>
+      <div class="resident-stage" hidden><img class="story-resident" alt="" hidden /></div>
+      <div class="story-bubble">
+        <h2 id="story-title"></h2>
+        <div id="story-content"></div>
+        <div class="story-actions" id="story-actions"></div>
+      </div>
+    </dialog>
+    <dialog class="festival-draw-dialog" id="festival-draw" aria-labelledby="festival-draw-title">
+      <form method="dialog"><button class="dialog-close" type="submit" aria-label="關閉抽卡演出">×</button></form>
+      <h2 id="festival-draw-title">星願禮物</h2>
+      <div id="festival-draw-content"></div>
+    </dialog>
+    <dialog class="festival-draw-dialog" id="festival-spotlight-dialog" aria-labelledby="festival-spotlight-title"></dialog>
+    <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-heading">
+      <header class="collection-dialog-header">
+        <h2 id="detail-heading">收藏詳情</h2>
+        <button class="collection-dialog-close" type="button" data-close-dialog aria-label="關閉收藏詳情" autofocus>×</button>
+      </header>
+      <div class="dialog-layout">
+        <div class="dialog-visual" id="dialog-visual"></div>
+        <div class="dialog-content">
+          <div class="dialog-badges" id="dialog-badges"></div>
+          <p class="dialog-character" id="dialog-character"></p>
+          <h3 id="dialog-title"></h3>
+          <p class="dialog-theme" id="dialog-theme"></p>
+          <p class="dialog-description" id="dialog-description"></p>
+          <blockquote id="dialog-quote" hidden></blockquote>
+          <dl id="dialog-meta"></dl>
+          <p id="dialog-status" role="status"></p>
+        </div>
+      </div>
+    </dialog>
+    <dialog class="collection-image-dialog" id="collection-image-dialog" aria-labelledby="collection-image-title">
+      <header class="collection-dialog-header">
+        <h2 id="collection-image-title">收藏圖片</h2>
+        <button class="collection-dialog-close" type="button" data-close-image aria-label="關閉圖片預覽" autofocus>×</button>
+      </header>
+      <div id="collection-image-view" class="collection-image-view"></div>
+    </dialog>
+  </body>
+</html>

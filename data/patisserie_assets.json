@@ -1,0 +1,6952 @@
+{
+  "version": "1.4.0",
+  "coordinate_system": "normalized to sprite visible canvas; width ratios relative to cake width; provisional, tune in browser",
+  "assets": [
+    {
+      "id": "festive_bells",
+      "name": "雙鈴鐺奶油組合",
+      "category": "decorations",
+      "tags": [
+        "bells",
+        "christmas",
+        "gold"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/festive_bells.webp",
+      "source": "originals/粉彩洛可可聖誕甜點擺飾組-10.png",
+      "source_crop": [
+        57,
+        41,
+        528,
+        440
+      ],
+      "width": 471,
+      "height": 399,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "festive_holly",
+      "name": "冬青奶油組合",
+      "category": "decorations",
+      "tags": [
+        "holly",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/festive_holly.webp",
+      "source": "originals/粉彩洛可可聖誕甜點擺飾組-10.png",
+      "source_crop": [
+        534,
+        29,
+        1025,
+        457
+      ],
+      "width": 491,
+      "height": 428,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "festive_candy_cane",
+      "name": "拐杖糖奶油組合",
+      "category": "decorations",
+      "tags": [
+        "candy_cane",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/festive_candy_cane.webp",
+      "source": "originals/粉彩洛可可聖誕甜點擺飾組-10.png",
+      "source_crop": [
+        1046,
+        11,
+        1472,
+        453
+      ],
+      "width": 426,
+      "height": 442,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "festive_gingerbread",
+      "name": "薑餅人奶油組合",
+      "category": "decorations",
+      "tags": [
+        "gingerbread",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/festive_gingerbread.webp",
+      "source": "originals/粉彩洛可可聖誕甜點擺飾組-10.png",
+      "source_crop": [
+        47,
+        459,
+        486,
+        981
+      ],
+      "width": 439,
+      "height": 522,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "festive_snowman",
+      "name": "雪人奶油組合",
+      "category": "decorations",
+      "tags": [
+        "snowman",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/festive_snowman.webp",
+      "source": "originals/粉彩洛可可聖誕甜點擺飾組-10.png",
+      "source_crop": [
+        560,
+        472,
+        976,
+        986
+      ],
+      "width": 416,
+      "height": 514,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "festive_star",
+      "name": "金星奶油組合",
+      "category": "decorations",
+      "tags": [
+        "star",
+        "christmas",
+        "gold"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/festive_star.webp",
+      "source": "originals/粉彩洛可可聖誕甜點擺飾組-10.png",
+      "source_crop": [
+        1047,
+        457,
+        1483,
+        993
+      ],
+      "width": 436,
+      "height": 536,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "bow_pink",
+      "name": "粉金蝴蝶結",
+      "category": "decorations",
+      "tags": [
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/bow_pink.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        48,
+        94,
+        540,
+        465
+      ],
+      "width": 492,
+      "height": 371,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "star_gold",
+      "name": "金色星星",
+      "category": "decorations",
+      "tags": [
+        "star",
+        "gold"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/star_gold.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        574,
+        72,
+        938,
+        419
+      ],
+      "width": 364,
+      "height": 347,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "snowflake",
+      "name": "珍珠雪花",
+      "category": "decorations",
+      "tags": [
+        "snowflake",
+        "white",
+        "gold"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/snowflake.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        977,
+        49,
+        1354,
+        444
+      ],
+      "width": 377,
+      "height": 395,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "pearls_white",
+      "name": "白色糖珠組",
+      "category": "decorations",
+      "tags": [
+        "pearls",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/pearls_white.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        1410,
+        128,
+        1716,
+        401
+      ],
+      "width": 306,
+      "height": 273,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "pearls_gold",
+      "name": "金色糖珠組",
+      "category": "decorations",
+      "tags": [
+        "pearls",
+        "gold"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/pearls_gold.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        96,
+        528,
+        373,
+        785
+      ],
+      "width": 277,
+      "height": 257,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "mint",
+      "name": "薄荷葉",
+      "category": "decorations",
+      "tags": [
+        "mint",
+        "green"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/mint.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        421,
+        481,
+        857,
+        770
+      ],
+      "width": 436,
+      "height": 289,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "flower_white",
+      "name": "白色糖花",
+      "category": "decorations",
+      "tags": [
+        "flower",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/flower_white.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        918,
+        475,
+        1269,
+        810
+      ],
+      "width": 351,
+      "height": 335,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "flower_pink",
+      "name": "粉色糖花",
+      "category": "decorations",
+      "tags": [
+        "flower",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/flower_pink.webp",
+      "source": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "source_crop": [
+        1324,
+        464,
+        1705,
+        813
+      ],
+      "width": 381,
+      "height": 349,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_cream_strawberry",
+      "name": "草莓奶油組合",
+      "category": "fruits",
+      "tags": [
+        "strawberry",
+        "combo",
+        "piping",
+        "bow"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/fruits/fruit_cream_strawberry.webp",
+      "source": "originals/夢幻洛可可聖誕水果甜點擺飾-7.png",
+      "source_crop": [
+        16,
+        117,
+        417,
+        568
+      ],
+      "width": 401,
+      "height": 451,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.3,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_cream_lemon",
+      "name": "檸檬奶油組合",
+      "category": "fruits",
+      "tags": [
+        "lemon",
+        "combo",
+        "piping",
+        "bow"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/fruits/fruit_cream_lemon.webp",
+      "source": "originals/夢幻洛可可聖誕水果甜點擺飾-7.png",
+      "source_crop": [
+        422,
+        154,
+        812,
+        564
+      ],
+      "width": 390,
+      "height": 410,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.3,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_cream_blueberry",
+      "name": "藍莓奶油組合",
+      "category": "fruits",
+      "tags": [
+        "blueberry",
+        "combo",
+        "piping",
+        "bow"
+      ],
+      "shape": null,
+      "flavor": "blueberry",
+      "path": "assets/minigames/patisserie/fruits/fruit_cream_blueberry.webp",
+      "source": "originals/夢幻洛可可聖誕水果甜點擺飾-7.png",
+      "source_crop": [
+        823,
+        145,
+        1228,
+        562
+      ],
+      "width": 405,
+      "height": 417,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.3,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_cream_apple",
+      "name": "蘋果奶油組合",
+      "category": "fruits",
+      "tags": [
+        "apple",
+        "combo",
+        "piping",
+        "bow"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/fruit_cream_apple.webp",
+      "source": "originals/夢幻洛可可聖誕水果甜點擺飾-7.png",
+      "source_crop": [
+        1237,
+        134,
+        1658,
+        561
+      ],
+      "width": 421,
+      "height": 427,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.3,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_cream_cherry",
+      "name": "櫻桃奶油組合",
+      "category": "fruits",
+      "tags": [
+        "cherry",
+        "combo",
+        "piping",
+        "bow"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/fruit_cream_cherry.webp",
+      "source": "originals/夢幻洛可可聖誕水果甜點擺飾-7.png",
+      "source_crop": [
+        1636,
+        119,
+        2036,
+        550
+      ],
+      "width": 400,
+      "height": 431,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.3,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_strawberry",
+      "name": "草莓裝飾",
+      "category": "fruits",
+      "tags": [
+        "strawberry"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/fruits/fruit_strawberry.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        0,
+        37,
+        369,
+        329
+      ],
+      "width": 369,
+      "height": 292,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_lemon",
+      "name": "檸檬裝飾",
+      "category": "fruits",
+      "tags": [
+        "lemon"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/fruits/fruit_lemon.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        371,
+        51,
+        676,
+        330
+      ],
+      "width": 305,
+      "height": 279,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_blueberry",
+      "name": "藍莓裝飾",
+      "category": "fruits",
+      "tags": [
+        "blueberry"
+      ],
+      "shape": null,
+      "flavor": "blueberry",
+      "path": "assets/minigames/patisserie/fruits/fruit_blueberry.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        685,
+        64,
+        937,
+        327
+      ],
+      "width": 252,
+      "height": 263,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_apple",
+      "name": "蘋果裝飾",
+      "category": "fruits",
+      "tags": [
+        "apple"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/fruit_apple.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        951,
+        40,
+        1249,
+        335
+      ],
+      "width": 298,
+      "height": 295,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "fruit_cherry",
+      "name": "櫻桃裝飾",
+      "category": "fruits",
+      "tags": [
+        "cherry"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/fruit_cherry.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        1257,
+        41,
+        1529,
+        336
+      ],
+      "width": 272,
+      "height": 295,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "bow_jewel",
+      "name": "寶石粉蝴蝶結",
+      "category": "decorations",
+      "tags": [
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/bow_jewel.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        20,
+        368,
+        464,
+        734
+      ],
+      "width": 444,
+      "height": 366,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "star_faceted",
+      "name": "立體金星",
+      "category": "decorations",
+      "tags": [
+        "star",
+        "gold"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/star_faceted.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        466,
+        382,
+        742,
+        644
+      ],
+      "width": 276,
+      "height": 262,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "snowflake_pink",
+      "name": "粉白雪花",
+      "category": "decorations",
+      "tags": [
+        "snowflake",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/snowflake_pink.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        735,
+        355,
+        1026,
+        664
+      ],
+      "width": 291,
+      "height": 309,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "pearls_scatter_white",
+      "name": "散落白糖珠",
+      "category": "decorations",
+      "tags": [
+        "pearls",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/pearls_scatter_white.png",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        1048,
+        408,
+        1284,
+        622
+      ],
+      "width": 236,
+      "height": 214,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "pearls_scatter_gold",
+      "name": "散落金糖珠",
+      "category": "decorations",
+      "tags": [
+        "pearls",
+        "gold"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/pearls_scatter_gold.png",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        1297,
+        408,
+        1523,
+        620
+      ],
+      "width": 226,
+      "height": 212,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "mint_cluster",
+      "name": "薄荷葉簇",
+      "category": "decorations",
+      "tags": [
+        "mint",
+        "green"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/mint_cluster.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        114,
+        724,
+        535,
+        989
+      ],
+      "width": 421,
+      "height": 265,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "flower_white_leaf",
+      "name": "白花葉片",
+      "category": "decorations",
+      "tags": [
+        "flower",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/flower_white_leaf.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        564,
+        698,
+        998,
+        976
+      ],
+      "width": 434,
+      "height": 278,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "flower_pink_leaf",
+      "name": "粉花葉片",
+      "category": "decorations",
+      "tags": [
+        "flower",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/flower_pink_leaf.webp",
+      "source": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "source_crop": [
+        1016,
+        689,
+        1430,
+        974
+      ],
+      "width": 414,
+      "height": 285,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_vanilla_rosette",
+      "name": "香草旋紋",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "vanilla",
+        "rosette"
+      ],
+      "shape": null,
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/piping/piping_vanilla_rosette.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        67,
+        46,
+        254,
+        223
+      ],
+      "width": 187,
+      "height": 177,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_vanilla_rosette_combo",
+      "name": "香草組合旋紋",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "vanilla",
+        "rosette_combo"
+      ],
+      "shape": null,
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/piping/piping_vanilla_rosette_combo.webp",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        311,
+        2,
+        618,
+        237
+      ],
+      "width": 307,
+      "height": 235,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_vanilla_star",
+      "name": "香草星形",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "vanilla",
+        "star"
+      ],
+      "shape": null,
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/piping/piping_vanilla_star.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        654,
+        21,
+        880,
+        234
+      ],
+      "width": 226,
+      "height": 213,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_vanilla_swag",
+      "name": "香草垂墜花邊",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "vanilla",
+        "swag"
+      ],
+      "shape": null,
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/piping/piping_vanilla_swag.webp",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        911,
+        21,
+        1630,
+        218
+      ],
+      "width": 600,
+      "height": 164,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.75,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_vanilla_drop_large",
+      "name": "香草大水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "vanilla",
+        "drop_large"
+      ],
+      "shape": null,
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/piping/piping_vanilla_drop_large.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1686,
+        64,
+        1811,
+        194
+      ],
+      "width": 125,
+      "height": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_vanilla_drop_medium",
+      "name": "香草中水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "vanilla",
+        "drop_medium"
+      ],
+      "shape": null,
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/piping/piping_vanilla_drop_medium.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1821,
+        88,
+        1915,
+        186
+      ],
+      "width": 94,
+      "height": 98,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.075,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_vanilla_drop_small",
+      "name": "香草小水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "vanilla",
+        "drop_small"
+      ],
+      "shape": null,
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/piping/piping_vanilla_drop_small.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1926,
+        117,
+        1986,
+        173
+      ],
+      "width": 60,
+      "height": 56,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.045,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_strawberry_rosette",
+      "name": "草莓旋紋",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "strawberry",
+        "rosette"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/piping/piping_strawberry_rosette.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        66,
+        264,
+        253,
+        442
+      ],
+      "width": 187,
+      "height": 178,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_strawberry_rosette_combo",
+      "name": "草莓組合旋紋",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "strawberry",
+        "rosette_combo"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/piping/piping_strawberry_rosette_combo.webp",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        303,
+        234,
+        633,
+        461
+      ],
+      "width": 330,
+      "height": 227,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_strawberry_star",
+      "name": "草莓星形",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "strawberry",
+        "star"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/piping/piping_strawberry_star.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        655,
+        243,
+        882,
+        455
+      ],
+      "width": 227,
+      "height": 212,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_strawberry_swag",
+      "name": "草莓垂墜花邊",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "strawberry",
+        "swag"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/piping/piping_strawberry_swag.webp",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        912,
+        244,
+        1632,
+        434
+      ],
+      "width": 600,
+      "height": 158,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.75,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_strawberry_drop_large",
+      "name": "草莓大水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "strawberry",
+        "drop_large"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/piping/piping_strawberry_drop_large.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1686,
+        282,
+        1813,
+        413
+      ],
+      "width": 127,
+      "height": 131,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_strawberry_drop_medium",
+      "name": "草莓中水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "strawberry",
+        "drop_medium"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/piping/piping_strawberry_drop_medium.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1823,
+        307,
+        1916,
+        404
+      ],
+      "width": 93,
+      "height": 97,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.075,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_strawberry_drop_small",
+      "name": "草莓小水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "strawberry",
+        "drop_small"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/piping/piping_strawberry_drop_small.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1928,
+        336,
+        1986,
+        393
+      ],
+      "width": 58,
+      "height": 57,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.045,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_lemon_rosette",
+      "name": "檸檬旋紋",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "lemon",
+        "rosette"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/piping/piping_lemon_rosette.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        66,
+        480,
+        253,
+        658
+      ],
+      "width": 187,
+      "height": 178,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_lemon_rosette_combo",
+      "name": "檸檬組合旋紋",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "lemon",
+        "rosette_combo"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/piping/piping_lemon_rosette_combo.webp",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        299,
+        447,
+        632,
+        682
+      ],
+      "width": 333,
+      "height": 235,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_lemon_star",
+      "name": "檸檬星形",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "lemon",
+        "star"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/piping/piping_lemon_star.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        656,
+        458,
+        882,
+        669
+      ],
+      "width": 226,
+      "height": 211,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.15,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_lemon_swag",
+      "name": "檸檬垂墜花邊",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "lemon",
+        "swag"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/piping/piping_lemon_swag.webp",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        907,
+        454,
+        1633,
+        655
+      ],
+      "width": 600,
+      "height": 166,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.75,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_lemon_drop_large",
+      "name": "檸檬大水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "lemon",
+        "drop_large"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/piping/piping_lemon_drop_large.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1686,
+        501,
+        1813,
+        632
+      ],
+      "width": 127,
+      "height": 131,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_lemon_drop_medium",
+      "name": "檸檬中水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "lemon",
+        "drop_medium"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/piping/piping_lemon_drop_medium.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1822,
+        525,
+        1916,
+        623
+      ],
+      "width": 94,
+      "height": 98,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.075,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "piping_lemon_drop_small",
+      "name": "檸檬小水滴",
+      "category": "piping",
+      "tags": [
+        "piping",
+        "lemon",
+        "drop_small"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/piping/piping_lemon_drop_small.png",
+      "source": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "source_crop": [
+        1929,
+        555,
+        1986,
+        611
+      ],
+      "width": 57,
+      "height": 56,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.045,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 30,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "heart_vanilla",
+      "name": "原味愛心胚",
+      "category": "bases",
+      "tags": [
+        "heart",
+        "vanilla"
+      ],
+      "shape": "heart",
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/bases/heart_vanilla.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        18,
+        121,
+        379,
+        452
+      ],
+      "width": 361,
+      "height": 331,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "heart"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      }
+    },
+    {
+      "id": "heart_chocolate",
+      "name": "巧克力愛心胚",
+      "category": "bases",
+      "tags": [
+        "heart",
+        "chocolate"
+      ],
+      "shape": "heart",
+      "flavor": "chocolate",
+      "path": "assets/minigames/patisserie/bases/heart_chocolate.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        395,
+        121,
+        760,
+        454
+      ],
+      "width": 365,
+      "height": 333,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "heart"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      }
+    },
+    {
+      "id": "cupcake_vanilla",
+      "name": "原味杯子蛋糕",
+      "category": "bases",
+      "tags": [
+        "cupcake",
+        "vanilla"
+      ],
+      "shape": "cupcake",
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/bases/cupcake_vanilla.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        780,
+        126,
+        1092,
+        440
+      ],
+      "width": 312,
+      "height": 314,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "cupcake"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      },
+      "note": "fixed liner in artwork; independent liners presentation only"
+    },
+    {
+      "id": "cupcake_chocolate",
+      "name": "巧克力杯子蛋糕",
+      "category": "bases",
+      "tags": [
+        "cupcake",
+        "chocolate"
+      ],
+      "shape": "cupcake",
+      "flavor": "chocolate",
+      "path": "assets/minigames/patisserie/bases/cupcake_chocolate.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        1111,
+        125,
+        1431,
+        441
+      ],
+      "width": 320,
+      "height": 316,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "cupcake"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      },
+      "note": "fixed liner in artwork; independent liners presentation only"
+    },
+    {
+      "id": "heart_vanilla_frosted",
+      "name": "香草愛心抹面蛋糕",
+      "category": "frosting",
+      "tags": [
+        "heart",
+        "vanilla"
+      ],
+      "shape": "heart",
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/frosting/heart_vanilla_frosted.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        10,
+        561,
+        395,
+        938
+      ],
+      "width": 385,
+      "height": 377,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "heart"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      },
+      "note": "illustration includes pearl swags; these are fixed parts, not removable or scored as manually placed decorations"
+    },
+    {
+      "id": "heart_strawberry_frosted",
+      "name": "草莓愛心抹面蛋糕",
+      "category": "frosting",
+      "tags": [
+        "heart",
+        "strawberry",
+        "pink"
+      ],
+      "shape": "heart",
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/frosting/heart_strawberry_frosted.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        404,
+        561,
+        797,
+        939
+      ],
+      "width": 393,
+      "height": 378,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "heart"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      },
+      "note": "illustration includes pearl swags; these are fixed parts, not removable or scored as manually placed decorations"
+    },
+    {
+      "id": "cupcake_vanilla_frosted",
+      "name": "香草擠花杯子蛋糕",
+      "category": "frosting",
+      "tags": [
+        "cupcake",
+        "vanilla"
+      ],
+      "shape": "cupcake",
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/frosting/cupcake_vanilla_frosted.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        806,
+        530,
+        1113,
+        925
+      ],
+      "width": 307,
+      "height": 395,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "cupcake"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      },
+      "note": "fixed liner in artwork; independent liners presentation only"
+    },
+    {
+      "id": "cupcake_strawberry_frosted",
+      "name": "草莓擠花杯子蛋糕",
+      "category": "frosting",
+      "tags": [
+        "cupcake",
+        "strawberry",
+        "pink"
+      ],
+      "shape": "cupcake",
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/frosting/cupcake_strawberry_frosted.webp",
+      "source": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "source_crop": [
+        1128,
+        529,
+        1437,
+        926
+      ],
+      "width": 309,
+      "height": 397,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "cupcake"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      },
+      "note": "fixed liner in artwork; independent liners presentation only"
+    },
+    {
+      "id": "filling_vanilla_cream",
+      "name": "香草奶油條",
+      "category": "fillings",
+      "tags": [
+        "vanilla_cream",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_vanilla_cream.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        11,
+        117,
+        713,
+        261
+      ],
+      "width": 600,
+      "height": 123,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_strawberry_cream",
+      "name": "草莓奶油條",
+      "category": "fillings",
+      "tags": [
+        "strawberry_cream",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_strawberry_cream.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        736,
+        117,
+        1440,
+        259
+      ],
+      "width": 600,
+      "height": 121,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_lemon_cream",
+      "name": "檸檬奶油條",
+      "category": "fillings",
+      "tags": [
+        "lemon_cream",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_lemon_cream.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        10,
+        304,
+        714,
+        446
+      ],
+      "width": 600,
+      "height": 121,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_chocolate_cream",
+      "name": "巧克力奶油條",
+      "category": "fillings",
+      "tags": [
+        "chocolate_cream",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_chocolate_cream.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        736,
+        305,
+        1439,
+        449
+      ],
+      "width": 600,
+      "height": 123,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_blueberry_cream",
+      "name": "藍莓奶油條",
+      "category": "fillings",
+      "tags": [
+        "blueberry_cream",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_blueberry_cream.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        11,
+        492,
+        714,
+        634
+      ],
+      "width": 600,
+      "height": 121,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_custard",
+      "name": "卡士達條",
+      "category": "fillings",
+      "tags": [
+        "custard",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_custard.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        737,
+        495,
+        1440,
+        634
+      ],
+      "width": 600,
+      "height": 119,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_strawberry_jam",
+      "name": "草莓果醬條",
+      "category": "fillings",
+      "tags": [
+        "strawberry_jam",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_strawberry_jam.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        11,
+        689,
+        714,
+        816
+      ],
+      "width": 600,
+      "height": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_lemon_curd",
+      "name": "檸檬凝乳條",
+      "category": "fillings",
+      "tags": [
+        "lemon_curd",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_lemon_curd.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        737,
+        688,
+        1440,
+        815
+      ],
+      "width": 600,
+      "height": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_chocolate_filling",
+      "name": "巧克力內餡條",
+      "category": "fillings",
+      "tags": [
+        "chocolate_filling",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_chocolate_filling.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        12,
+        877,
+        714,
+        1013
+      ],
+      "width": 600,
+      "height": 116,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "filling_blueberry_jam",
+      "name": "藍莓果醬條",
+      "category": "fillings",
+      "tags": [
+        "blueberry_jam",
+        "strip"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fillings/filling_blueberry_jam.webp",
+      "source": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "source_crop": [
+        736,
+        880,
+        1440,
+        1010
+      ],
+      "width": 600,
+      "height": 111,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.9,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "recipe_preview"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart"
+      ],
+      "layer": 22,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_strip_not_full_surface"
+    },
+    {
+      "id": "plate_white",
+      "name": "白金玫瑰餐盤",
+      "category": "plates",
+      "tags": [
+        "plate"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/plate_white.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        70,
+        7,
+        476,
+        336
+      ],
+      "width": 406,
+      "height": 329,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "plate"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "cake_contact_anchor": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "id": "plate_pink",
+      "name": "粉金餐盤",
+      "category": "plates",
+      "tags": [
+        "plate"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/plate_pink.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        520,
+        0,
+        915,
+        344
+      ],
+      "width": 395,
+      "height": 344,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "plate"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "cake_contact_anchor": [
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "id": "doily_square",
+      "name": "方形蕾絲墊",
+      "category": "plates",
+      "tags": [
+        "doily"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/doily_square.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        947,
+        24,
+        1391,
+        323
+      ],
+      "width": 444,
+      "height": 299,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "plate"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "cake_contact_anchor": [
+        0.5,
+        0.52
+      ]
+    },
+    {
+      "id": "doily_round",
+      "name": "圓形蕾絲墊",
+      "category": "plates",
+      "tags": [
+        "doily"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/doily_round.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        93,
+        361,
+        445,
+        698
+      ],
+      "width": 352,
+      "height": 337,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "plate"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "cake_contact_anchor": [
+        0.5,
+        0.52
+      ]
+    },
+    {
+      "id": "stand_single",
+      "name": "單層展示架",
+      "category": "plates",
+      "tags": [
+        "stand"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/stand_single.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        509,
+        394,
+        903,
+        739
+      ],
+      "width": 394,
+      "height": 345,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "plate"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "cake_contact_anchor": [
+        0.5,
+        0.23
+      ]
+    },
+    {
+      "id": "stand_double",
+      "name": "雙層下午茶架",
+      "category": "plates",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/stand_double.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        962,
+        319,
+        1356,
+        774
+      ],
+      "width": 394,
+      "height": 455,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "cloche",
+      "name": "玻璃甜點罩",
+      "category": "plates",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/cloche.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        51,
+        691,
+        508,
+        1070
+      ],
+      "width": 457,
+      "height": 379,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "liner_pink",
+      "name": "粉色紙托",
+      "category": "plates",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/liner_pink.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        548,
+        786,
+        909,
+        1049
+      ],
+      "width": 361,
+      "height": 263,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "liner_rose",
+      "name": "玫瑰紙托",
+      "category": "plates",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/plates/liner_rose.webp",
+      "source": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "source_crop": [
+        984,
+        782,
+        1353,
+        1047
+      ],
+      "width": 369,
+      "height": 265,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 1.25,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 10,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "topper_bells",
+      "name": "雙鈴鐺插牌",
+      "category": "toppers",
+      "tags": [
+        "bells",
+        "gold",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_bells.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        56,
+        33,
+        375,
+        358
+      ],
+      "width": 319,
+      "height": 325,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_holly",
+      "name": "冬青插牌",
+      "category": "toppers",
+      "tags": [
+        "holly",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_holly.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        410,
+        22,
+        716,
+        358
+      ],
+      "width": 306,
+      "height": 336,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_candy_cane",
+      "name": "拐杖糖插牌",
+      "category": "toppers",
+      "tags": [
+        "candy_cane",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_candy_cane.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        757,
+        10,
+        1046,
+        358
+      ],
+      "width": 289,
+      "height": 348,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_gingerbread",
+      "name": "薑餅人插牌",
+      "category": "toppers",
+      "tags": [
+        "gingerbread",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_gingerbread.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        1101,
+        16,
+        1381,
+        362
+      ],
+      "width": 280,
+      "height": 346,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_snowman",
+      "name": "雪人插牌",
+      "category": "toppers",
+      "tags": [
+        "snowman",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_snowman.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        85,
+        357,
+        353,
+        716
+      ],
+      "width": 268,
+      "height": 359,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_star",
+      "name": "金星插牌",
+      "category": "toppers",
+      "tags": [
+        "star",
+        "gold",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_star.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        403,
+        355,
+        684,
+        716
+      ],
+      "width": 281,
+      "height": 361,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_strawberry",
+      "name": "草莓組合飾",
+      "category": "fruits",
+      "tags": [
+        "strawberry",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/fruits/topper_strawberry.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        720,
+        360,
+        1033,
+        685
+      ],
+      "width": 313,
+      "height": 325,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_lemon",
+      "name": "檸檬插牌",
+      "category": "toppers",
+      "tags": [
+        "lemon",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/toppers/topper_lemon.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        1078,
+        367,
+        1387,
+        715
+      ],
+      "width": 309,
+      "height": 348,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_blueberry",
+      "name": "藍莓插牌",
+      "category": "toppers",
+      "tags": [
+        "blueberry",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": "blueberry",
+      "path": "assets/minigames/patisserie/toppers/topper_blueberry.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        56,
+        719,
+        364,
+        1074
+      ],
+      "width": 308,
+      "height": 355,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_apple",
+      "name": "蘋果插牌",
+      "category": "toppers",
+      "tags": [
+        "apple",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_apple.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        394,
+        718,
+        720,
+        1074
+      ],
+      "width": 326,
+      "height": 356,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_cherry",
+      "name": "櫻桃插牌",
+      "category": "toppers",
+      "tags": [
+        "cherry",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_cherry.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        752,
+        714,
+        1046,
+        1074
+      ],
+      "width": 294,
+      "height": 360,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "topper_bow",
+      "name": "蝴蝶結插牌",
+      "category": "toppers",
+      "tags": [
+        "bow",
+        "pink",
+        "christmas"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/toppers/topper_bow.webp",
+      "source": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "source_crop": [
+        1080,
+        738,
+        1395,
+        1074
+      ],
+      "width": 315,
+      "height": 336,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.26,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 50,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "chocolate_curls",
+      "name": "粉白巧克力捲",
+      "category": "sweets",
+      "tags": [
+        "chocolate"
+      ],
+      "shape": null,
+      "flavor": "chocolate",
+      "path": "assets/minigames/patisserie/sweets/chocolate_curls.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        37,
+        61,
+        349,
+        341
+      ],
+      "width": 312,
+      "height": 280,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "heart_cookie",
+      "name": "金色愛心糖餅",
+      "category": "sweets",
+      "tags": [
+        "heart",
+        "gold"
+      ],
+      "shape": "heart",
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/heart_cookie.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        391,
+        62,
+        709,
+        345
+      ],
+      "width": 318,
+      "height": 283,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "heart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "macarons",
+      "name": "雙色馬卡龍",
+      "category": "sweets",
+      "tags": [
+        "macaron",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/macarons.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        734,
+        43,
+        1057,
+        348
+      ],
+      "width": 323,
+      "height": 305,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "wafers",
+      "name": "威化捲",
+      "category": "sweets",
+      "tags": [
+        "wafer",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/wafers.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        1093,
+        24,
+        1430,
+        368
+      ],
+      "width": 337,
+      "height": 344,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "bow_cookie",
+      "name": "蝴蝶結餅乾",
+      "category": "sweets",
+      "tags": [
+        "bow",
+        "pink",
+        "cookie"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/bow_cookie.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        29,
+        403,
+        353,
+        681
+      ],
+      "width": 324,
+      "height": 278,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "star_cookie",
+      "name": "金星餅乾",
+      "category": "sweets",
+      "tags": [
+        "star",
+        "gold",
+        "cookie"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/star_cookie.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        391,
+        377,
+        703,
+        677
+      ],
+      "width": 312,
+      "height": 300,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "butterfly_cookie",
+      "name": "蝴蝶餅乾",
+      "category": "sweets",
+      "tags": [
+        "butterfly",
+        "pink",
+        "cookie"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/butterfly_cookie.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        720,
+        401,
+        1083,
+        672
+      ],
+      "width": 363,
+      "height": 271,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "pearls_tricolor",
+      "name": "三色糖珠",
+      "category": "sweets",
+      "tags": [
+        "pearls",
+        "gold",
+        "pink",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/pearls_tricolor.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        1112,
+        409,
+        1407,
+        659
+      ],
+      "width": 295,
+      "height": 250,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.11,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "snowflake_cookie",
+      "name": "雪花糖飾",
+      "category": "sweets",
+      "tags": [
+        "snowflake",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/snowflake_cookie.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        39,
+        698,
+        344,
+        1020
+      ],
+      "width": 305,
+      "height": 322,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "lemon_wedge",
+      "name": "檸檬角",
+      "category": "sweets",
+      "tags": [
+        "lemon"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/sweets/lemon_wedge.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        374,
+        708,
+        715,
+        998
+      ],
+      "width": 341,
+      "height": 290,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "holly_simple",
+      "name": "冬青葉紅果",
+      "category": "sweets",
+      "tags": [
+        "holly"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/holly_simple.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        723,
+        732,
+        1056,
+        986
+      ],
+      "width": 333,
+      "height": 254,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "gingerbread_plain",
+      "name": "薑餅人餅乾",
+      "category": "sweets",
+      "tags": [
+        "gingerbread",
+        "cookie"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/sweets/gingerbread_plain.webp",
+      "source": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "source_crop": [
+        1118,
+        684,
+        1397,
+        1034
+      ],
+      "width": 279,
+      "height": 350,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "peach_slices",
+      "name": "蜜桃切片",
+      "category": "fruits",
+      "tags": [
+        "peach"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/peach_slices.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        20,
+        46,
+        352,
+        356
+      ],
+      "width": 332,
+      "height": 310,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "orange_slices",
+      "name": "橘子切片",
+      "category": "fruits",
+      "tags": [
+        "orange"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/orange_slices.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        373,
+        66,
+        704,
+        354
+      ],
+      "width": 331,
+      "height": 288,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "lime_slices",
+      "name": "萊姆切片",
+      "category": "fruits",
+      "tags": [
+        "lime"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/lime_slices.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        734,
+        65,
+        1069,
+        354
+      ],
+      "width": 335,
+      "height": 289,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "peach_whole",
+      "name": "蜜桃組合",
+      "category": "fruits",
+      "tags": [
+        "peach"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/peach_whole.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        1090,
+        43,
+        1425,
+        356
+      ],
+      "width": 335,
+      "height": 313,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "orange_whole",
+      "name": "橘子組合",
+      "category": "fruits",
+      "tags": [
+        "orange"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/orange_whole.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        18,
+        387,
+        343,
+        689
+      ],
+      "width": 325,
+      "height": 302,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "lime_whole",
+      "name": "萊姆組合",
+      "category": "fruits",
+      "tags": [
+        "lime"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/fruits/lime_whole.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        373,
+        389,
+        699,
+        685
+      ],
+      "width": 326,
+      "height": 296,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "mint_full",
+      "name": "薄荷葉",
+      "category": "decorations",
+      "tags": [
+        "mint"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/mint_full.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        738,
+        420,
+        1064,
+        670
+      ],
+      "width": 326,
+      "height": 250,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "blossom_white",
+      "name": "白色花朵",
+      "category": "decorations",
+      "tags": [
+        "flower",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/blossom_white.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        1117,
+        420,
+        1421,
+        664
+      ],
+      "width": 304,
+      "height": 244,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "blossom_pink",
+      "name": "粉色花朵",
+      "category": "decorations",
+      "tags": [
+        "flower",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/blossom_pink.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        36,
+        752,
+        355,
+        1005
+      ],
+      "width": 319,
+      "height": 253,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "holly_fruit",
+      "name": "冬青紅果",
+      "category": "decorations",
+      "tags": [
+        "holly"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/holly_fruit.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        404,
+        741,
+        699,
+        1023
+      ],
+      "width": 295,
+      "height": 282,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "lemon_peel",
+      "name": "檸檬皮捲",
+      "category": "fruits",
+      "tags": [
+        "lemon"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/fruits/lemon_peel.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        761,
+        731,
+        1033,
+        1025
+      ],
+      "width": 272,
+      "height": 294,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "default_width_ratio": 0.23,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 40,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "blossom_buds",
+      "name": "白花花苞",
+      "category": "decorations",
+      "tags": [
+        "flower",
+        "white"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/blossom_buds.webp",
+      "source": "originals/夢幻果香花飾貼紙素材集.png",
+      "source_crop": [
+        1090,
+        735,
+        1430,
+        1018
+      ],
+      "width": 340,
+      "height": 283,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.19,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_lemon",
+      "name": "檸檬糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "lemon",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/decorations/medallion_lemon.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        11,
+        52,
+        373,
+        485
+      ],
+      "width": 362,
+      "height": 433,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_rose",
+      "name": "玫瑰糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "rose",
+        "flower",
+        "pink",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/medallion_rose.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        368,
+        53,
+        727,
+        476
+      ],
+      "width": 359,
+      "height": 423,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_apple",
+      "name": "蘋果糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "apple",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/medallion_apple.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        724,
+        54,
+        1082,
+        486
+      ],
+      "width": 358,
+      "height": 432,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_blueberry",
+      "name": "藍莓糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "blueberry",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": "blueberry",
+      "path": "assets/minigames/patisserie/decorations/medallion_blueberry.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        1082,
+        57,
+        1424,
+        481
+      ],
+      "width": 342,
+      "height": 424,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_lime",
+      "name": "萊姆糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "lime",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/medallion_lime.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        12,
+        532,
+        359,
+        989
+      ],
+      "width": 347,
+      "height": 457,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_orange",
+      "name": "橘子糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "orange",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/medallion_orange.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        358,
+        528,
+        716,
+        981
+      ],
+      "width": 358,
+      "height": 453,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_aurora",
+      "name": "虹彩星星糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "star",
+        "rainbow",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/medallion_aurora.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        707,
+        529,
+        1083,
+        985
+      ],
+      "width": 376,
+      "height": 456,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "medallion_rabbit",
+      "name": "聖誕兔糖果徽章",
+      "category": "decorations",
+      "tags": [
+        "rabbit",
+        "christmas",
+        "medallion",
+        "bow",
+        "pink"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/decorations/medallion_rabbit.webp",
+      "source": "originals/八款繽紛糖果徽章插畫.png",
+      "source_crop": [
+        1073,
+        530,
+        1440,
+        995
+      ],
+      "width": 367,
+      "height": 465,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.24,
+      "scale_range": [
+        0.45,
+        1.8
+      ],
+      "zones": [
+        "top",
+        "side"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 45,
+      "rotate": true,
+      "flip": true,
+      "display_only": false,
+      "compound": true,
+      "status": "prepared_needs_in_game_calibration"
+    },
+    {
+      "id": "box_round",
+      "name": "粉色圓形禮盒",
+      "category": "packaging",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/packaging/box_round.webp",
+      "source": "originals/華麗洛可可聖誕甜點盒貼紙組.png",
+      "source_crop": [
+        20,
+        57,
+        478,
+        501
+      ],
+      "width": 458,
+      "height": 444,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.7,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 5,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "box_window",
+      "name": "奶油透明櫥窗盒",
+      "category": "packaging",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/packaging/box_window.webp",
+      "source": "originals/華麗洛可可聖誕甜點盒貼紙組.png",
+      "source_crop": [
+        482,
+        120,
+        960,
+        486
+      ],
+      "width": 478,
+      "height": 366,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.7,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 5,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "box_handle",
+      "name": "手提透明盒",
+      "category": "packaging",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/packaging/box_handle.webp",
+      "source": "originals/華麗洛可可聖誕甜點盒貼紙組.png",
+      "source_crop": [
+        985,
+        10,
+        1421,
+        527
+      ],
+      "width": 436,
+      "height": 517,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.7,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 5,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "bag_pink",
+      "name": "粉色提袋",
+      "category": "packaging",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/packaging/bag_pink.webp",
+      "source": "originals/華麗洛可可聖誕甜點盒貼紙組.png",
+      "source_crop": [
+        7,
+        523,
+        444,
+        1033
+      ],
+      "width": 437,
+      "height": 510,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.7,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 5,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "box_cylinder",
+      "name": "圓柱透明盒",
+      "category": "packaging",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/packaging/box_cylinder.webp",
+      "source": "originals/華麗洛可可聖誕甜點盒貼紙組.png",
+      "source_crop": [
+        486,
+        540,
+        839,
+        1037
+      ],
+      "width": 353,
+      "height": 497,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.7,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 5,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "box_square",
+      "name": "方形透明盒",
+      "category": "packaging",
+      "tags": [
+        "display_only"
+      ],
+      "shape": null,
+      "flavor": null,
+      "path": "assets/minigames/patisserie/packaging/box_square.webp",
+      "source": "originals/華麗洛可可聖誕甜點盒貼紙組.png",
+      "source_crop": [
+        865,
+        644,
+        1428,
+        1033
+      ],
+      "width": 563,
+      "height": 389,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "default_width_ratio": 0.7,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "presentation"
+      ],
+      "compatible_shapes": [
+        "round",
+        "square",
+        "heart",
+        "cupcake",
+        "tart"
+      ],
+      "layer": 5,
+      "rotate": false,
+      "flip": false,
+      "display_only": true,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "note": "single illustration, front/back layers unavailable; show as side presentation or selection only, not real transparent enclosure"
+    },
+    {
+      "id": "round_vanilla",
+      "name": "原味圓形海綿胚",
+      "category": "bases",
+      "tags": [
+        "round",
+        "vanilla"
+      ],
+      "shape": "round",
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/bases/round_vanilla.webp",
+      "source": "originals/香濃香草海綿蛋糕胚.png",
+      "source_crop": [
+        164,
+        298,
+        1075,
+        1003
+      ],
+      "width": 850,
+      "height": 658,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "round_chocolate",
+      "name": "巧克力圓形海綿胚",
+      "category": "bases",
+      "tags": [
+        "round",
+        "chocolate"
+      ],
+      "shape": "round",
+      "flavor": "chocolate",
+      "path": "assets/minigames/patisserie/bases/round_chocolate.webp",
+      "source": "originals/可愛巧克力海綿蛋糕胚.png",
+      "source_crop": [
+        103,
+        239,
+        1145,
+        1080
+      ],
+      "width": 850,
+      "height": 686,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "square_vanilla",
+      "name": "原味方形胚",
+      "category": "bases",
+      "tags": [
+        "square",
+        "vanilla"
+      ],
+      "shape": "square",
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/bases/square_vanilla.webp",
+      "source": "originals/可愛香草海綿蛋糕方塊.png",
+      "source_crop": [
+        102,
+        207,
+        1148,
+        1064
+      ],
+      "width": 850,
+      "height": 696,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "square"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      }
+    },
+    {
+      "id": "tart_shell",
+      "name": "空塔皮",
+      "category": "bases",
+      "tags": [
+        "tart"
+      ],
+      "shape": "tart",
+      "flavor": null,
+      "path": "assets/minigames/patisserie/bases/tart_shell.webp",
+      "source": "originals/金黃波浪邊塔皮空殼.png",
+      "source_crop": [
+        98,
+        260,
+        1155,
+        1010
+      ],
+      "width": 850,
+      "height": 603,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "tart"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "note": "manual polygon calibration required, use visual sprite boundary and contact point; tart inner bowl only; no whole-image rectangle"
+      }
+    },
+    {
+      "id": "round_vanilla_frosted",
+      "name": "香草圓形抹面",
+      "category": "frosting",
+      "tags": [
+        "round",
+        "vanilla",
+        "white"
+      ],
+      "shape": "round",
+      "flavor": "vanilla",
+      "path": "assets/minigames/patisserie/frosting/round_vanilla_frosted.webp",
+      "source": "originals/奶油螺旋香草蛋糕.png",
+      "source_crop": [
+        124,
+        169,
+        1130,
+        1081
+      ],
+      "width": 850,
+      "height": 771,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "round_strawberry_frosted",
+      "name": "草莓圓形抹面",
+      "category": "frosting",
+      "tags": [
+        "round",
+        "strawberry",
+        "pink"
+      ],
+      "shape": "round",
+      "flavor": "strawberry",
+      "path": "assets/minigames/patisserie/frosting/round_strawberry_frosted.webp",
+      "source": "originals/草莓粉霜優雅旋渦蛋糕.png",
+      "source_crop": [
+        99,
+        174,
+        1151,
+        1117
+      ],
+      "width": 850,
+      "height": 762,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "round_lemon_frosted",
+      "name": "檸檬圓形抹面",
+      "category": "frosting",
+      "tags": [
+        "round",
+        "lemon",
+        "yellow"
+      ],
+      "shape": "round",
+      "flavor": "lemon",
+      "path": "assets/minigames/patisserie/frosting/round_lemon_frosted.webp",
+      "source": "originals/檸檬奶油旋渦蛋糕.png",
+      "source_crop": [
+        123,
+        182,
+        1124,
+        1093
+      ],
+      "width": 850,
+      "height": 774,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "round_chocolate_frosted",
+      "name": "巧克力圓形抹面",
+      "category": "frosting",
+      "tags": [
+        "round",
+        "chocolate",
+        "brown"
+      ],
+      "shape": "round",
+      "flavor": "chocolate",
+      "path": "assets/minigames/patisserie/frosting/round_chocolate_frosted.webp",
+      "source": "originals/巧克力旋紋奶油蛋糕.png",
+      "source_crop": [
+        127,
+        197,
+        1123,
+        1101
+      ],
+      "width": 850,
+      "height": 771,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "round_blueberry_frosted",
+      "name": "藍莓圓形抹面",
+      "category": "frosting",
+      "tags": [
+        "round",
+        "blueberry",
+        "purple"
+      ],
+      "shape": "round",
+      "flavor": "blueberry",
+      "path": "assets/minigames/patisserie/frosting/round_blueberry_frosted.webp",
+      "source": "originals/藍莓薰衣草漩渦奶油蛋糕.png",
+      "source_crop": [
+        120,
+        129,
+        1132,
+        1090
+      ],
+      "width": 850,
+      "height": 807,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "round_matcha_frosted",
+      "name": "抹茶圓形抹面",
+      "category": "frosting",
+      "tags": [
+        "round",
+        "matcha",
+        "green"
+      ],
+      "shape": "round",
+      "flavor": "matcha",
+      "path": "assets/minigames/patisserie/frosting/round_matcha_frosted.webp",
+      "source": "originals/抹茶奶油旋繞蛋糕.png",
+      "source_crop": [
+        110,
+        144,
+        1133,
+        1106
+      ],
+      "width": 850,
+      "height": 799,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "default_width_ratio": 1,
+      "scale_range": [
+        1,
+        1
+      ],
+      "zones": [
+        "base"
+      ],
+      "compatible_shapes": [
+        "round"
+      ],
+      "layer": 20,
+      "rotate": false,
+      "flip": false,
+      "display_only": false,
+      "compound": false,
+      "status": "prepared_needs_in_game_calibration",
+      "surface_zone_hint": {
+        "top_ellipse": [
+          0.5,
+          0.29,
+          0.42,
+          0.17
+        ],
+        "side_polygon": [
+          [
+            0.1,
+            0.48
+          ],
+          [
+            0.9,
+            0.48
+          ],
+          [
+            0.88,
+            0.83
+          ],
+          [
+            0.5,
+            0.95
+          ],
+          [
+            0.12,
+            0.83
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reception",
+      "name": "甜點店前廳",
+      "category": "backgrounds",
+      "path": "assets/minigames/patisserie/backgrounds/reception.webp",
+      "source": "originals/冬日洛可可甜點店前廳.png",
+      "width": 1448,
+      "height": 1086,
+      "status": "prepared",
+      "tags": []
+    },
+    {
+      "id": "workbench",
+      "name": "製作工作檯",
+      "category": "backgrounds",
+      "path": "assets/minigames/patisserie/backgrounds/workbench.webp",
+      "source": "originals/夢幻洛可可聖誕糕點工坊.png",
+      "width": 1448,
+      "height": 1086,
+      "status": "prepared",
+      "tags": []
+    },
+    {
+      "id": "showcase",
+      "name": "成品展示台",
+      "category": "backgrounds",
+      "path": "assets/minigames/patisserie/backgrounds/showcase.webp",
+      "source": "originals/冬日洛可可甜點展示台.png",
+      "width": 1448,
+      "height": 1086,
+      "status": "prepared",
+      "tags": []
+    }
+  ],
+  "sources": [
+    {
+      "file": "originals/粉彩洛可可聖誕甜點擺飾組-10.png",
+      "role": "sprite_sheet",
+      "sha256": "b46d76f5dc9af934a93c6989a612999e41de8265239924e003dde474fec33d1c"
+    },
+    {
+      "file": "originals/粉彩洛可可糖霜貼紙元素集-9.png",
+      "role": "sprite_sheet",
+      "sha256": "95b85de3f0dd462e76abbfefe6e0babfd68dd0d04d5d2c12b3cc570daced58ce"
+    },
+    {
+      "file": "originals/聖誕甜點裝飾夢幻素材板-8.png",
+      "role": "reference_only",
+      "sha256": "9ffd29e26abceb94e10c17fb9f057f42ae51fdeb53c02ee9efdc571e40ec17ac"
+    },
+    {
+      "file": "originals/夢幻洛可可聖誕水果甜點擺飾-7.png",
+      "role": "sprite_sheet",
+      "sha256": "5940499209872c61fa3679ad6cf301d781a9b1306000db72cce39bbcb17f9a19"
+    },
+    {
+      "file": "originals/夢幻甜點裝飾貼紙集-6.png",
+      "role": "sprite_sheet",
+      "sha256": "f90927af3e30be936d86fcf85edff3f609f6a1c12ddf9343dde69c8e3ab4cdaf"
+    },
+    {
+      "file": "originals/復古甜點風奶油裝飾素材集-5.png",
+      "role": "sprite_sheet",
+      "sha256": "b225c56660249d674bb8bd0c5276fb9b36fedeaff5be372ad8495bce035d4008"
+    },
+    {
+      "file": "originals/洛可可夢幻甜點素材表-2.png",
+      "role": "reference_only",
+      "sha256": "474057e8d96df205f724e0ae104ba797cebbe1edab4c7740465da4ce7301f685"
+    },
+    {
+      "file": "originals/夢幻糕點遊戲素材_海綿蛋糕與奶油杯子蛋糕.png",
+      "role": "sprite_sheet",
+      "sha256": "1f8e7434a28696836541c2198acaa60242a8c06aeee4a828e8e033a701f9b004"
+    },
+    {
+      "file": "originals/十款夢幻蛋糕夾餡緞帶素材.png",
+      "role": "sprite_sheet",
+      "sha256": "9f8f33b3fe3db2890e94341c4e8fd27872b1848266bdcec1d3e876d2a8c189b7"
+    },
+    {
+      "file": "originals/粉彩玫瑰洛可可甜點器皿九宮格.png",
+      "role": "sprite_sheet",
+      "sha256": "28c6ea984e5844456283495ba9bd63f6a4def14db1a71c53ced361e3a2ae7967"
+    },
+    {
+      "file": "originals/夢幻甜點聖誕蛋糕擺飾素材表સ.png",
+      "role": "sprite_sheet",
+      "sha256": "8cf4a8f3b459f02b258a3dfa6c5a6bc716412daa3c4007bb639872342797c97c"
+    },
+    {
+      "file": "originals/洛可可聖誕甜點裝飾圖鑑.png",
+      "role": "sprite_sheet",
+      "sha256": "082773cc639633e3358c53b74c70a7ffeb12de01c3019ffab61d28b01c267a50"
+    },
+    {
+      "file": "originals/夢幻果香花飾貼紙素材集.png",
+      "role": "sprite_sheet",
+      "sha256": "91f67266f845ccdb333f8d800e87c49d774ce83f2c27eaa0931ed3d39f9ddbab"
+    },
+    {
+      "file": "originals/八款繽紛糖果徽章插畫.png",
+      "role": "sprite_sheet",
+      "sha256": "72f033f0cad4a838c09df58c93ea303aeb6c2ae4b8d69d5f44e37a4777c40900"
+    },
+    {
+      "file": "originals/華麗洛可可聖誕甜點盒貼紙組.png",
+      "role": "sprite_sheet",
+      "sha256": "e8bc5a34d19376aeaad74b044df243c9e388b8ec9973ed33d8cabca0d10b076c"
+    },
+    {
+      "file": "originals/香濃香草海綿蛋糕胚.png",
+      "role": "individual",
+      "sha256": "5e25d682c0d7126c657c6a83f2a79bb5add85b6d1f186b842d61b95635d128bb"
+    },
+    {
+      "file": "originals/可愛巧克力海綿蛋糕胚.png",
+      "role": "individual",
+      "sha256": "ec4c6706178817a38d8f79f48754d31b8328a87199b297a6d8b2c4f441c119e1"
+    },
+    {
+      "file": "originals/可愛香草海綿蛋糕方塊.png",
+      "role": "individual",
+      "sha256": "877c5f2c74ebb5023f3aaaabe0e2fd19f467f44e946c10e89d659ed616d91f7d"
+    },
+    {
+      "file": "originals/金黃波浪邊塔皮空殼.png",
+      "role": "individual",
+      "sha256": "212c9a10821892e726729193b6a928b8978caa36be914b5ef17d9f74bb868575"
+    },
+    {
+      "file": "originals/奶油螺旋香草蛋糕.png",
+      "role": "individual",
+      "sha256": "f84b7845006dce6a244c6802484b33c7cf785b960b2b84d014a379953a7a097d"
+    },
+    {
+      "file": "originals/草莓粉霜優雅旋渦蛋糕.png",
+      "role": "individual",
+      "sha256": "00e72a762c042d905a13e134f873020b82ed1c68cadd0e35dcf6c20bf5ccf53d"
+    },
+    {
+      "file": "originals/檸檬奶油旋渦蛋糕.png",
+      "role": "individual",
+      "sha256": "a92e9318c69b7b3f9f67e194fc6dde3cd0993c35b95c1d1ec49c4d85c341f0f3"
+    },
+    {
+      "file": "originals/巧克力旋紋奶油蛋糕.png",
+      "role": "individual",
+      "sha256": "820f5ba630301d32423b19b93c00b2e0da495e01aadf7fad87fc1b9050ee7a65"
+    },
+    {
+      "file": "originals/藍莓薰衣草漩渦奶油蛋糕.png",
+      "role": "individual",
+      "sha256": "4142e0dd4c93f966cf9df347b6913a34dd5626d28cedd79d1b73775cb0314ca7"
+    },
+    {
+      "file": "originals/抹茶奶油旋繞蛋糕.png",
+      "role": "individual",
+      "sha256": "d5c948e327731befa567773a640c3623007118ac440e47c5f5b791f4b55ad935"
+    },
+    {
+      "file": "originals/冬日洛可可甜點店前廳.png",
+      "role": "background",
+      "sha256": "36a4a22ca8d291357487346ac85a857a20786ae577d05550709b3c2d8b3ce5cb"
+    },
+    {
+      "file": "originals/夢幻洛可可聖誕糕點工坊.png",
+      "role": "background",
+      "sha256": "83db1027c512234549a9835373b4fbc897cb05f4895c2f714dd3dbc2ca6b657d"
+    },
+    {
+      "file": "originals/冬日洛可可甜點展示台.png",
+      "role": "background",
+      "sha256": "3c364bacd62068d30182c09b00fe23276746cdd44b0a4dff6df349d8e2b74be7"
+    }
+  ]
+}

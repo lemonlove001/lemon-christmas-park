@@ -1,0 +1,309 @@
+{
+  "assets": [
+    {
+      "file": "lemon_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 101266,
+      "source": "a_highly_detailed_decorative_kawaii_fantasy_wax.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "amon_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 97507,
+      "source": "a_single_isolated_decorative_wax_seal_emblem_on_a.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "lemonade_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 97053,
+      "source": "a_detailed_isolated_icon_style_illustration_on_a.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "lime_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 97160,
+      "source": "a_clean_high_detail_illustrative_png_asset_on_a.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "aurie_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 95830,
+      "source": "a_highly_detailed_polished_digital_illustration_o.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "blueberry_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 97737,
+      "source": "a_single_detailed_wax_seal_style_emblem_on_a_trans.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "amber_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 97405,
+      "source": "a_single_highly_detailed_decorative_wax_seal_styl.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "xiaoxu_seal.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 98088,
+      "source": "a_detailed_high_resolution_standalone_png_wax_sea.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "lemon_corner.png",
+      "original_size": [
+        1254,
+        1254
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 193422,
+      "source": "a_clean_decorative_digital_illustration_on_a_trans.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "amon_corner.png",
+      "original_size": [
+        1312,
+        1199
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 192128,
+      "source": "a_detailed_high_quality_decorative_corner_illustr.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "lemonade_corner.png",
+      "original_size": [
+        1312,
+        1199
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 181647,
+      "source": "a_highly_detailed_ornate_decorative_corner_illust.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "lime_corner.png",
+      "original_size": [
+        1312,
+        1199
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 188055,
+      "source": "a_highly_detailed_decorative_illustration_on_a_tra.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "aurie_corner.png",
+      "original_size": [
+        1312,
+        1199
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 177150,
+      "source": "a_decorative_detailed_illustration_on_a_transpare.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "blueberry_corner.png",
+      "original_size": [
+        1312,
+        1199
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 184965,
+      "source": "a_highly_detailed_fantasy_stationery_illustration.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "amber_corner.png",
+      "original_size": [
+        1855,
+        848
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 176251,
+      "source": "a_clean_transparent_background_illustration_set_t.png",
+      "crop": [
+        0,
+        0,
+        930,
+        848
+      ],
+      "note": "阿珀由雙圖左半分離，暫定素材，待園長確認"
+    },
+    {
+      "file": "xiaoxu_corner.png",
+      "original_size": [
+        1312,
+        1199
+      ],
+      "output_size": [
+        512,
+        512
+      ],
+      "transparent_pixels": 179679,
+      "source": "a_highly_detailed_whimsical_kawaii_style_decorat.png",
+      "crop": null,
+      "note": ""
+    },
+    {
+      "file": "album_cover.png",
+      "original_size": [
+        1312,
+        1199
+      ],
+      "output_size": [
+        768,
+        768
+      ],
+      "transparent_pixels": 207641,
+      "source": "a_detailed_polished_2d_game_style_illustration_on.png",
+      "crop": null,
+      "note": ""
+    }
+  ],
+  "shared_svg": [
+    "envelope_back.svg",
+    "envelope_flap_closed.svg",
+    "envelope_flap_open.svg",
+    "envelope_front.svg",
+    "envelope_liner.svg",
+    "gold_divider.svg",
+    "paper_corner_gold.svg",
+    "snowflake_postmark.svg",
+    "sparkle.svg"
+  ],
+  "ids": {
+    "char.lemon": {
+      "seal": "assets/story/letters/lemon_seal.png",
+      "corner": "assets/story/letters/lemon_corner.png"
+    },
+    "char.amon": {
+      "seal": "assets/story/letters/amon_seal.png",
+      "corner": "assets/story/letters/amon_corner.png"
+    },
+    "char.lemonade": {
+      "seal": "assets/story/letters/lemonade_seal.png",
+      "corner": "assets/story/letters/lemonade_corner.png"
+    },
+    "char.lime": {
+      "seal": "assets/story/letters/lime_seal.png",
+      "corner": "assets/story/letters/lime_corner.png"
+    },
+    "char.aurie": {
+      "seal": "assets/story/letters/aurie_seal.png",
+      "corner": "assets/story/letters/aurie_corner.png"
+    },
+    "char.blueberry": {
+      "seal": "assets/story/letters/blueberry_seal.png",
+      "corner": "assets/story/letters/blueberry_corner.png"
+    },
+    "char.amber": {
+      "seal": "assets/story/letters/amber_seal.png",
+      "corner": "assets/story/letters/amber_corner.png"
+    },
+    "char.xiaoxu": {
+      "seal": "assets/story/letters/xiaoxu_seal.png",
+      "corner": "assets/story/letters/xiaoxu_corner.png"
+    }
+  }
+}

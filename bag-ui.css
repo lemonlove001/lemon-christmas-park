@@ -1,0 +1,255 @@
+#venue[data-venue="bag"] {
+  justify-content: start;
+  gap: 0;
+  padding-bottom: .85rem;
+  background:
+    radial-gradient(ellipse at 50% 18%, #855f88d9, #503c68e6 43%, #39294ddd 80%),
+    url("./assets/backgrounds/park_map.webp") center bottom / cover;
+}
+#venue[data-venue="bag"]::after { content: none; }
+
+#venue[data-venue="bag"] .scene-art {
+  z-index: -1;
+  inset: 0 0 auto;
+  height: clamp(12rem, 40vw, 19rem);
+  background-position: center 11%;
+  mask-image: linear-gradient(#000 46%, transparent);
+}
+#venue[data-venue="bag"] .scene-art::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#3f2c6173, #744b8040 57%, transparent);
+  content: "";
+}
+
+#venue[data-venue="bag"] .scene-head {
+  position: relative;
+  width: min(100%, 63rem);
+  margin-inline: auto;
+  padding: .23rem .5rem .08rem;
+}
+#venue[data-venue="bag"] .scene-head > a {
+  padding-inline: .55rem;
+  border: 3px double #c9935e;
+  background: linear-gradient(#fff8e9, #f4dec7);
+  color: var(--gilt-ink);
+  font-size: .72rem;
+}
+#venue[data-venue="bag"] .scene-head > a::before {
+  width: .34rem;
+  height: .34rem;
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  rotate: 45deg;
+  content: "";
+}
+#venue[data-venue="bag"] #venue-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+#venue[data-venue="bag"] #venue-panel {
+  position: relative;
+  width: min(calc(100% - .85rem), 63rem);
+  margin: .2rem auto 0;
+  padding: .3rem clamp(.22rem, 1.12vw, .8rem) .46rem;
+  border: 5px double #d1a16a;
+  border-radius: 1.37rem 1.17rem 1.48rem 1.03rem;
+  background: radial-gradient(ellipse at 47% 0, #fffbed, transparent 85%), linear-gradient(135deg, #fff2dd, #f7dfd5);
+  color: var(--gilt-ink);
+  box-shadow: inset 0 0 0 1px #fff9ea, inset 0 0 1.25rem #d18e5738, 0 .65rem 1.35rem #2e1f4466;
+}
+
+#venue[data-venue="bag"] .bag-filters {
+  position: sticky;
+  z-index: 3;
+  top: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: stretch;
+  gap: .18rem;
+  margin: 0 0 .17rem;
+  padding: 0 0 .23rem;
+  background: linear-gradient(#fff4e1 85%, #fff4e1e8);
+}
+#venue[data-venue="bag"] .bag-filters button {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: .12rem;
+  min-width: 0;
+  min-height: 44px;
+  padding: .19rem .04rem;
+  border: 3px double #d2a577;
+  border-radius: .63rem;
+  background: linear-gradient(#fffbed, #f7e1cf);
+  color: var(--gilt-ink);
+  font: 800 clamp(.63rem, 2.72vw, .86rem) / 1.2 var(--gilt-serif);
+  white-space: nowrap;
+}
+#venue[data-venue="bag"] .bag-filters button[aria-pressed="true"] {
+  border-color: #f6c58d;
+  background: radial-gradient(ellipse at 60% 5%, #bd647d, #883c56 72%, #76364b);
+  color: #fff8e9;
+  box-shadow: inset 0 0 0 1px #f7bdaa, 0 2px 5px #a8546866;
+}
+#venue[data-venue="bag"] .bag-tab-icon { width: 18px; height: 17px; background: var(--bag-icon) center / contain no-repeat; }
+#venue[data-venue="bag"] [data-bag-type="card"] { --bag-icon: url("./assets/ui/gilded/dock-book.webp"); }
+#venue[data-venue="bag"] [data-bag-type="item"] { --bag-icon: url("./assets/ui/gilded/dock-bag.webp"); }
+#venue[data-venue="bag"] [data-bag-type="treasure"] { --bag-icon: url("./assets/ui/gilded/dock-star.webp"); }
+#venue[data-venue="bag"] [data-bag-type="furniture"] { --bag-icon: url("./assets/ui/gilded/dock-house.webp"); }
+#venue[data-venue="bag"] [data-bag-type="resources"] { --bag-icon: url("./assets/currency/lemon_coin.webp"); }
+
+#venue[data-venue="bag"] .bag-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: .22rem .42rem;
+  margin: 0 0 .31rem;
+  padding: 0 0 .28rem;
+  border-bottom: 1px solid #daba96;
+}
+#venue[data-venue="bag"] .bag-toolbar .story-button {
+  padding: .32rem .22rem;
+  min-height: 44px;
+  border: 1px solid #cfa173;
+  background: linear-gradient(#fffbed, #f6e1ce);
+  color: var(--gilt-ink);
+  font-size: clamp(.69rem, 2.8vw, .92rem);
+  text-align: center;
+  line-height: 1.2;
+}
+
+#venue[data-venue="bag"] .bag-shelf {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .32rem;
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card {
+  position: relative;
+  grid-template: "visual info" 1fr "visual actions" auto / minmax(0, .94fr) minmax(0, 1.06fr);
+  border: 3px double #c79a6a;
+  border-radius: .82rem .64rem;
+  background: linear-gradient(#fff9ec, #f4ddc8);
+  box-shadow: inset 0 0 0 1px #fff9e7;
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card-media {
+  position: relative;
+  grid-area: visual;
+  align-self: stretch;
+  height: 100%;
+  min-height: 105px;
+  aspect-ratio: unset;
+  padding: 0;
+  border: 0;
+  border-right: 1px solid #d7b58e;
+  border-radius: .54rem .15rem .15rem .45rem;
+  background: radial-gradient(ellipse at 45% 24%, #fff5db, #e9d1e1);
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card-media > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card-info {
+  grid-area: info;
+  gap: .18rem;
+  padding: .36rem .2rem 0;
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card-name {
+  min-block-size: 0;
+  color: var(--gilt-ink);
+  font: 800 clamp(.7rem, 2.88vw, .94rem) / 1.24 var(--gilt-serif);
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card-meta {
+  display: grid;
+  gap: .12rem;
+  font-size: .7rem;
+  line-height: 1.23;
+}
+#venue[data-venue="bag"] .bag-shelf .rarity {
+  position: absolute;
+  z-index: 1;
+  inset: .16rem auto auto .14rem;
+  padding: .1rem .35rem;
+  border: 1px solid #f7dbad;
+  border-radius: 999px;
+  box-shadow: 0 1px 3px #69435877;
+  font: 800 .66rem / 1.2 system-ui, sans-serif;
+  pointer-events: none;
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card-actions {
+  grid-area: actions;
+  padding: .08rem .18rem .16rem;
+  gap: .22rem;
+}
+#venue[data-venue="bag"] .bag-shelf .collection-card-actions .story-button {
+  padding: .18rem .07rem;
+  border: 1px solid #d5ae87;
+  background: linear-gradient(#fffaeb, #f8e4cf);
+  color: var(--gilt-ink);
+  font-size: clamp(.64rem, 2.7vw, .82rem);
+  line-height: 1.18;
+}
+#venue[data-venue="bag"] .bag-shelf[data-bag-type="resources"] .festival-balances {
+  grid-column: 1 / -1;
+  justify-content: center;
+  min-height: 5rem;
+  padding: .65rem;
+  border: 3px double #d2a574;
+  border-radius: .84rem;
+  background: #fff5e0;
+}
+
+@media (max-width: 759px) {
+  #venue[data-venue="bag"] .bag-shelf { gap: .55rem; }
+  #venue[data-venue="bag"] .bag-shelf .collection-card {
+    grid-template: "visual" auto "info" 1fr "actions" auto / minmax(0, 1fr);
+    align-content: start;
+    background: linear-gradient(#fff9ee,#f8e6d5);
+  }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-media {
+    display: grid;
+    place-items: center;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 5;
+    padding: .28rem;
+    border-right: 0;
+    border-block-end: 1px solid #d9bb9c;
+    border-radius: .59rem .51rem 0 0;
+    background: radial-gradient(ellipse at 52% 25%,#f8ecda,#e8d6e4);
+  }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-media > img {
+    position: static;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0;
+  }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-info { gap: .27rem; padding: .5rem .48rem .38rem; }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-name {
+    font-size: clamp(.83rem, 3.7vw, .97rem);
+    line-height: 1.35;
+  }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-meta {
+    display: flex;
+    align-items: center;
+    gap: .24rem .38rem;
+    font-size: .78rem;
+  }
+  #venue[data-venue="bag"] .bag-shelf .rarity { position: static; margin: 0; font-size: .68rem; }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-actions { padding: .14rem .4rem .42rem; }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-actions .story-button { min-height: 44px; font-size: .8rem; }
+}
+
+@media (min-width: 760px) {
+  #venue[data-venue="bag"] .bag-shelf { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #venue[data-venue="bag"] .bag-filters button { display: flex; justify-content: center; gap: .38rem; }
+  #venue[data-venue="bag"] .bag-shelf .collection-card-media { min-height: 112px; }
+}
