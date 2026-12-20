@@ -1,0 +1,253 @@
+.plaza-landmarks, .plaza-greeting { display: none; }
+#stage:has(> #venue[data-venue="plaza"]:not([hidden])) {
+  min-block-size: 0;
+  overflow-y: auto;
+  scroll-padding-block-end: max(1.1rem, env(safe-area-inset-bottom));
+}
+#venue[data-venue="plaza"] {
+  display: grid;
+  grid-template: "vista" auto "story" auto "greeting" auto / minmax(0, 1fr);
+  gap: 0;
+  min-height: 100%;
+  justify-content: stretch;
+  align-content: start;
+  padding-block-end: max(1.1rem, env(safe-area-inset-bottom));
+  overflow: visible;
+  background: radial-gradient(ellipse at 50% 18%, #72536a, #3f2e50 55%, #302340);
+}
+
+#venue[data-venue="plaza"]::after { content: none; }
+#venue[data-venue="plaza"] .scene-head { display: contents; }
+#venue[data-venue="plaza"] .scene-art {
+  position: relative;
+  z-index: 0;
+  grid-area: vista;
+  min-height: clamp(540px, 66dvh, 680px);
+  width: min(100%, 1120px);
+  margin-inline: auto;
+  overflow: hidden;
+}
+
+#venue[data-venue="plaza"] .scene-art::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#31253fbd, #59445a22 27%, transparent 60%, #654c6635 82%, #3e2e50 100%), #5138600d;
+  content: "";
+  pointer-events: none;
+}
+
+#venue[data-venue="plaza"] .scene-head > a {
+  z-index: 2;
+  grid-area: vista;
+  justify-self: start;
+  align-self: start;
+  min-height: 44px;
+  margin: .22rem 0 0 max(.55rem, calc((100% - 1100px) / 2));
+  padding-inline: .58rem;
+  color: #624057;
+  background: #fff3e2ed;
+  border: 2px solid #d9b286;
+  font-size: .72rem;
+}
+
+#venue[data-venue="plaza"] .scene-head > a::before { width: .35rem; height: .35rem; margin-left: .08rem; rotate: 45deg; border: solid currentColor; border-width: 0 0 2px 2px; content: ""; }
+
+#venue[data-venue="plaza"] #venue-title {
+  grid-area: vista;
+  z-index: 1;
+  align-self: start;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  width: min(96%, 495px);
+  margin: 1.65rem 0 0;
+  padding-top: clamp(1rem, 6.5vw, 2.2rem);
+}
+
+#venue[data-venue="plaza"] .plaza-landmarks {
+  position: relative;
+  grid-area: vista;
+  z-index: 1;
+  justify-self: center;
+  display: block;
+  width: min(100%, 1120px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  pointer-events: none;
+}
+
+.plaza-landmarks li {
+  position: absolute;
+  padding: .13rem .32rem;
+  border: 2px solid #bc8957;
+  border-radius: .34rem;
+  color: #5e3041;
+  background: #fff0d6;
+  box-shadow: 0 1px 5px #512b4578, inset 0 0 0 1px #fff9e8;
+  font: 800 clamp(.61rem, 2.7vw, .8rem) / 1.2 var(--gilt-serif);
+  white-space: nowrap;
+}
+
+.plaza-landmarks li:nth-child(1) { inset: 46% auto auto 5%; }
+.plaza-landmarks li:nth-child(2) { inset: 38.5% auto auto 48%; }
+.plaza-landmarks li:nth-child(3) { inset: 49% 3% auto auto; }
+.plaza-landmarks li:nth-child(4) { inset: 66% auto auto 5%; }
+.plaza-landmarks li:nth-child(5) { inset: 66% 3% auto auto; }
+
+#venue[data-venue="plaza"] .postal-hotspots {
+  grid-area: vista;
+  z-index: 2;
+  justify-self: center;
+  align-self: end;
+  width: min(82%, 750px);
+  margin-bottom: clamp(8rem, 24%, 10rem);
+}
+
+#venue[data-venue="plaza"] .postal-hotspot-lemon { width: clamp(46px, 12vw, 70px); height: clamp(50px, 15vw, 86px); }
+
+#venue[data-venue="plaza"] #venue-panel,
+#venue[data-venue="plaza"] .park-story-entry {
+  position: relative;
+  z-index: 1;
+  width: min(680px, calc(100% - 1rem));
+  padding: .65rem .75rem;
+  border: 4px double #d3a16a;
+  border-radius: 1.15rem .75rem 1.15rem .75rem;
+  color: var(--gilt-ink);
+  background: linear-gradient(125deg, #fff6e2, #ffe9d9);
+  box-shadow: inset 0 0 0 1px #fff9e8, 0 4px 15px #2a1a3578;
+}
+
+#venue[data-venue="plaza"] #venue-panel {
+  grid-area: vista;
+  align-self: start;
+  justify-self: end;
+  width: clamp(119px, 31vw, 163px);
+  margin: 7.6rem max(.4rem, calc((100% - 1092px) / 2)) 0 0;
+  padding: .25rem .32rem .45rem;
+  border-radius: .9rem .55rem .9rem .55rem;
+}
+
+#venue[data-venue="plaza"] .park-story-entry { grid-area: story; margin: .45rem auto 0; }
+#venue[data-venue="plaza"] #venue-panel h3 {
+  margin: 0 0 .2rem;
+  padding: .32rem .15rem;
+  border-block: 1px solid #d1a061;
+  border-radius: .3rem;
+  color: #fff1d2;
+  background: linear-gradient(95deg, #74344b, #a65365 50%, #74344b);
+  text-align: center;
+  font: 800 .95rem / 1.15 var(--gilt-serif);
+}
+#venue[data-venue="plaza"] .plaza-actions { display: grid; gap: .12rem; }
+#venue[data-venue="plaza"] .winter-story-controls { display: contents; }
+#venue[data-venue="plaza"] .story-button { gap: .2rem; }
+#venue[data-venue="plaza"] :is(#venue-panel, .park-story-entry) .story-button {
+  min-height: 44px;
+  padding: .24rem .56rem;
+  border-radius: .52rem;
+  font-size: clamp(.69rem, 2.95vw, .86rem);
+  line-height: 1.2;
+}
+#venue[data-venue="plaza"] :is(#venue-panel, .park-story-entry) .story-button:not(.is-primary) { background: #fff9eb; color: var(--gilt-ink); }
+#venue[data-venue="plaza"] .plaza-actions .story-button { padding-inline: .2rem; font-size: .71rem; }
+#venue[data-venue="plaza"] .story-button.is-primary { background: linear-gradient(#a35169, #7d3450); }
+#venue[data-venue="plaza"] .park-story-entry .story-button { margin: 0 .15rem .25rem 0; }
+#venue[data-venue="plaza"] #plaza-task-summary { margin: .3rem .16rem 0; font-size: .71rem; line-height: 1.25; }
+#venue[data-venue="plaza"] .park-story-entry .plaza-story-notice { color: var(--gilt-ink); text-shadow: none; margin: 0; }
+#venue[data-venue="plaza"] .winter-discovery { color: #783650; padding-inline: .15rem; }
+
+#venue[data-venue="plaza"] .plaza-greeting {
+  position: relative;
+  grid-area: greeting;
+  z-index: 1;
+  display: grid;
+  justify-items: start;
+  justify-self: center;
+  gap: .32rem;
+  width: fit-content;
+  max-width: min(100% - 1.15rem, 27rem);
+  min-width: 0;
+  margin: .55rem 0 0;
+  padding: .45rem .62rem .52rem;
+  align-content: start;
+  border: 4px double #d3a16a;
+  border-radius: .9rem 1.25rem .7rem .95rem;
+  color: var(--gilt-ink);
+  background: linear-gradient(140deg, #fff7e7, #fde4d6);
+  box-shadow: 0 4px 14px #281a3986;
+}
+
+#venue[data-venue="plaza"] .plaza-greeting p { margin: 0; font-size: .83rem; line-height: 1.48; overflow-wrap: anywhere; }
+#venue[data-venue="plaza"] .plaza-greeting button { min-height: 44px; font-size: .8rem; }
+#venue[data-venue="plaza"] .plaza-greeting-name {
+  padding: .1rem .65rem;
+  border: 3px double #deb676;
+  border-radius: 999px;
+  background: linear-gradient(#b3697e, #823b57);
+  color: #fff5dc;
+  font: 800 .8rem / 1.25 var(--gilt-serif);
+  box-shadow: 0 2px 4px #67404f73;
+}
+#venue[data-venue="plaza"] .plaza-greeting::after {
+  position: absolute;
+  right: -.54rem;
+  top: 40%;
+  width: .9rem;
+  height: .9rem;
+  rotate: 45deg;
+  border: solid #d3a16a;
+  border-width: 2px 2px 0 0;
+  background: #fde9dd;
+  content: "";
+  pointer-events: none;
+}
+
+#game:has(#venue[data-venue="plaza"]:not([hidden])) .xs-toast {
+  position: relative;
+  border: 3px double #c59561;
+  background: linear-gradient(#fff8e7, #fce4d2);
+  border-radius: .8rem 1.15rem .8rem 1.15rem;
+}
+
+body:has(#venue[data-venue="plaza"]:not([hidden])):has(.xs-companion:not([hidden])) .starlight-toast {
+  bottom: calc(10rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 750px) {
+  #venue[data-venue="plaza"] #venue-title { margin-top: 1.4rem; }
+}
+
+@media (max-width: 650px) {
+  .plaza-landmarks li:nth-child(2) {
+    right: calc(clamp(119px, 31vw, 163px) + .75rem);
+    left: auto;
+  }
+
+  #venue[data-venue="plaza"] .scene-art {
+    min-height: clamp(365px, calc(100dvh - 20rem), 620px);
+    background-size: 133% 65%;
+    background-position: center 43%;
+    background-color: #3e2e50;
+  }
+
+  #venue[data-venue="plaza"] .scene-art::before {
+    background:
+      radial-gradient(circle at 11% 12%, #fbd9a980 0 1px, transparent 2px),
+      radial-gradient(circle at 88% 8%, #fae5bf7a 0 1px, transparent 2px),
+      radial-gradient(circle at 74% 16%, #eed8db82 0 1px, transparent 2px),
+      linear-gradient(#43345c 0%, #584974 15.2%, #604c6640 24%, transparent 33% 69%, #4d3a5e63 77%, #3e2e50 80.5%);
+  }
+
+  #venue[data-venue="plaza"] .scene-art::after {
+    position: absolute;
+    inset: 0;
+    mask-image: linear-gradient(transparent 76%, #0007 92%, #000);
+    background: url("./assets/backgrounds/park_map.webp") center bottom / 205% auto no-repeat;
+    filter: blur(2px) brightness(.65) saturate(1.25);
+    content: "";
+    pointer-events: none;
+  }
+  #venue[data-venue="plaza"] .plaza-wish-star { left: 50.86%; top: 32.8%; width: 8.645%; }
+}

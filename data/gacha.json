@@ -1,0 +1,15 @@
+{
+  "status": "pending",
+  "enabled": false,
+  "rarityCounts": {
+    "R": 14,
+    "SR": 18,
+    "SSR": 7,
+    "N": 7
+  },
+  "rates": null,
+  "pity": null,
+  "duplicatePolicy": null,
+  "currency": null,
+  "note": "未定案，正式抽卡前須由園長確認。不可把種類數當作抽卡機率。"
+}

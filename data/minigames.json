@@ -1,0 +1,38 @@
+[
+  {
+    "id": "patisserie",
+    "name": "檸檬的聖誕甜點店",
+    "category": "療癒創作",
+    "description": "接下朋友的甜蜜訂單，或做一份屬於自己的聖誕甜點。",
+    "cover": "assets/minigames/patisserie/backgrounds/reception.webp",
+    "coverAlt": "暖色洛可可甜點店前廳",
+    "status": "open",
+    "route": "patisserie",
+    "sharedDailyReward": true,
+    "order": 1
+  },
+  {
+    "id": "fruit_merge",
+    "name": "合成超級大檸檬",
+    "category": "合成益智",
+    "description": "讓相同的可愛水果相遇，一步步合成傳說中的超級大檸檬！",
+    "cover": "assets/minigames/fruit_merge_cover.webp",
+    "coverAlt": "粉色蝴蝶結玻璃碗裡的可愛水果與巨大檸檬",
+    "status": "open",
+    "route": "fruit-merge",
+    "sharedDailyReward": true,
+    "order": 2
+  },
+  {
+    "id": "gift_sort",
+    "name": "小序的禮物整理術",
+    "category": "疊牌三消",
+    "description": "幫助小序整理堆積如山的聖誕禮物，找出三個相同的小物吧！",
+    "cover": "assets/minigames/gift_sort_cover.webp",
+    "coverAlt": "小序抱著鈴鐺方牌，周圍堆疊薑餅人和禮物方牌",
+    "status": "open",
+    "route": "gift-sort",
+    "sharedDailyReward": true,
+    "order": 3
+  }
+]

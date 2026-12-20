@@ -1,0 +1,100 @@
+{
+  "version": "1.4.0",
+  "shapes": {
+    "round": {
+      "bases": [
+        "round_vanilla",
+        "round_chocolate"
+      ],
+      "frosting": [
+        "round_vanilla_frosted",
+        "round_strawberry_frosted",
+        "round_lemon_frosted",
+        "round_chocolate_frosted",
+        "round_blueberry_frosted",
+        "round_matcha_frosted"
+      ],
+      "frosting_mode": "replace_full_body",
+      "allowed_pairs": "choose either sponge; outer frosting masks sponge; base flavor metadata retained",
+      "fillings_mode": "optional recipe metadata; visible strips only in separate cross-section preview if implemented"
+    },
+    "square": {
+      "bases": [
+        "square_vanilla"
+      ],
+      "frosting": [],
+      "frosting_mode": "unfrosted with independent piping; no whole square frosting yet",
+      "fillings_mode": "optional recipe metadata"
+    },
+    "heart": {
+      "bases": [
+        "heart_vanilla",
+        "heart_chocolate"
+      ],
+      "frosting": [
+        "heart_vanilla_frosted",
+        "heart_strawberry_frosted"
+      ],
+      "frosting_mode": "replace_full_body; frosted artwork has visible vanilla sponge and baked-in pearl swags; do not allow chocolate base to mismatch",
+      "frosting_pairs": {
+        "heart_vanilla": [
+          "heart_vanilla_frosted",
+          "heart_strawberry_frosted"
+        ],
+        "heart_chocolate": []
+      },
+      "fillings_mode": "optional recipe metadata"
+    },
+    "cupcake": {
+      "bases": [
+        "cupcake_vanilla",
+        "cupcake_chocolate"
+      ],
+      "frosting": [
+        "cupcake_vanilla_frosted",
+        "cupcake_strawberry_frosted"
+      ],
+      "frosting_mode": "replace_full_body; frosted artwork shows vanilla sponge and fixed liner",
+      "frosting_pairs": {
+        "cupcake_vanilla": [
+          "cupcake_vanilla_frosted",
+          "cupcake_strawberry_frosted"
+        ],
+        "cupcake_chocolate": []
+      },
+      "fillings_mode": "none"
+    },
+    "tart": {
+      "bases": [
+        "tart_shell"
+      ],
+      "frosting": [],
+      "frosting_mode": "empty tart plus independent cream/fruits; no full tart filling yet",
+      "fillings_mode": "none"
+    }
+  },
+  "showcase": {
+    "background": "showcase",
+    "fixed_stand": true,
+    "cake_contact_anchor": [
+      0.5,
+      0.6
+    ],
+    "suggested_cake_width_ratio": 0.3,
+    "hide_separate_plate": true
+  },
+  "workbench": {
+    "background": "workbench",
+    "cake_contact_anchor": [
+      0.5,
+      0.72
+    ],
+    "suggested_cake_width_ratio": 0.32
+  },
+  "notes": [
+    "anchors are initial calibration suggestions, not final live UI tests",
+    "full frosting replaces base sprite, not overlay",
+    "display_only assets must not be placed on cake",
+    "no forced shape deformation"
+  ]
+}

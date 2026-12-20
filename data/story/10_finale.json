@@ -1,0 +1,252 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T16:59:07+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "verbatim": "本對話可見原稿或原始台詞附件；文字轉錄，結構欄位可另行整理。",
+      "reconstructed": "RC1 重寫正文已由原稿替代；禁止自動補寫。",
+      "engineering": "觸發鍵、時段、備援、ID 等為資料映射，須以實站盤點驗證。"
+    }
+  },
+  "chapter4": {
+    "id": "chapter.04",
+    "title": "被遺忘的第八頁",
+    "trigger": {
+      "type": "starlight_count_gte",
+      "value": 4
+    },
+    "requiresLetters": false,
+    "script": [
+      {
+        "id": "beat.001",
+        "type": "narration",
+        "text": "圖鑑收藏室內，藍莓從書櫃最高處取下一本泛黃的舊書。封面上的星形圖案已經有些褪色，書頁卻依然保存得十分完整。"
+      },
+      {
+        "id": "beat.002",
+        "type": "dialogue",
+        "speaker": "藍莓",
+        "text": "旅人，你來得正好。我找到了一些關於願望之星的紀錄。"
+      },
+      {
+        "id": "beat.003",
+        "type": "dialogue",
+        "speaker": "小序",
+        "text": "是不是找到修理星星的方法了！"
+      },
+      {
+        "id": "beat.004",
+        "type": "dialogue",
+        "speaker": "藍莓",
+        "text": "或許，我們從一開始就誤會了。"
+      },
+      {
+        "id": "beat.005",
+        "type": "narration",
+        "text": "她將書本翻開，前七頁分別繪著不同形狀的星星，最後一頁卻只有一片空白。"
+      },
+      {
+        "id": "beat.006",
+        "type": "dialogue",
+        "speaker": "藍莓",
+        "text": "願望之星原本就是由許多回憶凝聚而成的。它會在新的冬天來臨時散落，將位置留給新的故事。"
+      },
+      {
+        "id": "beat.007",
+        "type": "dialogue",
+        "speaker": "小序",
+        "text": "所以……不是小序那天擦聖誕樹的時候，不小心把它弄壞的？"
+      },
+      {
+        "id": "beat.008",
+        "type": "dialogue",
+        "speaker": "藍莓",
+        "text": "當然不是呀。"
+      },
+      {
+        "id": "beat.009",
+        "type": "dialogue",
+        "speaker": "小序",
+        "text": "嗚哇！小序擔心了好久！"
+      },
+      {
+        "id": "beat.010",
+        "type": "narration",
+        "text": "檸檬摸摸小序的頭，視線落在書本最後一頁。"
+      },
+      {
+        "id": "beat.011",
+        "type": "dialogue",
+        "speaker": "檸檬",
+        "text": "那這張空白頁，是留給誰的呢？"
+      },
+      {
+        "id": "beat.012",
+        "type": "narration",
+        "text": "藍莓抬起頭，看向一路陪伴大家、在樂園各處留下足跡的旅人。"
+      },
+      {
+        "id": "beat.013",
+        "type": "dialogue",
+        "speaker": "藍莓",
+        "text": "我想，今年我們已經找到答案了。"
+      },
+      {
+        "id": "beat.014",
+        "type": "narration",
+        "text": "有些故事，必須等待新的朋友到來，才能繼續寫下去。"
+      }
+    ],
+    "provenance": {
+      "status": "verbatim",
+      "sourceConversationId": "6b0c400d-7b20-83ee-beea-3ed53b69dabe",
+      "note": "Phase 08 逐字取回。"
+    }
+  },
+  "chapter5": {
+    "id": "chapter.05",
+    "title": "為你而亮的星光",
+    "trigger": {
+      "type": "all",
+      "conditions": [
+        {
+          "type": "starlight_count_gte",
+          "value": 7
+        },
+        {
+          "type": "event_completed",
+          "id": "chapter.04"
+        }
+      ]
+    },
+    "script": [
+      {
+        "id": "beat.001",
+        "type": "narration",
+        "text": "當最後一份星光被收藏，中央廣場的鈴鐺忽然響了起來。七道溫柔的金色光芒從旅人的收藏冊中飛出，慢慢飄向聖誕樹。"
+      },
+      {
+        "id": "beat.002",
+        "type": "dialogue",
+        "speaker": "小序",
+        "text": "旅人！快來快來！大家都在等你！今天有一件超級、超級重要的事情！"
+      },
+      {
+        "id": "beat.003",
+        "type": "dialogue",
+        "speaker": "檸檬",
+        "text": "還記得你剛來到這裡的那一天嗎？那時候的聖誕樹還沒有星星呢。沒想到，我們已經一起創造了這麼多回憶。"
+      },
+      {
+        "id": "beat.004",
+        "type": "dialogue",
+        "speaker": "阿檬",
+        "text": "命運替你準備了不少禮物。不過這一次，我們想親自送你一份，不用抽卡，也沒有掉落機率。"
+      },
+      {
+        "id": "beat.005",
+        "type": "dialogue",
+        "speaker": "蕾夢",
+        "text": "謝謝你把那麼多漂亮的想像帶進我的工坊。每一種造型，都讓這座樂園多了一點不一樣的色彩。"
+      },
+      {
+        "id": "beat.006",
+        "type": "dialogue",
+        "speaker": "小萊姆",
+        "text": "根據我的最新研究，幸福是無法被精確計算的！但可以確定的是，有你加入，實驗室比以前熱鬧多了！"
+      },
+      {
+        "id": "beat.007",
+        "type": "dialogue",
+        "speaker": "歐芮",
+        "text": "今天的甜點全部準備好了。還有你的位置，我一直都有替你留著喔。"
+      },
+      {
+        "id": "beat.008",
+        "type": "dialogue",
+        "speaker": "阿珀",
+        "text": "你的小屋會一直在那裡。累了就回來休息，不需要特地找什麼理由。"
+      },
+      {
+        "id": "beat.009",
+        "type": "dialogue",
+        "speaker": "藍莓",
+        "text": "那張原本空白的第八頁，現在已經有了屬於你的故事。謝謝你，成為我們的回憶之一。"
+      },
+      {
+        "id": "beat.010",
+        "type": "narration",
+        "text": "七份星光在樹梢匯聚，漸漸形成一顆新的星星。它的光芒映亮了每一扇窗戶，也映亮了所有人的笑容。"
+      },
+      {
+        "id": "beat.011",
+        "type": "dialogue",
+        "speaker": "小序",
+        "text": "星星亮起來了！旅人！我們成功了！小序要把今天永遠記在日記裡！"
+      },
+      {
+        "id": "beat.012",
+        "type": "dialogue",
+        "speaker": "檸檬",
+        "text": "今年的願望之星，已經有了新的名字。它叫做——我們一起度過的冬天。"
+      },
+      {
+        "id": "beat.013",
+        "type": "dialogue",
+        "speaker": "全體居民",
+        "text": "謝謝你來到我們的樂園。聖誕快樂，親愛的旅人！"
+      },
+      {
+        "id": "beat.014",
+        "type": "narration",
+        "text": "那個繫著八條緞帶的禮物盒被輕輕打開。裡面是一張記錄著這個冬天的紀念卡，以及一封來自樂園製作人的信。故事還沒有結束。只要你願意回來，這裡永遠有新的回憶等待發生。"
+      }
+    ],
+    "provenance": {
+      "status": "verbatim",
+      "source": "本對話原稿",
+      "note": "本對話原始故事正文；逐段轉錄，僅拆分資料欄位。"
+    },
+    "lightOnBeat": "beat.010"
+  },
+  "rewards": [
+    {
+      "id": "title.starlight_guardian",
+      "type": "title",
+      "name": "星光守護者"
+    },
+    {
+      "id": "cg.final_group_photo",
+      "type": "cg",
+      "name": "全員聖誕紀念合照"
+    },
+    {
+      "id": "letter.director",
+      "type": "letter",
+      "name": "來自園長的信"
+    },
+    {
+      "id": "state.plaza_permanent_light",
+      "type": "world_state",
+      "name": "中央廣場永久點亮狀態"
+    },
+    {
+      "id": "card.our_winter",
+      "type": "commemorative_card",
+      "name": "我們一起度過的冬天"
+    }
+  ],
+  "postGame": {
+    "shopsOpen": true,
+    "minigamesOpen": true,
+    "gachaOpen": true,
+    "dailyDialoguesOpen": true,
+    "expires": false
+  }
+}

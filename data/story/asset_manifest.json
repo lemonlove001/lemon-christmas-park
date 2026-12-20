@@ -1,0 +1,828 @@
+{
+  "schemaVersion": 1,
+  "sourceStoryVersion": "1.0.0-rc2",
+  "fallback": {
+    "expression": "neutral",
+    "missingPortrait": "name-only",
+    "missingCg": "scene-background"
+  },
+  "characters": {
+    "char.lemon": {
+      "id": "char.lemon",
+      "name": "檸檬",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "檸檬.png",
+          "crop": [
+            0,
+            0,
+            546,
+            646
+          ],
+          "path": "assets/story/lemon/neutral.webp",
+          "png": "assets/story/lemon/neutral.png",
+          "width": 544,
+          "height": 672,
+          "transparentBackground": true,
+          "sourceFeet": [
+            308,
+            639
+          ],
+          "bounds": [
+            18,
+            18,
+            489,
+            653
+          ],
+          "baseline": 651,
+          "reviewStatus": "pending-owner-review",
+          "usage": "local-pilot"
+        },
+        "happy": {
+          "expression": "happy",
+          "label": "開心",
+          "source": "檸檬.png",
+          "crop": [
+            546,
+            0,
+            538,
+            646
+          ],
+          "path": "assets/story/lemon/happy.webp",
+          "png": "assets/story/lemon/happy.png",
+          "width": 544,
+          "height": 672,
+          "transparentBackground": true,
+          "sourceFeet": [
+            830,
+            640
+          ],
+          "bounds": [
+            41,
+            17,
+            496,
+            653
+          ],
+          "baseline": 651,
+          "reviewStatus": "pending-owner-review",
+          "usage": "local-pilot"
+        },
+        "surprised": {
+          "expression": "surprised",
+          "label": "驚訝",
+          "source": "檸檬.png",
+          "crop": [
+            1084,
+            0,
+            540,
+            646
+          ],
+          "path": "assets/story/lemon/surprised.webp",
+          "png": "assets/story/lemon/surprised.png",
+          "width": 544,
+          "height": 672,
+          "transparentBackground": true,
+          "sourceFeet": [
+            1354,
+            639
+          ],
+          "bounds": [
+            55,
+            18,
+            495,
+            653
+          ],
+          "baseline": 651,
+          "reviewStatus": "pending-owner-review",
+          "usage": "local-pilot"
+        },
+        "wry": {
+          "expression": "wry",
+          "label": "無奈",
+          "source": "檸檬.png",
+          "crop": [
+            1624,
+            0,
+            548,
+            646
+          ],
+          "path": "assets/story/lemon/wry.webp",
+          "png": "assets/story/lemon/wry.png",
+          "width": 544,
+          "height": 672,
+          "transparentBackground": true,
+          "sourceFeet": [
+            1906,
+            640
+          ],
+          "bounds": [
+            30,
+            19,
+            484,
+            653
+          ],
+          "baseline": 651,
+          "reviewStatus": "pending-owner-review",
+          "usage": "local-pilot"
+        }
+      },
+      "master": {
+        "filename": "from-PixAI-2088777566761970534-0.png",
+        "path": "npc-masters/from-PixAI-2088777566761970534-0.png",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "cad719be49a7e5c3299c55faa75fc84d2504c81f4b67978e720f2e551897596f",
+        "transparentBackground": false,
+        "identity": "粉色長捲髮、金皇冠、奶油白金繡洋裝與星星胸針"
+      },
+      "expressionReference": {
+        "filename": "檸檬.png",
+        "path": "expression-references/檸檬.png",
+        "width": 2172,
+        "height": 646,
+        "sha256": "75a21fdf62001cb766163454e16c651239756ab7215455c83dce64ceb07bef08",
+        "transparentBackground": true,
+        "usage": "reference-only"
+      }
+    },
+    "char.amon": {
+      "id": "char.amon",
+      "name": "阿檬",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "from-PixAI-2088779972002375417-2.png",
+          "png": "assets/story/transparent/amon.png",
+          "path": "assets/story/transparent/amon.webp",
+          "width": 544,
+          "height": 672,
+          "baseline": 651,
+          "transparentBackground": true,
+          "reviewStatus": "local-visual-review",
+          "sourceCrop": [
+            82,
+            50,
+            792,
+            1196
+          ],
+          "placement": [
+            57,
+            22
+          ],
+          "scale": 0.5501307759372276
+        },
+        "happy": {
+          "expression": "happy",
+          "label": "開心",
+          "source": "阿檬.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 191 × 339，冠飾貼近上緣且有殘留，待獨立高解析檔。"
+        },
+        "surprised": {
+          "expression": "surprised",
+          "label": "驚訝",
+          "source": "阿檬.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 191 × 339，冠飾貼近上緣且有殘留，待獨立高解析檔。"
+        },
+        "wry": {
+          "expression": "wry",
+          "label": "無奈",
+          "source": "阿檬.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 191 × 339，冠飾貼近上緣且有殘留，待獨立高解析檔。"
+        }
+      },
+      "master": {
+        "filename": "from-PixAI-2088779972002375417-2.png",
+        "path": "npc-masters/from-PixAI-2088779972002375417-2.png",
+        "width": 848,
+        "height": 1280,
+        "sha256": "2d45448b73acba79857fcf0c01206b0db7f514af877b1a10dad45718ac2cc664",
+        "transparentBackground": false,
+        "identity": "淺粉棕短髮、樹枝冠、紅金披風與棕色長褲"
+      },
+      "expressionReference": {
+        "filename": "阿檬.png",
+        "path": "expression-references/阿檬.png",
+        "width": 765,
+        "height": 339,
+        "sha256": "7ede86546d7e76e3afeb6069bc40f6eb2d06ec7f202434039022a158bf43ec5e",
+        "transparentBackground": true,
+        "usage": "reference-only"
+      },
+      "decoratedPortrait": {
+        "expression": "neutral",
+        "label": "自然",
+        "source": "from-PixAI-2088779972002375417-2.png",
+        "path": "assets/story/residents/amon.webp",
+        "width": 689,
+        "height": 1040,
+        "transparentBackground": false,
+        "display": "source-illustration",
+        "reviewStatus": "original-character-master",
+        "usage": "local-story"
+      }
+    },
+    "char.lemonade": {
+      "id": "char.lemonade",
+      "name": "蕾夢",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "from-PixAI-2088780198454972418-2.png",
+          "png": "assets/story/transparent/lemonade.png",
+          "path": "assets/story/transparent/lemonade.webp",
+          "width": 544,
+          "height": 672,
+          "baseline": 651,
+          "transparentBackground": true,
+          "reviewStatus": "local-visual-review",
+          "sourceCrop": [
+            151,
+            45,
+            862,
+            980
+          ],
+          "placement": [
+            23,
+            22
+          ],
+          "scale": 0.6741452991452992
+        },
+        "happy": {
+          "expression": "happy",
+          "label": "開心",
+          "source": "蕾夢、藍莓.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "共用總圖上排，單格約 186 × 340，部分髮尾已接觸相鄰角色，待獨立高解析檔。"
+        },
+        "surprised": {
+          "expression": "surprised",
+          "label": "驚訝",
+          "source": "蕾夢、藍莓.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "共用總圖上排，單格約 186 × 340，部分髮尾已接觸相鄰角色，待獨立高解析檔。"
+        },
+        "wry": {
+          "expression": "wry",
+          "label": "無奈",
+          "source": "蕾夢、藍莓.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "共用總圖上排，單格約 186 × 340，部分髮尾已接觸相鄰角色，待獨立高解析檔。"
+        }
+      },
+      "master": {
+        "filename": "from-PixAI-2088780198454972418-2.png",
+        "path": "npc-masters/from-PixAI-2088780198454972418-2.png",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "553f4cc782630a5d3eea8b3d6e9a2ee771bf4e1d953ff97c35c673bd764bf6ea",
+        "transparentBackground": false,
+        "identity": "金色長捲髮、粉紫髮尾、花冠與奶油白洋裝"
+      },
+      "expressionReference": {
+        "filename": "蕾夢、藍莓.png",
+        "path": "expression-references/蕾夢、藍莓.png",
+        "width": 746,
+        "height": 683,
+        "sha256": "f6d0b624c4b6c51114c3c93de3982d1ae4b2b69f4f61d425612c98e3cd3ba7d4",
+        "transparentBackground": true,
+        "usage": "reference-only",
+        "row": 1
+      },
+      "decoratedPortrait": {
+        "expression": "neutral",
+        "label": "自然",
+        "source": "from-PixAI-2088780198454972418-2.png",
+        "path": "assets/story/residents/lemonade.webp",
+        "width": 1024,
+        "height": 1024,
+        "transparentBackground": false,
+        "display": "source-illustration",
+        "reviewStatus": "original-character-master",
+        "usage": "local-story"
+      }
+    },
+    "char.lime": {
+      "id": "char.lime",
+      "name": "小萊姆",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "from-PixAI-2088780764370825092.png",
+          "png": "assets/story/transparent/lime.png",
+          "path": "assets/story/transparent/lime.webp",
+          "width": 544,
+          "height": 672,
+          "baseline": 651,
+          "transparentBackground": true,
+          "reviewStatus": "local-visual-review",
+          "sourceCrop": [
+            166,
+            151,
+            828,
+            973
+          ],
+          "placement": [
+            20,
+            22
+          ],
+          "scale": 0.7667071688942891
+        },
+        "happy": {
+          "expression": "happy",
+          "label": "開心",
+          "source": "小萊姆.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分原圖解析度較高，四格左右髮尾接近，留待個別裁切及人工檢查。"
+        },
+        "surprised": {
+          "expression": "surprised",
+          "label": "驚訝",
+          "source": "小萊姆.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分原圖解析度較高，四格左右髮尾接近，留待個別裁切及人工檢查。"
+        },
+        "wry": {
+          "expression": "wry",
+          "label": "無奈",
+          "source": "小萊姆.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分原圖解析度較高，四格左右髮尾接近，留待個別裁切及人工檢查。"
+        }
+      },
+      "master": {
+        "filename": "from-PixAI-2088780764370825092.png",
+        "path": "npc-masters/from-PixAI-2088780764370825092.png",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "0f8d0d2304bb7da302a1e1cbc31d58a48896b8b3ff005c6585b2aace04ed6b64",
+        "transparentBackground": false,
+        "identity": "薄荷綠長髮、雙側髮髻、綠色披風與藥瓶"
+      },
+      "expressionReference": {
+        "filename": "小萊姆.png",
+        "path": "expression-references/小萊姆.png",
+        "width": 1871,
+        "height": 840,
+        "sha256": "ff9a5a1cf7ceab4b2d4fec5460a17e983510caf8acb2c10f755d7a326ae1e281",
+        "transparentBackground": true,
+        "usage": "reference-only"
+      },
+      "decoratedPortrait": {
+        "expression": "neutral",
+        "label": "自然",
+        "source": "from-PixAI-2088780764370825092.png",
+        "path": "assets/story/residents/lime.webp",
+        "width": 1024,
+        "height": 1024,
+        "transparentBackground": false,
+        "display": "source-illustration",
+        "reviewStatus": "original-character-master",
+        "usage": "local-story"
+      }
+    },
+    "char.aurie": {
+      "id": "char.aurie",
+      "name": "歐芮",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "from-PixAI-2088780883386558576.png",
+          "png": "assets/story/transparent/aurie.png",
+          "path": "assets/story/transparent/aurie.webp",
+          "width": 544,
+          "height": 672,
+          "baseline": 651,
+          "transparentBackground": true,
+          "reviewStatus": "local-visual-review",
+          "sourceCrop": [
+            260,
+            77,
+            792,
+            959
+          ],
+          "placement": [
+            86,
+            22
+          ],
+          "scale": 0.7146092865232163
+        },
+        "happy": {
+          "expression": "happy",
+          "label": "開心",
+          "source": "歐芮.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 186 × 329，左右相鄰且有透明殘留，待獨立高解析檔。"
+        },
+        "surprised": {
+          "expression": "surprised",
+          "label": "驚訝",
+          "source": "歐芮.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 186 × 329，左右相鄰且有透明殘留，待獨立高解析檔。"
+        },
+        "wry": {
+          "expression": "wry",
+          "label": "無奈",
+          "source": "歐芮.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 186 × 329，左右相鄰且有透明殘留，待獨立高解析檔。"
+        }
+      },
+      "master": {
+        "filename": "from-PixAI-2088780883386558576.png",
+        "path": "npc-masters/from-PixAI-2088780883386558576.png",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "49202657ef9850bcd71d591a7ba531657e72f06ca25de146af374e318198ca8e",
+        "transparentBackground": false,
+        "identity": "灰色短髮、橘色內層、橘綠異色瞳、深綠裙襬"
+      },
+      "expressionReference": {
+        "filename": "歐芮.png",
+        "path": "expression-references/歐芮.png",
+        "width": 745,
+        "height": 329,
+        "sha256": "631277c74f5ccd514b6748ba897ee84dab362124c911a63161a14137676ad125",
+        "transparentBackground": true,
+        "usage": "reference-only"
+      },
+      "decoratedPortrait": {
+        "expression": "neutral",
+        "label": "自然",
+        "source": "from-PixAI-2088780883386558576.png",
+        "path": "assets/story/residents/aurie.webp",
+        "width": 1024,
+        "height": 1024,
+        "transparentBackground": false,
+        "display": "source-illustration",
+        "reviewStatus": "original-character-master",
+        "usage": "local-story"
+      }
+    },
+    "char.blueberry": {
+      "id": "char.blueberry",
+      "name": "藍莓",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "from-PixAI-2088782515392347086.png",
+          "png": "assets/story/transparent/blueberry.png",
+          "path": "assets/story/transparent/blueberry.webp",
+          "width": 544,
+          "height": 672,
+          "baseline": 651,
+          "transparentBackground": true,
+          "reviewStatus": "local-visual-review",
+          "sourceCrop": [
+            384,
+            261,
+            1675,
+            1934
+          ],
+          "placement": [
+            37,
+            21
+          ],
+          "scale": 0.3769414575866189
+        },
+        "happy": {
+          "expression": "happy",
+          "label": "開心",
+          "source": "蕾夢、藍莓.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "共用總圖下排，單格約 186 × 340，部分髮尾及鞋底接近邊界，待獨立高解析檔。"
+        },
+        "surprised": {
+          "expression": "surprised",
+          "label": "驚訝",
+          "source": "蕾夢、藍莓.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "共用總圖下排，單格約 186 × 340，部分髮尾及鞋底接近邊界，待獨立高解析檔。"
+        },
+        "wry": {
+          "expression": "wry",
+          "label": "無奈",
+          "source": "蕾夢、藍莓.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "共用總圖下排，單格約 186 × 340，部分髮尾及鞋底接近邊界，待獨立高解析檔。"
+        }
+      },
+      "master": {
+        "filename": "from-PixAI-2088782515392347086.png",
+        "path": "npc-masters/from-PixAI-2088782515392347086.png",
+        "width": 2048,
+        "height": 2048,
+        "sha256": "de1e43978b119cca7260c9d8f2bbfdedf4acc9ac9af465a10a1048af1c95f389",
+        "transparentBackground": false,
+        "identity": "薰衣草藍長捲髮、粉紫眼與藍紫披風"
+      },
+      "expressionReference": {
+        "filename": "蕾夢、藍莓.png",
+        "path": "expression-references/蕾夢、藍莓.png",
+        "width": 746,
+        "height": 683,
+        "sha256": "f6d0b624c4b6c51114c3c93de3982d1ae4b2b69f4f61d425612c98e3cd3ba7d4",
+        "transparentBackground": true,
+        "usage": "reference-only",
+        "row": 2
+      },
+      "decoratedPortrait": {
+        "expression": "neutral",
+        "label": "自然",
+        "source": "from-PixAI-2088782515392347086.png",
+        "path": "assets/story/residents/blueberry.webp",
+        "width": 1040,
+        "height": 1040,
+        "transparentBackground": false,
+        "display": "source-illustration",
+        "reviewStatus": "original-character-master",
+        "usage": "local-story"
+      }
+    },
+    "char.amber": {
+      "id": "char.amber",
+      "name": "阿珀",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "from-PixAI-2088782056326360646.png",
+          "png": "assets/story/transparent/amber.png",
+          "path": "assets/story/transparent/amber.webp",
+          "width": 544,
+          "height": 672,
+          "baseline": 651,
+          "transparentBackground": true,
+          "reviewStatus": "local-visual-review",
+          "sourceCrop": [
+            221,
+            40,
+            802,
+            978
+          ],
+          "placement": [
+            79,
+            22
+          ],
+          "scale": 0.6719914802981896
+        },
+        "happy": {
+          "expression": "happy",
+          "label": "開心",
+          "source": "阿珀.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 187 × 344，披風接近相鄰格且有殘留，待獨立高解析檔。"
+        },
+        "surprised": {
+          "expression": "surprised",
+          "label": "驚訝",
+          "source": "阿珀.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 187 × 344，披風接近相鄰格且有殘留，待獨立高解析檔。"
+        },
+        "wry": {
+          "expression": "wry",
+          "label": "無奈",
+          "source": "阿珀.png",
+          "path": null,
+          "width": null,
+          "height": null,
+          "transparentBackground": null,
+          "reviewStatus": "pending-separate-portrait",
+          "note": "差分單格約 187 × 344，披風接近相鄰格且有殘留，待獨立高解析檔。"
+        }
+      },
+      "master": {
+        "filename": "from-PixAI-2088782056326360646.png",
+        "path": "npc-masters/from-PixAI-2088782056326360646.png",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "1407f34ad764b44583c792a262f987caaca576d08fddc8f47d9eb74ba1851cf8",
+        "transparentBackground": false,
+        "identity": "酒紅短狼尾、金眼、眼下小痣、短褲與長靴"
+      },
+      "expressionReference": {
+        "filename": "阿珀.png",
+        "path": "expression-references/阿珀.png",
+        "width": 746,
+        "height": 344,
+        "sha256": "20998d73d0ab6fa97755761c3ec9bfd2a649e43b1d5a0524f031f6dbe1d88431",
+        "transparentBackground": true,
+        "usage": "reference-only"
+      },
+      "decoratedPortrait": {
+        "expression": "neutral",
+        "label": "自然",
+        "source": "from-PixAI-2088782056326360646.png",
+        "path": "assets/story/residents/amber.webp",
+        "width": 1024,
+        "height": 1024,
+        "transparentBackground": false,
+        "display": "source-illustration",
+        "reviewStatus": "original-character-master",
+        "usage": "local-story"
+      }
+    },
+    "char.xiaoxu": {
+      "id": "char.xiaoxu",
+      "name": "小序",
+      "naturalKey": "neutral",
+      "expressions": {
+        "neutral": {
+          "expression": "neutral",
+          "label": "自然",
+          "source": "assets/mascot/xiaoxu.webp",
+          "path": "assets/story/xiaoxu-neutral.webp",
+          "width": 192,
+          "height": 209,
+          "crop": [
+            0,
+            0,
+            192,
+            209
+          ],
+          "transparentBackground": true,
+          "reviewStatus": "existing-site-asset",
+          "usage": "local-pilot"
+        }
+      },
+      "specialExpressions": "pending"
+    }
+  },
+  "cg": {
+    "cg.rest_five_minutes": {
+      "code": "CG01",
+      "title": "難得的五分鐘",
+      "storyId": "theater.01",
+      "path": "assets/story/cg/CG01.webp",
+      "thumb": "assets/story/cg/CG01-thumb.webp",
+      "original": "assets/story/cg/originals/CG01.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "d70d8b2bdb68f2db7deb989062122ff1becf847b9366b1ed9007921717be3d3d",
+      "firstBeat": "beat.008",
+      "lastBeat": "beat.012"
+    },
+    "cg.experiment_027": {
+      "code": "CG02",
+      "title": "第027號實驗",
+      "storyId": "theater.02",
+      "path": "assets/story/cg/CG02.webp",
+      "thumb": "assets/story/cg/CG02-thumb.webp",
+      "original": "assets/story/cg/originals/CG02.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "78dd7cfb64902bd5e597870fb8bda540fbc9e92eb1e83c88dcbca41735893d51",
+      "firstBeat": "beat.001",
+      "lastBeat": "beat.008"
+    },
+    "cg.ribbon_knight": {
+      "code": "CG03",
+      "title": "緞帶騎士小序",
+      "storyId": "theater.03",
+      "path": "assets/story/cg/CG03.webp",
+      "thumb": "assets/story/cg/CG03-thumb.webp",
+      "original": "assets/story/cg/originals/CG03.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "fb3649507338077d2f0c01aeaa9f2b7166dab6cda738060c4217d85837790f4b",
+      "firstBeat": "beat.003",
+      "lastBeat": "beat.008"
+    },
+    "cg.leave_a_light": {
+      "code": "CG04",
+      "title": "為你留一盞燈",
+      "storyId": "theater.04",
+      "path": "assets/story/cg/CG04.webp",
+      "thumb": "assets/story/cg/CG04-thumb.webp",
+      "original": "assets/story/cg/originals/CG04.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "b699f539d2f2a024a14dee92302ec5333f6b29c5c2a436d95416fe8341393d34",
+      "firstBeat": "beat.011",
+      "lastBeat": "beat.012"
+    },
+    "cg.secret_gift_operation": {
+      "code": "CG05",
+      "title": "秘密禮物作戰",
+      "storyId": "theater.08",
+      "path": "assets/story/cg/CG05.webp",
+      "thumb": "assets/story/cg/CG05-thumb.webp",
+      "original": "assets/story/cg/originals/CG05.png",
+      "width": 1447,
+      "height": 1087,
+      "sha256": "c818680806c2d132fda3f7ba12a2679f8fb034ec32fdcb6b918576d548efe17c",
+      "firstBeat": "beat.001",
+      "lastBeat": "beat.015"
+    },
+    "cg.final_group_photo": {
+      "code": "CG06",
+      "title": "為你而亮的星光",
+      "storyId": "chapter.05",
+      "path": "assets/story/cg/CG06.webp",
+      "thumb": "assets/story/cg/CG06-thumb.webp",
+      "original": "assets/story/cg/originals/CG06.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "f830d9c021b8990e0bc885d8d246764e615b513de7b719b75cc64ebcee897e8c",
+      "firstBeat": "beat.011",
+      "lastBeat": "beat.014"
+    }
+  },
+  "placeholders": {
+    "storyCg": [],
+    "artworkSlots": [
+      "christmas-invitation",
+      "letter-ornaments",
+      "memory-album",
+      "completion-card",
+      "committee-room"
+    ],
+    "status": "pending"
+  }
+}
