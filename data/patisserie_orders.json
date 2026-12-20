@@ -1,0 +1,572 @@
+{
+  "version": "1.4.0",
+  "note": "proposal from prior instruction; validate exact character IDs against project; condition 3–5 use legal retained placements only",
+  "orders": [
+    {
+      "order_key": "lemon",
+      "character_name": "檸檬",
+      "character_id_resolution": "match existing characters.json by exact name; do not overwrite existing ID",
+      "title": "玫瑰檸檬糖霜蛋糕",
+      "dialogue": "想要粉粉嫩嫩的蛋糕，最好還有檸檬的香氣和漂亮的蝴蝶結！",
+      "conditions": [
+        {
+          "kind": "shape",
+          "any": [
+            "round"
+          ]
+        },
+        {
+          "kind": "frosting_flavor",
+          "any": [
+            "strawberry"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "lemon"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_lemon",
+            "fruit_lemon",
+            "piping_lemon_rosette",
+            "piping_lemon_rosette_combo",
+            "piping_lemon_star",
+            "piping_lemon_swag",
+            "piping_lemon_drop_large",
+            "piping_lemon_drop_medium",
+            "piping_lemon_drop_small",
+            "topper_lemon",
+            "lemon_wedge",
+            "lemon_peel",
+            "medallion_lemon"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "bow"
+          ],
+          "asset_ids_any": [
+            "bow_pink",
+            "fruit_cream_strawberry",
+            "fruit_cream_lemon",
+            "fruit_cream_blueberry",
+            "fruit_cream_apple",
+            "fruit_cream_cherry",
+            "bow_jewel",
+            "topper_bow",
+            "wafers",
+            "bow_cookie",
+            "medallion_lemon",
+            "medallion_rose",
+            "medallion_apple",
+            "medallion_blueberry",
+            "medallion_lime",
+            "medallion_orange",
+            "medallion_aurora",
+            "medallion_rabbit"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "piping"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_strawberry",
+            "fruit_cream_lemon",
+            "fruit_cream_blueberry",
+            "fruit_cream_apple",
+            "fruit_cream_cherry",
+            "piping_vanilla_rosette",
+            "piping_vanilla_rosette_combo",
+            "piping_vanilla_star",
+            "piping_vanilla_swag",
+            "piping_vanilla_drop_large",
+            "piping_vanilla_drop_medium",
+            "piping_vanilla_drop_small",
+            "piping_strawberry_rosette",
+            "piping_strawberry_rosette_combo",
+            "piping_strawberry_star",
+            "piping_strawberry_swag",
+            "piping_strawberry_drop_large",
+            "piping_strawberry_drop_medium",
+            "piping_strawberry_drop_small",
+            "piping_lemon_rosette",
+            "piping_lemon_rosette_combo",
+            "piping_lemon_star",
+            "piping_lemon_swag",
+            "piping_lemon_drop_large",
+            "piping_lemon_drop_medium",
+            "piping_lemon_drop_small"
+          ]
+        }
+      ]
+    },
+    {
+      "order_key": "ameng",
+      "character_name": "阿檬",
+      "character_id_resolution": "match existing characters.json by exact name; do not overwrite existing ID",
+      "title": "黑巧克力櫻桃蛋糕",
+      "dialogue": "巧克力和櫻桃就好，其他交給你的品味。嗯……金色裝飾也不錯。",
+      "conditions": [
+        {
+          "kind": "shape",
+          "any": [
+            "round"
+          ]
+        },
+        {
+          "kind": "frosting_flavor",
+          "any": [
+            "chocolate"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "cherry"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_cherry",
+            "fruit_cherry",
+            "topper_cherry"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "chocolate"
+          ],
+          "asset_ids_any": [
+            "chocolate_curls"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "gold"
+          ],
+          "asset_ids_any": [
+            "festive_bells",
+            "festive_star",
+            "star_gold",
+            "snowflake",
+            "pearls_gold",
+            "star_faceted",
+            "pearls_scatter_gold",
+            "topper_bells",
+            "topper_star",
+            "heart_cookie",
+            "star_cookie",
+            "pearls_tricolor"
+          ]
+        }
+      ]
+    },
+    {
+      "order_key": "lemeng",
+      "character_name": "蕾夢",
+      "character_id_resolution": "match existing characters.json by exact name; do not overwrite existing ID",
+      "title": "蜜桃旋律蛋糕",
+      "dialogue": "想做一個看起來像甜甜的旋律一樣的蛋糕，可以放好多蜜桃嗎？",
+      "conditions": [
+        {
+          "kind": "shape",
+          "any": [
+            "round"
+          ]
+        },
+        {
+          "kind": "frosting_flavor",
+          "any": [
+            "strawberry",
+            "lemon"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "peach"
+          ],
+          "asset_ids_any": [
+            "peach_slices",
+            "peach_whole"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "pink"
+          ],
+          "asset_ids_any": [
+            "bow_pink",
+            "flower_pink",
+            "bow_jewel",
+            "snowflake_pink",
+            "flower_pink_leaf",
+            "topper_bow",
+            "macarons",
+            "wafers",
+            "bow_cookie",
+            "butterfly_cookie",
+            "pearls_tricolor",
+            "blossom_pink",
+            "medallion_lemon",
+            "medallion_rose",
+            "medallion_apple",
+            "medallion_blueberry",
+            "medallion_lime",
+            "medallion_orange",
+            "medallion_aurora",
+            "medallion_rabbit"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "piping"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_strawberry",
+            "fruit_cream_lemon",
+            "fruit_cream_blueberry",
+            "fruit_cream_apple",
+            "fruit_cream_cherry",
+            "piping_vanilla_rosette",
+            "piping_vanilla_rosette_combo",
+            "piping_vanilla_star",
+            "piping_vanilla_swag",
+            "piping_vanilla_drop_large",
+            "piping_vanilla_drop_medium",
+            "piping_vanilla_drop_small",
+            "piping_strawberry_rosette",
+            "piping_strawberry_rosette_combo",
+            "piping_strawberry_star",
+            "piping_strawberry_swag",
+            "piping_strawberry_drop_large",
+            "piping_strawberry_drop_medium",
+            "piping_strawberry_drop_small",
+            "piping_lemon_rosette",
+            "piping_lemon_rosette_combo",
+            "piping_lemon_star",
+            "piping_lemon_swag",
+            "piping_lemon_drop_large",
+            "piping_lemon_drop_medium",
+            "piping_lemon_drop_small"
+          ]
+        }
+      ]
+    },
+    {
+      "order_key": "lime",
+      "character_name": "小萊姆",
+      "character_id_resolution": "match existing characters.json by exact name; do not overwrite existing ID",
+      "title": "極光萊姆蛋糕",
+      "dialogue": "今天想吃清爽一點的甜點，再加上一顆像極光一樣閃閃發亮的星星吧！",
+      "conditions": [
+        {
+          "kind": "shape",
+          "any": [
+            "round"
+          ]
+        },
+        {
+          "kind": "frosting_flavor",
+          "any": [
+            "matcha"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "lime"
+          ],
+          "asset_ids_any": [
+            "lime_slices",
+            "lime_whole",
+            "medallion_lime"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "star"
+          ],
+          "asset_ids_any": [
+            "festive_star",
+            "star_gold",
+            "star_faceted",
+            "piping_vanilla_star",
+            "piping_strawberry_star",
+            "piping_lemon_star",
+            "topper_star",
+            "star_cookie",
+            "medallion_aurora"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "piping"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_strawberry",
+            "fruit_cream_lemon",
+            "fruit_cream_blueberry",
+            "fruit_cream_apple",
+            "fruit_cream_cherry",
+            "piping_vanilla_rosette",
+            "piping_vanilla_rosette_combo",
+            "piping_vanilla_star",
+            "piping_vanilla_swag",
+            "piping_vanilla_drop_large",
+            "piping_vanilla_drop_medium",
+            "piping_vanilla_drop_small",
+            "piping_strawberry_rosette",
+            "piping_strawberry_rosette_combo",
+            "piping_strawberry_star",
+            "piping_strawberry_swag",
+            "piping_strawberry_drop_large",
+            "piping_strawberry_drop_medium",
+            "piping_strawberry_drop_small",
+            "piping_lemon_rosette",
+            "piping_lemon_rosette_combo",
+            "piping_lemon_star",
+            "piping_lemon_swag",
+            "piping_lemon_drop_large",
+            "piping_lemon_drop_medium",
+            "piping_lemon_drop_small"
+          ]
+        }
+      ]
+    },
+    {
+      "order_key": "ourui",
+      "character_name": "歐芮",
+      "character_id_resolution": "match existing characters.json by exact name; do not overwrite existing ID",
+      "title": "橙香午後鮮奶油蛋糕",
+      "dialogue": "橘子的香氣和鮮奶油很搭呢，再替我加上一些可愛的小花吧。",
+      "conditions": [
+        {
+          "kind": "shape",
+          "any": [
+            "round"
+          ]
+        },
+        {
+          "kind": "frosting_flavor",
+          "any": [
+            "vanilla"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "orange"
+          ],
+          "asset_ids_any": [
+            "orange_slices",
+            "orange_whole",
+            "medallion_orange"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "flower"
+          ],
+          "asset_ids_any": [
+            "flower_white",
+            "flower_pink",
+            "flower_white_leaf",
+            "flower_pink_leaf",
+            "blossom_white",
+            "blossom_pink",
+            "blossom_buds",
+            "medallion_rose"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "piping"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_strawberry",
+            "fruit_cream_lemon",
+            "fruit_cream_blueberry",
+            "fruit_cream_apple",
+            "fruit_cream_cherry",
+            "piping_vanilla_rosette",
+            "piping_vanilla_rosette_combo",
+            "piping_vanilla_star",
+            "piping_vanilla_swag",
+            "piping_vanilla_drop_large",
+            "piping_vanilla_drop_medium",
+            "piping_vanilla_drop_small",
+            "piping_strawberry_rosette",
+            "piping_strawberry_rosette_combo",
+            "piping_strawberry_star",
+            "piping_strawberry_swag",
+            "piping_strawberry_drop_large",
+            "piping_strawberry_drop_medium",
+            "piping_strawberry_drop_small",
+            "piping_lemon_rosette",
+            "piping_lemon_rosette_combo",
+            "piping_lemon_star",
+            "piping_lemon_swag",
+            "piping_lemon_drop_large",
+            "piping_lemon_drop_medium",
+            "piping_lemon_drop_small"
+          ]
+        }
+      ]
+    },
+    {
+      "order_key": "blueberry",
+      "character_name": "藍莓",
+      "character_id_resolution": "match existing characters.json by exact name; do not overwrite existing ID",
+      "title": "紫夢玫瑰蛋糕",
+      "dialogue": "藍莓可以多放一點嗎？嗯……再多一點，還想要漂亮的玫瑰。",
+      "conditions": [
+        {
+          "kind": "shape",
+          "any": [
+            "round"
+          ]
+        },
+        {
+          "kind": "frosting_flavor",
+          "any": [
+            "blueberry"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "blueberry"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_blueberry",
+            "fruit_blueberry",
+            "topper_blueberry",
+            "medallion_blueberry"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "rose"
+          ],
+          "asset_ids_any": [
+            "medallion_rose"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "pearls"
+          ],
+          "asset_ids_any": [
+            "pearls_white",
+            "pearls_gold",
+            "pearls_scatter_white",
+            "pearls_scatter_gold",
+            "pearls_tricolor"
+          ]
+        }
+      ]
+    },
+    {
+      "order_key": "apo",
+      "character_name": "阿珀",
+      "character_id_resolution": "match existing characters.json by exact name; do not overwrite existing ID",
+      "title": "緋紅焦糖蘋果蛋糕",
+      "dialogue": "讓我看看你的品味如何。可別把我的蘋果蛋糕做得太普通了唷。",
+      "conditions": [
+        {
+          "kind": "shape",
+          "any": [
+            "round"
+          ]
+        },
+        {
+          "kind": "frosting_flavor",
+          "any": [
+            "vanilla",
+            "chocolate"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "apple"
+          ],
+          "asset_ids_any": [
+            "fruit_cream_apple",
+            "fruit_apple",
+            "topper_apple",
+            "medallion_apple"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "gold"
+          ],
+          "asset_ids_any": [
+            "festive_bells",
+            "festive_star",
+            "star_gold",
+            "snowflake",
+            "pearls_gold",
+            "star_faceted",
+            "pearls_scatter_gold",
+            "topper_bells",
+            "topper_star",
+            "heart_cookie",
+            "star_cookie",
+            "pearls_tricolor"
+          ]
+        },
+        {
+          "kind": "placed_decoration",
+          "tags_any": [
+            "bow",
+            "heart"
+          ],
+          "asset_ids_any": [
+            "bow_pink",
+            "fruit_cream_strawberry",
+            "fruit_cream_lemon",
+            "fruit_cream_blueberry",
+            "fruit_cream_apple",
+            "fruit_cream_cherry",
+            "bow_jewel",
+            "topper_bow",
+            "heart_cookie",
+            "wafers",
+            "bow_cookie",
+            "medallion_lemon",
+            "medallion_rose",
+            "medallion_apple",
+            "medallion_blueberry",
+            "medallion_lime",
+            "medallion_orange",
+            "medallion_aurora",
+            "medallion_rabbit"
+          ]
+        }
+      ]
+    }
+  ],
+  "rewards": {
+    "per_condition": 12,
+    "max_per_order": 60,
+    "daily_shared_cap": 300,
+    "timezone": "Asia/Taipei",
+    "free_mode": 0
+  }
+}

@@ -1,0 +1,45 @@
+.park-story-entry { margin-top: .35rem; }
+.park-story-entry .plaza-story-notice { color: #fff4df; text-shadow: 0 1px 4px #382136; }
+
+.quick-dock #starlight-open {
+  min-height: 44px; cursor: pointer; padding: .25rem .65rem; border: 1px solid #c99658; border-radius: .7rem;
+  color: #6c3e36; background: #fff0d0; font: inherit; font-weight: 700;
+}
+#starlight-open span { font-size: .75em; white-space: nowrap; }
+.starlight-dialog { width: min(610px, calc(100% - 20px)); }
+.starlight-dialog .storybook-heading p { color: #764c53; margin: .22rem 0 0; }
+.starlight-list { list-style: none; margin: 0; padding: .65rem clamp(.65rem, 3vw, 1.1rem); display: grid; gap: .35rem; }
+.starlight-list li { background: #fffaf2; border: 1px solid #e5d0bd; border-radius: .65rem; }
+.starlight-list li.is-earned { background: #fbefd8; border-color: #d7b577; }
+.starlight-heading {
+  min-height: 42px; display: grid; align-items: center; gap: .5rem; grid-template-columns: auto 1fr auto;
+  padding: .35rem .7rem; list-style: none;
+}
+.starlight-list summary { cursor: pointer; }
+.starlight-list summary::marker,.starlight-list summary::-webkit-details-marker { display: none; }
+.starlight-icon { color: #9a641d; }
+.starlight-label { color: #784c52; font-size: .78rem; }
+.starlight-list p,.starlight-list small,.starlight-list button { margin: .12rem .7rem .5rem; }
+.starlight-list p { font-size: .9rem; }
+.starlight-list small { display: block; color: #784c52; }
+.starlight-blessing { color: #7e4e23; }
+#starlight-notice { margin: 0 .9rem .7rem; }
+#starlight-notice:empty { display: none; }
+.starlight-toast {
+  position: fixed; z-index: 20; inset: auto clamp(.5rem, 2vw, 1.4rem) 5.3rem auto;
+  max-width: min(360px, calc(100vw - 1rem)); max-height: 34dvh; overflow: hidden; pointer-events: none;
+}
+.starlight-toast-row {
+  display: grid; padding: .5rem .8rem; margin-top: .35rem; border: 1px solid #d4a34c; border-radius: .75rem;
+  color: #663c29; background: #fff2d7; box-shadow: 0 0 1.25rem #ffd875a0; font-size: .9rem;
+  animation: starlight-reveal .6s ease-out both;
+}
+@keyframes starlight-reveal {
+  from { opacity: 0; transform: translateY(9px); box-shadow: 0 0 1.8rem #ffdf7d; }
+  to { opacity: 1; transform: none; }
+}
+@media(max-width: 620px){
+  .quick-dock #starlight-open:not([hidden]) { display: grid; align-content: center; justify-items: center;
+    flex: 1; min-width: 0; white-space: nowrap; font-size: .77rem; padding: .12rem; line-height: 1.24; }
+}
+@media(prefers-reduced-motion: reduce){ .starlight-toast-row { animation: none; } }

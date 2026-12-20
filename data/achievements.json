@@ -1,0 +1,297 @@
+{
+  "groups": [
+    {
+      "id": "park",
+      "name": "樂園探索",
+      "icon": "lemon_wreath",
+      "achievements": [
+        {
+          "id": "first_visit",
+          "name": "初次奇遇",
+          "condition": "首次進入樂園",
+          "metric": "visits",
+          "target": 1,
+          "rewardCoins": 20
+        },
+        {
+          "id": "explorer",
+          "name": "樂園探險家",
+          "condition": "造訪所有正式開放的主要區域",
+          "metric": "places",
+          "rewardCoins": 50
+        },
+        {
+          "id": "visits_7",
+          "name": "聖誕常客",
+          "condition": "累計入園 7 個不同日期",
+          "metric": "visits",
+          "target": 7,
+          "rewardCoins": 50
+        },
+        {
+          "id": "visits_14",
+          "name": "冬日的約定",
+          "condition": "累計入園 14 個不同日期",
+          "metric": "visits",
+          "target": 14,
+          "rewardCoins": 100
+        }
+      ]
+    },
+    {
+      "id": "collection",
+      "name": "星願收藏",
+      "icon": "gift_box",
+      "achievements": [
+        {
+          "id": "first_draw",
+          "name": "第一份驚喜",
+          "condition": "首次有效抽卡",
+          "metric": "signal",
+          "rewardCoins": 20
+        },
+        {
+          "id": "firstCharacter",
+          "condition": "首次取得任意一張人物卡",
+          "metric": "legacy",
+          "target": 1,
+          "rewardCoins": 20
+        },
+        {
+          "id": "firstSR",
+          "condition": "首次取得任意一件 SR 收藏",
+          "metric": "legacy",
+          "target": 1,
+          "rewardCoins": 50
+        },
+        {
+          "id": "firstSSR",
+          "condition": "首次取得任意一件 SSR 收藏",
+          "metric": "legacy",
+          "target": 1,
+          "alias": "金色奇蹟",
+          "rewardCoins": 100
+        },
+        {
+          "id": "characterSet",
+          "condition": "集齊任一角色的三張故事卡",
+          "metric": "legacy",
+          "target": 1,
+          "rewardCoins": 100
+        },
+        {
+          "id": "family",
+          "name": "家族大集合",
+          "condition": "七位家族成員各取得至少一張角色卡",
+          "metric": "characters",
+          "target": 7,
+          "rewardCoins": 100
+        },
+        {
+          "id": "allSSR",
+          "condition": "集齊七位家族成員的 SSR 卡",
+          "metric": "ssr",
+          "target": 7,
+          "rewardCoins": 150
+        },
+        {
+          "id": "allItems",
+          "condition": "集齊聖誕小物",
+          "metric": "items",
+          "rewardCoins": 100
+        },
+        {
+          "id": "allTreasures",
+          "condition": "集齊專屬珍藏",
+          "metric": "treasures",
+          "rewardCoins": 150
+        },
+        {
+          "id": "allFurniture",
+          "condition": "集齊聖誕家具",
+          "metric": "furniture",
+          "rewardCoins": 100
+        },
+        {
+          "id": "complete",
+          "condition": "完成全部 46 件正式收藏",
+          "metric": "collection",
+          "target": 46,
+          "alias": "奇遇收藏家",
+          "rewardCoins": 150
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "name": "暖冬小屋",
+      "icon": "christmas_tree",
+      "achievements": [
+        {
+          "id": "first_room",
+          "name": "有家的感覺",
+          "condition": "首次儲存有變更的小屋配置",
+          "metric": "signal",
+          "rewardCoins": 20
+        },
+        {
+          "id": "furnished",
+          "name": "溫馨佈置師",
+          "condition": "同時擺放 5 件有效家具",
+          "metric": "roomFurniture",
+          "target": 5,
+          "rewardCoins": 50
+        },
+        {
+          "id": "storybook",
+          "name": "我的童話世界",
+          "condition": "同時擺放 10 件有效物件，包含相框與小物",
+          "metric": "roomObjects",
+          "target": 10,
+          "rewardCoins": 100
+        }
+      ]
+    },
+    {
+      "id": "patisserie",
+      "name": "聖誕甜點店",
+      "icon": "gingerbread",
+      "achievements": [
+        {
+          "id": "first_work",
+          "name": "初次烘焙",
+          "condition": "完成並儲存第一份甜點作品",
+          "metric": "signal",
+          "rewardCoins": 20
+        },
+        {
+          "id": "perfect_order",
+          "name": "甜蜜滿分",
+          "condition": "首次完成五星訂單",
+          "metric": "perfectOrders",
+          "target": 1,
+          "rewardCoins": 50
+        },
+        {
+          "id": "head_baker",
+          "name": "首席甜點師",
+          "condition": "累計完成 10 張五星訂單",
+          "metric": "perfectOrders",
+          "target": 10,
+          "rewardCoins": 150
+        },
+        {
+          "id": "sweet_memories",
+          "name": "甜蜜回憶",
+          "condition": "甜點手帳同時保存 10 件作品",
+          "metric": "journal",
+          "target": 10,
+          "rewardCoins": 100
+        }
+      ]
+    },
+    {
+      "id": "fruit",
+      "name": "水果合成",
+      "icon": "apple_pie",
+      "achievements": [
+        {
+          "id": "first_merge",
+          "name": "水果初相遇",
+          "condition": "首次成功合成水果",
+          "metric": "signal",
+          "rewardCoins": 20
+        },
+        {
+          "id": "fruit_master",
+          "name": "水果疊疊高手",
+          "condition": "單局正式結算達到 500 分",
+          "metric": "fruitBest",
+          "target": 500,
+          "rewardCoins": 100
+        },
+        {
+          "id": "crown_lemon",
+          "name": "檸檬家族之王",
+          "condition": "首次合成皇冠檸檬",
+          "metric": "signal",
+          "rewardCoins": 150
+        },
+        {
+          "id": "royal_miracle",
+          "name": "皇家聖誕奇蹟",
+          "condition": "首次觸發皇家檸檬奇蹟",
+          "metric": "signal",
+          "rewardCoins": 150
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "name": "禮物整理術",
+      "icon": "candy_cane",
+      "achievements": [
+        {
+          "id": "gift_first",
+          "name": "小序的新助手",
+          "condition": "首次成功通關任意難度",
+          "metric": "signal",
+          "rewardCoins": 20
+        },
+        {
+          "id": "gift_normal",
+          "name": "禮物整理專家",
+          "condition": "首次通關普通難度",
+          "metric": "signal",
+          "rewardCoins": 50
+        },
+        {
+          "id": "gift_hard",
+          "name": "聖誕整理大師",
+          "condition": "首次通關困難難度",
+          "metric": "signal",
+          "rewardCoins": 100
+        },
+        {
+          "id": "gift_solo",
+          "name": "完全靠自己",
+          "condition": "通關困難難度且未使用任何輔助",
+          "metric": "signal",
+          "rewardCoins": 150
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "id": "traveler",
+      "name": "聖誕旅人",
+      "achievement": "first_visit"
+    },
+    {
+      "id": "collector",
+      "name": "奇遇收藏家",
+      "achievement": "complete"
+    },
+    {
+      "id": "decorator",
+      "name": "暖冬佈置師",
+      "achievement": "furnished"
+    },
+    {
+      "id": "baker",
+      "name": "首席甜點師",
+      "achievement": "head_baker"
+    },
+    {
+      "id": "lemon_king",
+      "name": "檸檬家族之王",
+      "achievement": "crown_lemon"
+    },
+    {
+      "id": "gift_partner",
+      "name": "小序的最佳拍檔",
+      "achievement": "gift_hard"
+    }
+  ]
+}

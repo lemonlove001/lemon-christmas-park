@@ -1,0 +1,80 @@
+{
+  "committee_crest.png": {
+    "path": "assets/story/committee/committee_crest.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "mode": "RGBA",
+    "role": "製作委員會徽章、隱藏入口",
+    "target": "credits.committeeLogo",
+    "processing": "保留原畫布；清除 alpha < 12 的雜點（衍生圖）",
+    "original": "references/originals/committee_crest_source.png",
+    "sha256": "af4bf39d226fb51410cfbba1afd135fa7914950053d3aee2ababc7c00e06f058"
+  },
+  "committee_room_bg.png": {
+    "path": "assets/story/committee/committee_room_bg.png",
+    "size": [
+      1086,
+      1448
+    ],
+    "mode": "RGB",
+    "role": "會議室背景（直式；書架有非正式吉祥物造型的絨毛玩偶，僅作一般裝飾，不當作小序）",
+    "target": "secret.dev_committee",
+    "processing": "原圖直接複製",
+    "original": "references/originals/committee_room_bg_source.png",
+    "sha256": "287a106eca800165085d355d0bc418ef82f83525242b37a079c012a0fdf29e64"
+  },
+  "committee_folder.png": {
+    "path": "assets/story/committee/committee_folder.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "role": "三份文件共用資料夾，封面中心已有徽記，標題/編號請置於圖外 HTML 區塊",
+    "target": "confidential.01 / confidential.02 / confidential.03",
+    "processing": "保留原畫布；清除 alpha < 12 的雜點（衍生圖）",
+    "original": "references/originals/committee_folder_source.png",
+    "sha256": "c6bd28e1698c95091872c006735ceae1ef5dd362be8f91eb510ee952d627c03a"
+  },
+  "confidential_stamp.png": {
+    "path": "assets/story/committee/confidential_stamp.png",
+    "size": [
+      701,
+      392
+    ],
+    "mode": "RGBA",
+    "role": "機密印戳：從複合圖右下矩形印記取樣，去除淺色底、保留紅色印泥及文字",
+    "target": "confidential.01 / confidential.02 / confidential.03",
+    "processing": "矩形印戳裁切＋紅墨 Alpha 分離（衍生圖）",
+    "original": "references/originals/confidential_stamp_source.png",
+    "sha256": "6664cf4bda6f3d5d9d7b0f0dfd4e4ad7c09d223e271825d5728a1927c9ad94e9"
+  },
+  "secret_visitor_badge.png": {
+    "path": "assets/story/committee/secret_visitor_badge.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "mode": "RGBA",
+    "role": "稱號徽章；探頭者為象徵旅人之裝飾角色，不當作正式小序立繪",
+    "target": "title.peeked_dev_team",
+    "processing": "保留原畫布；清除 alpha < 12 的雜點（衍生圖）",
+    "original": "references/originals/secret_visitor_badge_source.png",
+    "sha256": "a14ae95a1154d15ff6c236f0482e0b19c652f477dccb71322bd222ceec642aeb"
+  },
+  "committee_title_frame.png": {
+    "path": "assets/story/committee/committee_title_frame.png",
+    "size": [
+      2172,
+      724
+    ],
+    "mode": "RGBA",
+    "role": "共用空白標題框，中央 HTML 文字",
+    "target": "secret.dev_committee",
+    "processing": "保留原畫布；清除 alpha < 12 的雜點（衍生圖）",
+    "original": "references/originals/committee_title_frame_source.png",
+    "sha256": "4e1d69bcb1c1f9c2708c5be6f67507210246b1962f6242f467a0dc1aab82d5de"
+  }
+}

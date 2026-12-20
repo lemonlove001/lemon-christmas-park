@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "packageId": "lemon-christmas-story-pack",
+    "title": "檸檬家族・聖誕奇遇樂園",
+    "storyTitle": "遺失的聖誕星光",
+    "version": "1.0.0-rc2",
+    "schemaVersion": 1,
+    "locale": "zh-Hant-TW",
+    "generatedAt": "2026-12-13T16:59:07+08:00",
+    "websiteModified": false,
+    "sourcePolicy": {
+      "verbatim": "本對話可見原稿或原始台詞附件；文字轉錄，結構欄位可另行整理。",
+      "reconstructed": "RC1 重寫正文已由原稿替代；禁止自動補寫。",
+      "engineering": "觸發鍵、時段、備援、ID 等為資料映射，須以實站盤點驗證。"
+    }
+  },
+  "saveContract": {
+    "schemaVersion": 1,
+    "namespace": "storyV1",
+    "recommendedPath": "save.storyV1",
+    "additiveOnly": true,
+    "preserveUnknownFields": true,
+    "defaultValue": {
+      "schemaVersion": 1,
+      "unlockedStoryIds": [],
+      "playedStoryIds": [],
+      "collectedStarlightIds": [],
+      "unlockedCgIds": [],
+      "readLetterIds": [],
+      "flags": {},
+      "counters": {},
+      "settings": {
+        "autoPlay": false,
+        "textSpeed": "normal"
+      },
+      "lastStoryId": null
+    },
+    "migrationRules": [
+      "若 save.storyV1 不存在，僅新增此節點；不得重建或覆寫既有 save。",
+      "若陣列缺漏，補空陣列；已存在的未知 ID 保留。",
+      "若 schemaVersion 缺漏，視為 0 並執行純加法遷移。",
+      "不得更名、刪除或轉型網站既有根層鍵。",
+      "夜間事件必須提供非限時替代解鎖；不得依裝置時鐘永久鎖死。",
+      "寫入前建立記憶體副本；失敗時沿用原存檔並停用故事寫入。"
+    ]
+  }
+}
